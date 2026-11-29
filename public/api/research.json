@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-11-28T21:24:57.436Z",
-      "lastSuccessAt": "2026-11-28T21:24:57.436Z",
-      "nextCheckAt": 1795904697436,
+      "checkedAt": "2026-11-29T02:34:39.230Z",
+      "lastSuccessAt": "2026-11-29T02:34:39.230Z",
+      "nextCheckAt": 1795923279230,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-11-28T21:24:57.437Z",
-      "lastSuccessAt": "2026-11-28T21:24:57.437Z",
-      "nextCheckAt": 1795904697437,
+      "checkedAt": "2026-11-29T02:34:39.231Z",
+      "lastSuccessAt": "2026-11-29T02:34:39.231Z",
+      "nextCheckAt": 1795923279231,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-11-28T21:24:57.437Z",
-      "lastSuccessAt": "2026-11-28T21:24:57.437Z",
-      "nextCheckAt": 1795904697437,
+      "checkedAt": "2026-11-29T02:34:39.232Z",
+      "lastSuccessAt": "2026-11-29T02:34:39.232Z",
+      "nextCheckAt": 1795923279232,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -69,9 +69,9 @@
     {
       "id": "n8n",
       "status": "ok",
-      "nextCheckAt": 1795904697515,
-      "checkedAt": "2026-11-28T21:24:57.515Z",
-      "lastSuccessAt": "2026-11-28T21:24:57.515Z",
+      "nextCheckAt": 1795923279328,
+      "checkedAt": "2026-11-29T02:34:39.328Z",
+      "lastSuccessAt": "2026-11-29T02:34:39.328Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,9 +90,49 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1795904697436,
+  "nextCheckAt": 1795923279230,
   "refreshing": false,
   "items": [
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6502222.html",
+      "title": "DeepSeek Harness最夯玩法，让你做DIY Agent达人",
+      "summary": "DeepSeek Harness采用Cordis内核和Everything is a Plugin设计，能力按需加载。作者实测多智能体群聊薅签到积分、办公工作台出PPT、轻应用联网识图纠正错判。不用开四五个会员，代价是要自己配模型API，门槛略高。 最近都在传DeepSeek App要收费，我们很少使用网页或者App，因为DeepSeek Harness（简称DSH）才是更自由、更强大的AI Agent工具。 相比Workbuddy、C",
+      "publishedAt": "2026-11-29T01:29:43.000Z",
+      "url": "https://www.woshipm.com/ai/6502222.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
+        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6502222.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "DeepSeek Harness采用Cordis内核和Everything is a Plugin设计，能力按需加载。作者实测多智能体群聊薅签到积分、办公工作台出PPT、轻应用联网识图纠正错判。不用开四五个会员，代价是要自己配模型API，门槛略高。 最近都在传DeepSeek App要收费，我们很少使用网页或者App，因为DeepSeek Harness（简称DSH）才是更自由、更强大的AI Agent工具。 相比Workbuddy、C",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "lead"
+    },
     {
       "id": "woshipm:https://www.woshipm.com/ai/6501977.html",
       "title": "用WorkBuddy搭建「亚马逊竞品全域监控」自动化工作流，彻底解放双手！",
@@ -131,7 +171,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "lead"
+      "priority": "important"
     },
     {
       "id": "ph:https://www.producthunt.com/products/opencrawl",
@@ -211,7 +251,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "important"
+      "priority": "normal"
     },
     {
       "id": "n8n:https://blog.n8n.io/fault-tolerance/",
