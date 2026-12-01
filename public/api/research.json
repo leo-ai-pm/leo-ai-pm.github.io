@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-11-29T19:07:13.391Z",
-      "lastSuccessAt": "2026-11-29T19:07:13.391Z",
-      "nextCheckAt": 1795982833391,
+      "checkedAt": "2026-12-01T11:54:50.377Z",
+      "lastSuccessAt": "2026-12-01T11:54:50.377Z",
+      "nextCheckAt": 1796129690377,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-11-29T19:07:13.392Z",
-      "lastSuccessAt": "2026-11-29T19:07:13.392Z",
-      "nextCheckAt": 1795982833392,
+      "checkedAt": "2026-12-01T11:54:50.378Z",
+      "lastSuccessAt": "2026-12-01T11:54:50.378Z",
+      "nextCheckAt": 1796129690378,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-11-29T19:07:13.393Z",
-      "lastSuccessAt": "2026-11-29T19:07:13.393Z",
-      "nextCheckAt": 1795982833393,
+      "checkedAt": "2026-12-01T11:54:50.379Z",
+      "lastSuccessAt": "2026-12-01T11:54:50.379Z",
+      "nextCheckAt": 1796129690379,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,10 +68,10 @@
     },
     {
       "id": "n8n",
+      "checkedAt": "2026-12-01T11:54:50.512Z",
+      "lastSuccessAt": "2026-12-01T11:54:50.512Z",
+      "nextCheckAt": 1796129690512,
       "status": "ok",
-      "nextCheckAt": 1795982833532,
-      "checkedAt": "2026-11-29T19:07:13.532Z",
-      "lastSuccessAt": "2026-11-29T19:07:13.532Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,19 +90,59 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1795982833391,
+  "nextCheckAt": 1796129690377,
   "refreshing": false,
   "items": [
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6502234.html",
-      "title": "腾讯3D平台来了，一个一站式3D内容创作Agent",
-      "summary": "腾讯把混元3D做成一个一站式创作Agent，文生3D、图生3D、组件拆分、低模拓扑、UV展开、纹理生成和3D世界生成都在同一平台。作者用Hy3D 3.6实测鼠首与吞天蟒：几分钟出模型、面数精确可控、线框布线干净，每日五次额度是主要限制。 腾讯 Agent 工厂中。 有个进行 3D 内容创作的 Agent：腾讯混元3D。 这是一个一站式 3D 内容 AI 创作平台。 可一键实现 3D 创意落地。 3D 内容创作，基于腾讯混元3D 生成大模",
-      "publishedAt": "2026-11-29T07:13:50.000Z",
-      "url": "https://www.woshipm.com/ai/6502234.html",
+      "id": "n8n:https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/",
+      "title": "How we sped up product research 4x with our own n8n agent",
+      "summary": "n8n’s Rob Squires explains how he built “Darwin”, to turn our scattered customer insights into a shared research brain",
+      "publishedAt": "2026-12-01T08:48:00.000Z",
+      "url": "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/",
       "linkKind": "original",
       "opportunity": {
-        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
-        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "n8n Blog",
+            "asset": "/assets/identities/n8n.png",
+            "tone": "#f2e0df"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "n8n Blog",
+          "asset": "/assets/identities/n8n.png",
+          "tone": "#f2e0df"
+        }
+      },
+      "researchId": "n8n",
+      "sourceName": "n8n Blog",
+      "sourceUrl": "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "英文官方博客",
+      "brief": "n8n’s Rob Squires explains how he built “Darwin”, to turn our scattered customer insights into a shared research brain",
+      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://blog.n8n.io/rss/",
+      "priority": "lead"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6503586.html",
+      "title": "刚刚，即梦上线 SeedAudio 1.5：五大场景实测，把 AI 声音导演直接请进剪辑室！（附Prompt）",
+      "summary": "即梦上线 SeedAudio 1.5，有人连跑 50 多道实测题，从视频参考生成、6 分钟直出到多音轨拆分和多语种翻配，五个高频场景挨个过了一遍，还附上全套可复用的提示词。 这两年 AI 生图、AI 视频卷麻了。。 画质一路狂飙到电影级，可只要你真拿 AI 做过商业片、短剧或播客，肯定被同一个环节卡死过：声音。 画面让人看见故事，但真正把你按进故事里的，往往是声音。 不多说，先直接听两段实测。 第一段非常惊艳，奥黛丽·赫本 1963 年",
+      "publishedAt": "2026-12-01T08:34:12.000Z",
+      "url": "https://www.woshipm.com/ai/6503586.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
+        "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
@@ -122,23 +162,104 @@
       },
       "researchId": "woshipm",
       "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6502234.html",
+      "sourceUrl": "https://www.woshipm.com/ai/6503586.html",
       "sourceGroup": "产品拆解",
       "category": "产品拆解",
       "platform": "中文产品社区",
-      "brief": "腾讯把混元3D做成一个一站式创作Agent，文生3D、图生3D、组件拆分、低模拓扑、UV展开、纹理生成和3D世界生成都在同一平台。作者用Hy3D 3.6实测鼠首与吞天蟒：几分钟出模型、面数精确可控、线框布线干净，每日五次额度是主要限制。 腾讯 Agent 工厂中。 有个进行 3D 内容创作的 Agent：腾讯混元3D。 这是一个一站式 3D 内容 AI 创作平台。 可一键实现 3D 创意落地。 3D 内容创作，基于腾讯混元3D 生成大模",
+      "brief": "即梦上线 SeedAudio 1.5，有人连跑 50 多道实测题，从视频参考生成、6 分钟直出到多音轨拆分和多语种翻配，五个高频场景挨个过了一遍，还附上全套可复用的提示词。 这两年 AI 生图、AI 视频卷麻了。。 画质一路狂飙到电影级，可只要你真拿 AI 做过商业片、短剧或播客，肯定被同一个环节卡死过：声音。 画面让人看见故事，但真正把你按进故事里的，往往是声音。 不多说，先直接听两段实测。 第一段非常惊艳，奥黛丽·赫本 1963 年",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "lead"
+      "priority": "important"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/skillland",
-      "title": "Skillland",
-      "summary": "Agent skills, scored before you install them",
-      "publishedAt": "2026-11-28T19:43:36.000Z",
-      "url": "https://www.producthunt.com/products/skillland",
+      "id": "woshipm:https://www.woshipm.com/ai/6503477.html",
+      "title": "Claude 连生图模型都没有，为什么能做出史上最牛 PPT",
+      "summary": "Claude 没有生图模型，却用代码做出了刷屏的交互式 PPT《The Last Boring Slide》。文章拆开讲：几 MB 的网页文件为什么能装下一整个三维场景，以及当内容从静态文件变成可运行程序，图像模型和视频模型的边界被推到了哪里。 Claude 没有专门的生图模型，也没有视频生成模型，却用代码做出了一份在海外社交平台刷屏的交互式 PPT《The Last Boring Slide》。电影级运镜、三维场景、复杂转场和可交互画",
+      "publishedAt": "2026-12-01T08:23:24.000Z",
+      "url": "https://www.woshipm.com/ai/6503477.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
+        "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Anthropic",
+            "asset": "/assets/identities/anthropicai.jpg",
+            "assetSource": "https://x.com/AnthropicAI",
+            "tone": "#eddfd0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6503477.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "Claude 没有生图模型，却用代码做出了刷屏的交互式 PPT《The Last Boring Slide》。文章拆开讲：几 MB 的网页文件为什么能装下一整个三维场景，以及当内容从静态文件变成可运行程序，图像模型和视频模型的边界被推到了哪里。 Claude 没有专门的生图模型，也没有视频生成模型，却用代码做出了一份在海外社交平台刷屏的交互式 PPT《The Last Boring Slide》。电影级运镜、三维场景、复杂转场和可交互画",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "important"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6503366.html",
+      "title": "体验完LibTV APP，突然理解了随时随地做AI视频的快乐",
+      "summary": "LibTV 把网页版的无限画布搬进了手机，项目两端实时互通。作者拿奶龙和豆包做了条三十秒短片，从导入角色参考图、连线生成到首尾帧拼接，走完了手机端从想法到成片的完整流程。 口袋里的AI视频工作室。 奶龙和豆包这对搭档，算是被网友们玩明白了。 仔细想想，这俩确实挺适合拿来整活的。奶龙圆滚滚的身材自带喜感，豆包又是我们平时接触最多的AI助手。 观众对它们足够熟悉，随便安排一个生活中的小插曲，就能演出一些意想不到的喜剧效果。 小编也给这俩安排",
+      "publishedAt": "2026-12-01T08:08:01.000Z",
+      "url": "https://www.woshipm.com/ai/6503366.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
+        "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6503366.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "LibTV 把网页版的无限画布搬进了手机，项目两端实时互通。作者拿奶龙和豆包做了条三十秒短片，从导入角色参考图、连线生成到首尾帧拼接，走完了手机端从想法到成片的完整流程。 口袋里的AI视频工作室。 奶龙和豆包这对搭档，算是被网友们玩明白了。 仔细想想，这俩确实挺适合拿来整活的。奶龙圆滚滚的身材自带喜感，豆包又是我们平时接触最多的AI助手。 观众对它们足够熟悉，随便安排一个生活中的小插曲，就能演出一些意想不到的喜剧效果。 小编也给这俩安排",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/orthogonal",
+      "title": "Orthogonal",
+      "summary": "The data marketplace for agents",
+      "publishedAt": "2026-12-01T03:14:00.000Z",
+      "url": "https://www.producthunt.com/products/orthogonal",
       "linkKind": "original",
       "opportunity": {
         "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
@@ -162,23 +283,23 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/skillland",
+      "sourceUrl": "https://www.producthunt.com/products/orthogonal",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "Agent skills, scored before you install them",
+      "brief": "The data marketplace for agents",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "important"
+      "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/munito-ai",
-      "title": "Munito AI",
-      "summary": "EU inference API for open models, private by default",
-      "publishedAt": "2026-11-27T22:38:15.000Z",
-      "url": "https://www.producthunt.com/products/munito-ai",
+      "id": "ph:https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+      "title": "AWS Quick Docs, Sheets & Slides",
+      "summary": "Amazon's AI-native alternative to Microsoft Office",
+      "publishedAt": "2026-12-01T03:08:02.000Z",
+      "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
       "linkKind": "original",
       "opportunity": {
         "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
@@ -202,23 +323,23 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/munito-ai",
+      "sourceUrl": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "EU inference API for open models, private by default",
+      "brief": "Amazon's AI-native alternative to Microsoft Office",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "important"
+      "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/opencrawl",
-      "title": "OpenCrawl",
-      "summary": "Multiplayer for your coding agents",
-      "publishedAt": "2026-11-27T22:38:08.000Z",
-      "url": "https://www.producthunt.com/products/opencrawl",
+      "id": "ph:https://www.producthunt.com/products/besydr",
+      "title": "Besydr",
+      "summary": "A self-learning supervisor for coding agents",
+      "publishedAt": "2026-12-01T01:59:56.000Z",
+      "url": "https://www.producthunt.com/products/besydr",
       "linkKind": "original",
       "opportunity": {
         "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
@@ -242,15 +363,55 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/opencrawl",
+      "sourceUrl": "https://www.producthunt.com/products/besydr",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "Multiplayer for your coding agents",
+      "brief": "A self-learning supervisor for coding agents",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "sspai:https://sspai.com/post/119669",
+      "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...",
+      "publishedAt": "2026-11-30T06:57:52.000Z",
+      "url": "https://sspai.com/post/119669",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "少数派",
+            "asset": null,
+            "tone": "#eee3dc"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "少数派",
+          "asset": null,
+          "tone": "#eee3dc"
+        }
+      },
+      "researchId": "sspai",
+      "sourceName": "少数派",
+      "sourceUrl": "https://sspai.com/post/119669",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "中文媒体",
+      "brief": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...",
+      "question": "实践问题：放进你自己的工作流程后，节省了哪一步，增加了什么成本？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://sspai.com/feed",
       "priority": "normal"
     },
     {
@@ -331,166 +492,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/ai-test-case-generation/",
-      "title": "AI Test Case Generation for Production QA Pipelines",
-      "summary": "Learn how AI test case generation improves test coverage and speeds testing across systems. Discover how orchestration enhances QA processes.",
-      "publishedAt": "2026-11-26T14:40:39.000Z",
-      "url": "https://blog.n8n.io/ai-test-case-generation/",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "n8n Blog",
-          "asset": "/assets/identities/n8n.png",
-          "tone": "#f2e0df"
-        }
-      },
-      "researchId": "n8n",
-      "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/ai-test-case-generation/",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "英文官方博客",
-      "brief": "Learn how AI test case generation improves test coverage and speeds testing across systems. Discover how orchestration enhances QA processes.",
-      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "sspai:https://sspai.com/post/116773",
-      "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-      "summary": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。",
-      "publishedAt": "2026-11-26T09:30:00.000Z",
-      "url": "https://sspai.com/post/116773",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "少数派",
-            "asset": null,
-            "tone": "#eee3dc"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "少数派",
-          "asset": null,
-          "tone": "#eee3dc"
-        }
-      },
-      "researchId": "sspai",
-      "sourceName": "少数派",
-      "sourceUrl": "https://sspai.com/post/116773",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "中文媒体",
-      "brief": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。",
-      "question": "实践问题：放进你自己的工作流程后，节省了哪一步，增加了什么成本？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://sspai.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "sspai:https://sspai.com/post/119563",
-      "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-      "summary": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。",
-      "publishedAt": "2026-11-26T07:00:00.000Z",
-      "url": "https://sspai.com/post/119563",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
-        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "少数派",
-            "asset": null,
-            "tone": "#eee3dc"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "少数派",
-          "asset": null,
-          "tone": "#eee3dc"
-        }
-      },
-      "researchId": "sspai",
-      "sourceName": "少数派",
-      "sourceUrl": "https://sspai.com/post/119563",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "中文媒体",
-      "brief": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。",
-      "question": "实践问题：放进你自己的工作流程后，节省了哪一步，增加了什么成本？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://sspai.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "sspai:https://sspai.com/post/117510",
-      "title": "我用AI做了一张两千年的中国历史地图",
-      "summary": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。",
-      "publishedAt": "2026-11-26T03:13:53.000Z",
-      "url": "https://sspai.com/post/117510",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "少数派",
-            "asset": null,
-            "tone": "#eee3dc"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "少数派",
-          "asset": null,
-          "tone": "#eee3dc"
-        }
-      },
-      "researchId": "sspai",
-      "sourceName": "少数派",
-      "sourceUrl": "https://sspai.com/post/117510",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "中文媒体",
-      "brief": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。",
-      "question": "实践问题：放进你自己的工作流程后，节省了哪一步，增加了什么成本？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://sspai.com/feed",
       "priority": "normal"
     }
   ],
