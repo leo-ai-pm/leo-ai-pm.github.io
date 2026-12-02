@@ -1,8 +1,8 @@
 {
   "data": {
-    "date": "2026年12月1日",
+    "date": "2026年12月2日",
     "demo": false,
-    "updatedAt": "2026-12-01T11:55:08.702Z",
+    "updatedAt": "2026-12-02T10:40:59.116Z",
     "editionLabel": "AIHOT 2.0 · 个人阅读版",
     "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
     "sync": {
@@ -14,7 +14,7 @@
       "sourcePoolPages": 3,
       "poolHasMore": false,
       "received": 217,
-      "latestCount": 4,
+      "latestCount": 2,
       "archiveCount": 1,
       "peopleStatus": "ok"
     },
@@ -39,8 +39,8 @@
           "group": "产品与工程",
           "focus": "Codex 与 AI 产品开发",
           "url": "https://x.com/thsottiaux",
-          "matched": 1,
-          "status": "本次收录"
+          "matched": 0,
+          "status": "本次未检出"
         },
         {
           "handle": "karpathy",
@@ -111,8 +111,8 @@
           "group": "行业与创业",
           "focus": "模型发布与行业方向",
           "url": "https://x.com/sama",
-          "matched": 1,
-          "status": "本次收录"
+          "matched": 0,
+          "status": "本次未检出"
         },
         {
           "handle": "gdb",
@@ -120,7 +120,7 @@
           "group": "行业与创业",
           "focus": "模型能力与产品动态",
           "url": "https://x.com/gdb",
-          "matched": 1,
+          "matched": 2,
           "status": "本次收录"
         },
         {
@@ -129,7 +129,7 @@
           "group": "行业与创业",
           "focus": "AI 搜索与产品创业",
           "url": "https://x.com/AravSrinivas",
-          "matched": 4,
+          "matched": 3,
           "status": "本次收录"
         },
         {
@@ -145,85 +145,11 @@
     },
     "items": [
       {
-        "id": "aihot-j23ooa7jal3dycs3bkygojnwj",
-        "title": "OpenAI：2027 将是 Codex 云之年",
-        "brief": "2027 年将是 Codex 云之年。",
-        "summary": "2027 年将是 Codex 云之年。",
-        "category": "AI 动态",
-        "topic": "Agent",
-        "priority": "normal",
-        "platform": "X",
-        "authorHandle": "thsottiaux",
-        "sourceGroup": "产品与工程",
-        "sourceName": "Tibo Sottiaux · @thsottiaux",
-        "feedName": "X：Tibo (@thsottiaux)",
-        "sourceUrl": "https://x.com/thsottiaux/status/2127630384460668973",
-        "aggregateUrl": "https://aihot.news/items/j23ooa7jal3dycs3bkygojnwj",
-        "acquiredVia": "AIHot",
-        "publishedAt": "2026-12-01T05:06:27.000Z",
-        "timeBasis": "published",
-        "verification": "AIHOT 摘要 · 原文可查",
-        "visual": {
-          "entities": [
-            {
-              "name": "OpenAI",
-              "asset": "/assets/identities/openai.jpg",
-              "assetSource": "https://x.com/OpenAI",
-              "tone": "#e6eeea"
-            }
-          ],
-          "caption": "AI 动态",
-          "author": {
-            "name": "Tibo Sottiaux",
-            "asset": "/assets/identities/thsottiaux.jpg",
-            "assetSource": "https://x.com/thsottiaux",
-            "tone": "#e9e4dc"
-          }
-        }
-      },
-      {
-        "id": "aihot-w447fc8x15ybxyh745b5h0ajy",
-        "title": "Sam Altman 提出应限制超级智能相对人类的智能上限",
-        "brief": "Sam Altman 提出需要对超级智能相对于人类的智能水平设置限制，随着安全措施可信度和人类能力提升，限制可逐步放宽。",
-        "summary": "Sam Altman 提出需要对超级智能相对于人类的智能水平设置限制，随着安全措施可信度和人类能力提升，限制可逐步放宽。",
-        "category": "AI 动态",
-        "topic": "AI 产品",
-        "priority": "normal",
-        "platform": "X",
-        "authorHandle": "sama",
-        "sourceGroup": "行业与创业",
-        "sourceName": "Sam Altman · @sama",
-        "feedName": "X：Sam Altman (@sama)",
-        "sourceUrl": "https://x.com/sama/status/2127475421830852976",
-        "aggregateUrl": "https://aihot.news/items/w447fc8x15ybxyh745b5h0ajy",
-        "acquiredVia": "AIHot",
-        "publishedAt": "2026-11-30T18:50:41.000Z",
-        "timeBasis": "published",
-        "verification": "AIHOT 摘要 · 原文可查",
-        "visual": {
-          "entities": [
-            {
-              "name": "Sam Altman",
-              "asset": "/assets/identities/sama.jpg",
-              "assetSource": "https://x.com/sama",
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "AI 动态",
-          "author": {
-            "name": "Sam Altman",
-            "asset": "/assets/identities/sama.jpg",
-            "assetSource": "https://x.com/sama",
-            "tone": "#e9e4dc"
-          }
-        }
-      },
-      {
-        "id": "aihot-qdmhsk2dec03w36xo2kcm44ks",
-        "title": "OpenAI 的 Greg Brockman 提议对超级智能相对人类的智能程度设定演进式上限",
-        "brief": "OpenAI 总裁 Greg Brockman 表示，随着 AI 模型变强，业界对安全、安保与对齐需要共享标准的共识正在增长。",
-        "summary": "OpenAI 总裁 Greg Brockman 表示，随着 AI 模型变强，业界对安全、安保与对齐需要共享标准的共识正在增长。",
-        "category": "AI 动态",
+        "id": "aihot-hn2xg88ijty9kaqbkizopy71e",
+        "title": "OpenAI 发布 GPT-6.2 Cyber 并扩大与 AWS 合作，提供 2500 万美元 AWS credits",
+        "brief": "OpenAI 发布具备网络安全能力、token 使用更高效的 GPT-6.2 Cyber，并扩大与 AWS 的合作，为 essential-services 领域的网络安全用例资助最高 2500 万美元 AWS credits，双方将通过联合 forward-deployed engineering 直接服务客户。",
+        "summary": "OpenAI 发布具备网络安全能力、token 使用更高效的 GPT-6.2 Cyber，并扩大与 AWS 的合作，为 essential-services 领域的网络安全用例资助最高 2500 万美元 AWS credits，双方将通过联合 forward-deployed engineering 直接服务客户。",
+        "category": "行业观察",
         "topic": "AI 产品",
         "priority": "normal",
         "platform": "X",
@@ -231,10 +157,10 @@
         "sourceGroup": "行业与创业",
         "sourceName": "Greg Brockman · @gdb",
         "feedName": "X：Greg Brockman (@gdb)",
-        "sourceUrl": "https://x.com/gdb/status/2127474022829216009",
-        "aggregateUrl": "https://aihot.news/items/qdmhsk2dec03w36xo2kcm44ks",
+        "sourceUrl": "https://x.com/gdb/status/2127922680372633952",
+        "aggregateUrl": "https://aihot.news/items/hn2xg88ijty9kaqbkizopy71e",
         "acquiredVia": "AIHot",
-        "publishedAt": "2026-11-30T18:45:08.000Z",
+        "publishedAt": "2026-12-02T00:27:56.000Z",
         "timeBasis": "published",
         "verification": "AIHOT 摘要 · 原文可查",
         "visual": {
@@ -246,7 +172,7 @@
               "tone": "#e6eeea"
             }
           ],
-          "caption": "AI 动态",
+          "caption": "行业观察",
           "author": {
             "name": "Greg Brockman",
             "asset": "/assets/identities/gdb.jpg",
@@ -256,22 +182,22 @@
         }
       },
       {
-        "id": "aihot-l77ohn4dldenwtlvv62apeto2",
-        "title": "Perplexity 智能体完成电路板全流程",
-        "brief": "Perplexity Teammates 能设计硬件、下单采购零件、调试固件问题并搭建遥测日志。",
-        "summary": "Perplexity Teammates 能设计硬件、下单采购零件、调试固件问题并搭建遥测日志。",
-        "category": "AI 动态",
-        "topic": "Agent",
+        "id": "aihot-jdq6yrhk0lu6wo5plpyj90yon",
+        "title": "Perplexity 网页应用可转为桌面应用",
+        "brief": "在 Perplexity 上构建的网页应用，现在可以变成独立的桌面应用了。",
+        "summary": "在 Perplexity 上构建的网页应用，现在可以变成独立的桌面应用了。",
+        "category": "产品动态",
+        "topic": "AI 产品",
         "priority": "normal",
         "platform": "X",
         "authorHandle": "AravSrinivas",
         "sourceGroup": "行业与创业",
         "sourceName": "Aravind Srinivas · @AravSrinivas",
         "feedName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
-        "sourceUrl": "https://x.com/AravSrinivas/status/2127578853849903555",
-        "aggregateUrl": "https://aihot.news/items/l77ohn4dldenwtlvv62apeto2",
+        "sourceUrl": "https://x.com/AravSrinivas/status/2127824990779408592",
+        "aggregateUrl": "https://aihot.news/items/jdq6yrhk0lu6wo5plpyj90yon",
         "acquiredVia": "AIHot",
-        "publishedAt": "2026-12-01T01:41:41.000Z",
+        "publishedAt": "2026-12-01T17:59:45.000Z",
         "timeBasis": "published",
         "verification": "AIHOT 摘要 · 原文可查",
         "visual": {
@@ -283,7 +209,7 @@
               "tone": "#dcebea"
             }
           ],
-          "caption": "AI 动态",
+          "caption": "产品动态",
           "author": {
             "name": "Aravind Srinivas",
             "asset": "/assets/identities/aravsrinivas.jpg",
@@ -333,95 +259,58 @@
     "ranking": [
       {
         "rank": 1,
-        "id": "v8ll2kxqcobo35vsfut7bu42i",
-        "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
-        "sourceName": "Dario Amodei：Blog（网页）",
-        "sourceUrl": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "aihotUrl": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
-        "storyUrl": "https://aihot.news/story/03c0909d-80e6-4593-803c-f10a5af664bd",
+        "id": "iqb8bdk0zq0ou8gmb77xx2ap6",
+        "title": "Amazon 发布首个开源权重模型 Ergo",
+        "sourceName": "The Decoder：AI News（RSS）",
+        "sourceUrl": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+        "aihotUrl": "https://aihot.news/items/iqb8bdk0zq0ou8gmb77xx2ap6",
+        "storyUrl": "https://aihot.news/story/0ff167e3-98d9-4102-b8fe-9b56fa172386",
         "sourceCount": 8,
-        "participantCount": 45,
-        "latestAt": "2026-11-30T23:55:19.000Z",
+        "participantCount": 59,
+        "latestAt": "2026-12-02T06:25:46.000Z",
         "expanded": true,
-        "latest": "Dario Amodei 发文提出 AI 立法五原则，Anthropic 将下一代模型预训练推迟至少六周",
+        "latest": "Amazon 发布 1.1T 参数开源权重 MoE 编码模型 Ergo",
         "reports": [
           {
-            "title": "Dario Amodei 发文提出 AI 立法五原则，Anthropic 将下一代模型预训练推迟至少六周",
-            "sourceName": "X：indigo (@indigox)",
-            "sourceUrl": "https://x.com/indigox/status/2127552085562626206",
-            "aihotUrl": "https://aihot.news/items/n9u31xhbqqaecqnzco74kdk3p",
-            "publishedAt": "2026-11-30T23:55:19.000Z"
+            "title": "Amazon 发布 1.1T 参数开源权重 MoE 编码模型 Ergo",
+            "sourceName": "MarkTechPost（RSS）",
+            "sourceUrl": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+            "aihotUrl": "https://aihot.news/items/ag222gnhbe4vuesp57hh0ox37",
+            "publishedAt": "2026-12-02T06:25:46.000Z"
           },
           {
-            "title": "Anthropic 推迟下一代模型预训练并推进安全举措，Amodei 提议以立法约束前沿模型迭代",
-            "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-            "sourceUrl": "https://x.com/rohanpaul_ai/status/2127546103935783272",
-            "aihotUrl": "https://aihot.news/items/vd42odskp4vr9jm965kgix0r5",
-            "publishedAt": "2026-11-30T23:31:33.000Z"
-          },
-          {
-            "title": "Anthropic 推迟下一代模型预训练六周以应对安全与对齐问题",
-            "sourceName": "Ars Technica：AI（RSS）",
-            "sourceUrl": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-            "aihotUrl": "https://aihot.news/items/k53v6wty7t1eega62v8sxzex7",
-            "publishedAt": "2026-11-30T17:22:08.000Z"
-          }
-        ],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "Anthropic",
-              "asset": "/assets/identities/anthropicai.jpg",
-              "assetSource": "https://x.com/AnthropicAI",
-              "tone": "#eddfd0"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 2,
-        "id": "d5k1tq2gbskrefb6s5d7lhfrc",
-        "title": "Cursor 更名 Grok Build 并宣布从零重写",
-        "sourceName": "Grok：News（网页）",
-        "sourceUrl": "https://grok.com/news/cursor-is-now-grok-build",
-        "aihotUrl": "https://aihot.news/items/d5k1tq2gbskrefb6s5d7lhfrc",
-        "storyUrl": "https://aihot.news/story/f4ad855d-fcbb-4f2a-ac53-d30005635b8c",
-        "sourceCount": 5,
-        "participantCount": 34,
-        "latestAt": "2026-11-30T23:39:07.000Z",
-        "expanded": true,
-        "latest": "Cursor 重写为 Grok Build，性能提升 3-10x",
-        "reports": [
-          {
-            "title": "Cursor 重写为 Grok Build，性能提升 3-10x",
-            "sourceName": "X：SpaceX Super Intelligence (@SpaceXSI)",
-            "sourceUrl": "https://x.com/SpaceXSI/status/2127548009206669335",
-            "aihotUrl": "https://aihot.news/items/ofk4vfshes874075shbeejjz1",
-            "publishedAt": "2026-11-30T23:39:07.000Z"
-          },
-          {
-            "title": "Cursor 更名为 Grok Build，智能体窗口响应速度提升 3 倍",
+            "title": "亚马逊发布开放权重推理模型 Ergo，称比 Kimi K3.1 Pro 快 50%、成本低约 10%",
             "sourceName": "IT之家·人工智能",
-            "sourceUrl": "https://www.ithome.com/1/034/760.htm",
-            "aihotUrl": "https://aihot.news/items/shh1yv9h9c3xyzb127m7tmldt",
-            "publishedAt": "2026-11-30T22:48:20.660Z"
+            "sourceUrl": "https://www.ithome.com/1/035/434.htm",
+            "aihotUrl": "https://aihot.news/items/zoep20gv2inceogc65blj1uq7",
+            "publishedAt": "2026-12-02T01:42:34.087Z"
           },
           {
-            "title": "SpaceXSI 将 Cursor 并入 Grok Build，8 月以 600 亿美元收购的品牌将退役",
-            "sourceName": "The Decoder：AI News（RSS）",
-            "sourceUrl": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-            "aihotUrl": "https://aihot.news/items/psno4ukocc40613dhldwiv761",
-            "publishedAt": "2026-11-30T20:00:35.000Z"
+            "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+            "sourceName": "Latent Space（RSS）",
+            "sourceUrl": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+            "aihotUrl": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+            "publishedAt": "2026-12-02T00:02:51.000Z"
           }
         ],
-        "related": [],
+        "related": [
+          {
+            "title": "Amazon Ergo登顶美国开放权重模型评测",
+            "storyUrl": "https://aihot.news/story/2c5df638-8147-4670-890c-a055ab854ceb"
+          },
+          {
+            "title": "Arena 将 Amazon Ergo 纳入 Agent Arena 评测",
+            "storyUrl": "https://aihot.news/story/7a8c9c5b-2be3-42d1-82e1-d8e7bef54114"
+          },
+          {
+            "title": "Amazon Ergo 1.0 上架 Vercel AI Gateway",
+            "storyUrl": "https://aihot.news/story/e10872fd-d484-41b2-9884-6f8e8ca1a4c0"
+          }
+        ],
         "visual": {
           "entities": [
             {
-              "name": "Grok：News（网页）",
+              "name": "The Decoder：AI News（RSS）",
               "asset": null,
               "assetSource": null,
               "tone": "#e9e4dc"
@@ -432,39 +321,39 @@
         }
       },
       {
-        "rank": 3,
+        "rank": 2,
         "id": "ozkgyrhgjproaq8kp1mpin5gf",
         "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
         "sourceName": "Cloudflare AI 博客",
         "sourceUrl": "https://blog.cloudflare.com/pq-is-still-safe/",
         "aihotUrl": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf",
         "storyUrl": "https://aihot.news/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523",
-        "sourceCount": 4,
-        "participantCount": 29,
-        "latestAt": "2026-12-01T05:47:01.017Z",
+        "sourceCount": 8,
+        "participantCount": 46,
+        "latestAt": "2026-12-01T21:07:43.000Z",
         "expanded": true,
-        "latest": "21 位密码学家组成 CIRG 评估 Anthropic 格密码研究：具学术价值、尚无现实威胁",
+        "latest": "Anthropic 发布四篇密码学论文，称 2048-bit RSA 标准目前仍然安全",
         "reports": [
           {
-            "title": "Anthropic 未发布 Claude 模型发现格密码理论弱点，OpenAI 限制内部 AI 密码学研究",
-            "sourceName": "The Decoder：AI News（RSS）",
-            "sourceUrl": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
-            "aihotUrl": "https://aihot.news/items/icreivzqjm0qkkuoj9irsriqq",
-            "publishedAt": "2026-12-01T10:37:11.000Z"
+            "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+            "sourceName": "Latent Space（RSS）",
+            "sourceUrl": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+            "aihotUrl": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+            "publishedAt": "2026-12-02T00:02:51.000Z"
           },
           {
-            "title": "21 位密码学家组成 CIRG 评估 Anthropic 格密码研究：具学术价值、尚无现实威胁",
-            "sourceName": "IT之家·人工智能",
-            "sourceUrl": "https://www.ithome.com/1/034/975.htm",
-            "aihotUrl": "https://aihot.news/items/d11jxgkt1d2sbehde4i5f6yjl",
-            "publishedAt": "2026-12-01T05:47:01.017Z"
+            "title": "Anthropic 发布四篇密码学论文，称 2048-bit RSA 标准目前仍然安全",
+            "sourceName": "The Verge：AI（RSS）",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+            "aihotUrl": "https://aihot.news/items/rrtmgwrsiwtmbx75k7admu5sp",
+            "publishedAt": "2026-12-01T21:07:43.000Z"
           },
           {
-            "title": "Anthropic 发布格密码论文：未发布 Claude 模型发现针对 ML-KEM 和 ML-DSA 的理论量子攻击",
-            "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-            "sourceUrl": "https://x.com/rohanpaul_ai/status/2127609490690511285",
-            "aihotUrl": "https://aihot.news/items/s94l87q194tnc45t4dys3y5yw",
-            "publishedAt": "2026-12-01T03:43:26.000Z"
+            "title": "别被夸张标题带偏：Anthropic 参与撰写的加密论文到底说了什么",
+            "sourceName": "Ars Technica：AI（RSS）",
+            "sourceUrl": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+            "aihotUrl": "https://aihot.news/items/pl37ely9w7ks9fdz11cys7464",
+            "publishedAt": "2026-12-01T19:17:08.000Z"
           }
         ],
         "related": [
@@ -487,7 +376,169 @@
         }
       },
       {
+        "rank": 3,
+        "id": "ffrrvz6zmq5axo865jlny7d6w",
+        "title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
+        "sourceName": "NVIDIA：Newsroom（RSS）",
+        "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+        "aihotUrl": "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w",
+        "storyUrl": "https://aihot.news/story/f97b9a06-2447-4438-9704-de9f48e34000",
+        "sourceCount": 7,
+        "participantCount": 30,
+        "latestAt": "2026-12-01T21:31:12.000Z",
+        "expanded": true,
+        "latest": "Nvidia 与 SpaceX 联合发布太空版计算机系统 Kyber Galaxy，SpaceX 计划每年发射 190 亿美元芯片",
+        "reports": [
+          {
+            "title": "NVIDIA GTC DC：Ian Buck 发布 Kyber Galaxy 轨道计算系统与 DSX POD 等多项基础设施产品",
+            "sourceName": "NVIDIA Blog（RSS）",
+            "sourceUrl": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+            "aihotUrl": "https://aihot.news/items/hrtx9r3w5xqf9robg4pim5mea",
+            "publishedAt": "2026-12-01T22:12:59.000Z"
+          },
+          {
+            "title": "Nvidia 与 SpaceX 联合发布太空版计算机系统 Kyber Galaxy，SpaceX 计划每年发射 190 亿美元芯片",
+            "sourceName": "TechCrunch：AI（RSS）",
+            "sourceUrl": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+            "aihotUrl": "https://aihot.news/items/y3bmuatbz8fhaxcp5veqcs2wt",
+            "publishedAt": "2026-12-01T21:31:12.000Z"
+          },
+          {
+            "title": "Nvidia 将 72-GPU Kyber 机架缩至三分之一",
+            "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+            "sourceUrl": "https://x.com/rohanpaul_ai/status/2127858790733385973",
+            "aihotUrl": "https://aihot.news/items/l8nbxqmewytsdcw0lvn7qqu6y",
+            "publishedAt": "2026-12-01T20:14:04.000Z"
+          }
+        ],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "asset": "/assets/identities/nvidia.jpg",
+              "assetSource": "https://x.com/nvidia",
+              "tone": "#e7edda"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
         "rank": 4,
+        "id": "d5k1tq2gbskrefb6s5d7lhfrc",
+        "title": "Cursor 更名 Grok Build 并宣布从零重写",
+        "sourceName": "Grok：News（网页）",
+        "sourceUrl": "https://grok.com/news/cursor-is-now-grok-build",
+        "aihotUrl": "https://aihot.news/items/d5k1tq2gbskrefb6s5d7lhfrc",
+        "storyUrl": "https://aihot.news/story/f4ad855d-fcbb-4f2a-ac53-d30005635b8c",
+        "sourceCount": 5,
+        "participantCount": 41,
+        "latestAt": "2026-12-01T16:47:25.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "Grok：News（网页）",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 5,
+        "id": "v8ll2kxqcobo35vsfut7bu42i",
+        "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
+        "sourceName": "Dario Amodei：Blog（网页）",
+        "sourceUrl": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "aihotUrl": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
+        "storyUrl": "https://aihot.news/story/03c0909d-80e6-4593-803c-f10a5af664bd",
+        "sourceCount": 7,
+        "participantCount": 47,
+        "latestAt": "2026-11-30T23:55:19.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "Anthropic",
+              "asset": "/assets/identities/anthropicai.jpg",
+              "assetSource": "https://x.com/AnthropicAI",
+              "tone": "#eddfd0"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 6,
+        "id": "dty6g0cbqyqw94lwnyc6r6qg2",
+        "title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
+        "sourceName": "Google DeepMind：Blog（RSS）",
+        "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "aihotUrl": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+        "storyUrl": "https://aihot.news/story/e5f57401-b8fe-4ac8-8f86-e1fb1251a765",
+        "sourceCount": 4,
+        "participantCount": 22,
+        "latestAt": "2026-12-02T06:54:35.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "Google DeepMind",
+              "asset": "/assets/identities/googledeepmind.jpg",
+              "assetSource": "https://x.com/GoogleDeepMind",
+              "tone": "#e4eaf4"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 7,
+        "id": "v3h3v8b98rs158cldei2dgxf4",
+        "title": "阶跃星辰发布 Step 5，上线 Qoder、CommandCodeAI 与 OpenRouter",
+        "sourceName": "X：阶跃星辰 StepFun (@StepFun_ai)",
+        "sourceUrl": "https://x.com/StepFun_ai/status/2127593712020799889",
+        "aihotUrl": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+        "storyUrl": "https://aihot.news/story/3149d335-2d9b-4de3-a506-e8ee14bacdbf",
+        "sourceCount": 4,
+        "participantCount": 20,
+        "latestAt": "2026-12-01T13:03:01.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "X：阶跃星辰 StepFun (@StepFun_ai)",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 8,
         "id": "fpgrp59hbnai4o8zc1wuca5iw",
         "title": "AWS 推出 Quick 三款 AI 办公应用",
         "sourceName": "TechCrunch：AI（RSS）",
@@ -495,7 +546,7 @@
         "aihotUrl": "https://aihot.news/items/fpgrp59hbnai4o8zc1wuca5iw",
         "storyUrl": "https://aihot.news/story/5fd6c55d-2625-4c34-b193-0d3f9321e118",
         "sourceCount": 6,
-        "participantCount": 27,
+        "participantCount": 28,
         "latestAt": "2026-11-30T22:51:52.000Z",
         "expanded": false,
         "latest": "",
@@ -515,128 +566,16 @@
         }
       },
       {
-        "rank": 5,
-        "id": "yyd2gojnyx854l0x6zjzmgrq4",
-        "title": "OpenAI 提出为超级智能设智能上限",
-        "sourceName": "OpenAI 官网动态",
-        "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-        "aihotUrl": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
-        "storyUrl": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322",
-        "sourceCount": 4,
-        "participantCount": 22,
-        "latestAt": "2026-11-30T21:17:40.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "OpenAI",
-              "asset": "/assets/identities/openai.jpg",
-              "assetSource": "https://x.com/OpenAI",
-              "tone": "#e6eeea"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 6,
-        "id": "iofe1mxlvbgk8liiwyrcs5ew3",
-        "title": "火山引擎发布 Seed Audio 1.5 音频模型",
-        "sourceName": "字节 Seed 研究动态",
-        "sourceUrl": "https://seed.bytedance.com/zh/blog/%E4%BB%8E%E9%9F%B3%E9%A2%91%E5%88%9B%E4%BD%9C%E8%B5%B0%E5%90%91%E4%B8%93%E4%B8%9A%E7%94%9F%E4%BA%A7-seed-audio-1-5-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
-        "aihotUrl": "https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3",
-        "storyUrl": "https://aihot.news/story/e584ffe8-f693-4f82-89a3-01cf63a9cdc3",
-        "sourceCount": 7,
-        "participantCount": 19,
-        "latestAt": "2026-12-01T05:15:35.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "字节 Seed 研究动态",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 7,
-        "id": "m846yjxe1sc9jrcoq9zposhzx",
-        "title": "中国扩大机器人及零部件出口管制",
-        "sourceName": "Ars Technica：AI（RSS）",
-        "sourceUrl": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-        "aihotUrl": "https://aihot.news/items/m846yjxe1sc9jrcoq9zposhzx",
-        "storyUrl": "https://aihot.news/story/a3952dee-e856-47be-9d99-b40cdea362cd",
-        "sourceCount": 2,
-        "participantCount": 19,
-        "latestAt": "2026-12-01T07:01:21.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "Ars Technica：AI（RSS）",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 8,
-        "id": "n5vkiegbrmyozh964yaxxiyq7",
-        "title": "数学家警告AI或威胁RSA加密",
-        "sourceName": "Hacker News：AI 热帖",
-        "sourceUrl": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-        "aihotUrl": "https://aihot.news/items/n5vkiegbrmyozh964yaxxiyq7",
-        "storyUrl": "https://aihot.news/story/04ee4171-a508-4e8c-afaf-ce1cf5492560",
-        "sourceCount": 1,
-        "participantCount": 22,
-        "latestAt": "2026-11-30T19:10:31.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "Hacker News：AI 热帖",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
         "rank": 9,
-        "id": "bkytfrcd1r0w2h67we96xfsiy",
-        "title": "NVIDIA设国家安全委员会并扩大芯片出口合规",
-        "sourceName": "NVIDIA：Newsroom（RSS）",
-        "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-        "aihotUrl": "https://aihot.news/items/bkytfrcd1r0w2h67we96xfsiy",
-        "storyUrl": "https://aihot.news/story/660af131-7796-42c8-9ef5-bd6b6d372142",
-        "sourceCount": 3,
-        "participantCount": 17,
-        "latestAt": "2026-11-30T20:14:07.000Z",
+        "id": "ad7vg3afd3adoivb1d5xzzqcz",
+        "title": "DeepSeek开源昇腾平台生产级推理代码",
+        "sourceName": "公众号：DeepSeek（深度求索）",
+        "sourceUrl": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg",
+        "aihotUrl": "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz",
+        "storyUrl": "https://aihot.news/story/ce060ce8-bcba-430b-b64b-ea0bb9cb2991",
+        "sourceCount": 2,
+        "participantCount": 14,
+        "latestAt": "2026-12-01T12:35:48.363Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -644,10 +583,10 @@
         "visual": {
           "entities": [
             {
-              "name": "NVIDIA",
-              "asset": "/assets/identities/nvidia.jpg",
-              "assetSource": "https://x.com/nvidia",
-              "tone": "#e7edda"
+              "name": "公众号：DeepSeek（深度求索）",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
             }
           ],
           "caption": "热点",
@@ -656,15 +595,15 @@
       },
       {
         "rank": 10,
-        "id": "v3h3v8b98rs158cldei2dgxf4",
-        "title": "阶跃星辰发布 Step 5，上线 Qoder 与 CommandCodeAI",
-        "sourceName": "X：阶跃星辰 StepFun (@StepFun_ai)",
-        "sourceUrl": "https://x.com/StepFun_ai/status/2127593712020799889",
-        "aihotUrl": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
-        "storyUrl": "https://aihot.news/story/3149d335-2d9b-4de3-a506-e8ee14bacdbf",
-        "sourceCount": 4,
-        "participantCount": 15,
-        "latestAt": "2026-12-01T04:15:45.000Z",
+        "id": "qu0rz0b6kmxvlr63gh4cbjhk8",
+        "title": "百度开源文心 Unlimited SVG 图像转矢量模型",
+        "sourceName": "IT之家·人工智能",
+        "sourceUrl": "https://www.ithome.com/1/035/053.htm",
+        "aihotUrl": "https://aihot.news/items/qu0rz0b6kmxvlr63gh4cbjhk8",
+        "storyUrl": "https://aihot.news/story/b5af680b-485c-41dd-aca3-18a80b58e4bb",
+        "sourceCount": 2,
+        "participantCount": 17,
+        "latestAt": "2026-12-02T10:11:11.000Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -672,7 +611,7 @@
         "visual": {
           "entities": [
             {
-              "name": "X：阶跃星辰 StepFun (@StepFun_ai)",
+              "name": "IT之家·人工智能",
               "asset": null,
               "assetSource": null,
               "tone": "#e9e4dc"
@@ -686,8 +625,8 @@
   },
   "live": {
     "status": "ok",
-    "checkedAt": "2026-12-01T11:55:08.702Z",
-    "nextCheckAt": 1796126408702,
+    "checkedAt": "2026-12-02T10:40:59.116Z",
+    "nextCheckAt": 1796208359116,
     "intervalSeconds": 300,
     "message": ""
   }
