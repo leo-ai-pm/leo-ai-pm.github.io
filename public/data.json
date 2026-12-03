@@ -1,7 +1,7 @@
 {
-  "date": "2026年12月2日",
+  "date": "2026年12月3日",
   "demo": false,
-  "updatedAt": "2026-12-02T10:40:59.116Z",
+  "updatedAt": "2026-12-03T12:56:38.944Z",
   "editionLabel": "AIHOT 2.0 · 个人阅读版",
   "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
   "sync": {
@@ -12,8 +12,8 @@
     "rankingUrl": "https://aihot.news/hot",
     "sourcePoolPages": 3,
     "poolHasMore": false,
-    "received": 217,
-    "latestCount": 2,
+    "received": 231,
+    "latestCount": 5,
     "archiveCount": 1,
     "peopleStatus": "ok"
   },
@@ -38,8 +38,8 @@
         "group": "产品与工程",
         "focus": "Codex 与 AI 产品开发",
         "url": "https://x.com/thsottiaux",
-        "matched": 0,
-        "status": "本次未检出"
+        "matched": 1,
+        "status": "本次收录"
       },
       {
         "handle": "karpathy",
@@ -83,8 +83,8 @@
         "group": "产品与工程",
         "focus": "开发者产品与应用工程",
         "url": "https://x.com/sherwinwu",
-        "matched": 0,
-        "status": "本次未检出"
+        "matched": 1,
+        "status": "本次收录"
       },
       {
         "handle": "emollick",
@@ -110,8 +110,8 @@
         "group": "行业与创业",
         "focus": "模型发布与行业方向",
         "url": "https://x.com/sama",
-        "matched": 0,
-        "status": "本次未检出"
+        "matched": 1,
+        "status": "本次收录"
       },
       {
         "handle": "gdb",
@@ -119,7 +119,7 @@
         "group": "行业与创业",
         "focus": "模型能力与产品动态",
         "url": "https://x.com/gdb",
-        "matched": 2,
+        "matched": 3,
         "status": "本次收录"
       },
       {
@@ -128,7 +128,7 @@
         "group": "行业与创业",
         "focus": "AI 搜索与产品创业",
         "url": "https://x.com/AravSrinivas",
-        "matched": 3,
+        "matched": 8,
         "status": "本次收录"
       },
       {
@@ -144,10 +144,121 @@
   },
   "items": [
     {
-      "id": "aihot-hn2xg88ijty9kaqbkizopy71e",
-      "title": "OpenAI 发布 GPT-6.2 Cyber 并扩大与 AWS 合作，提供 2500 万美元 AWS credits",
-      "brief": "OpenAI 发布具备网络安全能力、token 使用更高效的 GPT-6.2 Cyber，并扩大与 AWS 的合作，为 essential-services 领域的网络安全用例资助最高 2500 万美元 AWS credits，双方将通过联合 forward-deployed engineering 直接服务客户。",
-      "summary": "OpenAI 发布具备网络安全能力、token 使用更高效的 GPT-6.2 Cyber，并扩大与 AWS 的合作，为 essential-services 领域的网络安全用例资助最高 2500 万美元 AWS credits，双方将通过联合 forward-deployed engineering 直接服务客户。",
+      "id": "aihot-cdudjm0wlbnu1qxj9mtvau5bb",
+      "title": "OpenAI 将 Dots 扩展至 Plus 等订阅计划并向欧洲地区开放",
+      "brief": "作者引用 OpenAI 公告，Dots 现已包含在 Plus、Pro、Business 和 Enterprise 计划中，并覆盖 EU、英国、冰岛、挪威、瑞士和列支敦士登，正在 ChatGPT 中逐步推出。",
+      "summary": "作者引用 OpenAI 公告，Dots 现已包含在 Plus、Pro、Business 和 Enterprise 计划中，并覆盖 EU、英国、冰岛、挪威、瑞士和列支敦士登，正在 ChatGPT 中逐步推出。",
+      "category": "产品动态",
+      "topic": "AI 产品",
+      "priority": "normal",
+      "platform": "X",
+      "authorHandle": "thsottiaux",
+      "sourceGroup": "产品与工程",
+      "sourceName": "Tibo Sottiaux · @thsottiaux",
+      "feedName": "X：Tibo (@thsottiaux)",
+      "sourceUrl": "https://x.com/thsottiaux/status/2128180097371021400",
+      "aggregateUrl": "https://aihot.news/items/cdudjm0wlbnu1qxj9mtvau5bb",
+      "acquiredVia": "AIHot",
+      "publishedAt": "2026-12-02T17:30:49.000Z",
+      "timeBasis": "published",
+      "verification": "AIHOT 摘要 · 原文可查",
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "产品动态",
+        "author": {
+          "name": "Tibo Sottiaux",
+          "asset": "/assets/identities/thsottiaux.jpg",
+          "assetSource": "https://x.com/thsottiaux",
+          "tone": "#e9e4dc"
+        }
+      }
+    },
+    {
+      "id": "aihot-iljcf7t1ne7emh2shvz0ieniq",
+      "title": "Sherwin Wu 引用 Ilya Sutskever 观点：唯智能论会让你过得很惨",
+      "brief": "Sherwin Wu 转发 @saranormous 的分析并引用 Ilya Sutskever 的话：把智能置于一切人类品质之上会让日子不好过。",
+      "summary": "Sherwin Wu 转发 @saranormous 的分析并引用 Ilya Sutskever 的话：把智能置于一切人类品质之上会让日子不好过。",
+      "category": "AI 动态",
+      "topic": "AI 产品",
+      "priority": "normal",
+      "platform": "X",
+      "authorHandle": "sherwinwu",
+      "sourceGroup": "产品与工程",
+      "sourceName": "Sherwin Wu · @sherwinwu",
+      "feedName": "X：Sherwin Wu（@sherwinwu）",
+      "sourceUrl": "https://x.com/sherwinwu/status/2128184688145727951",
+      "aggregateUrl": "https://aihot.news/items/iljcf7t1ne7emh2shvz0ieniq",
+      "acquiredVia": "AIHot",
+      "publishedAt": "2026-12-02T17:49:04.000Z",
+      "timeBasis": "published",
+      "verification": "AIHOT 摘要 · 原文可查",
+      "visual": {
+        "entities": [
+          {
+            "name": "Sherwin Wu",
+            "asset": "/assets/identities/sherwinwu.jpg",
+            "assetSource": "https://x.com/sherwinwu",
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "AI 动态",
+        "author": {
+          "name": "Sherwin Wu",
+          "asset": "/assets/identities/sherwinwu.jpg",
+          "assetSource": "https://x.com/sherwinwu",
+          "tone": "#e9e4dc"
+        }
+      }
+    },
+    {
+      "id": "aihot-bwz6zdodjaarq9w8x7cfl02cl",
+      "title": "OpenAI 将 Dots 加入 ChatGPT Plus 并覆盖欧盟地区",
+      "brief": "Sam Altman 宣布 Dots 当日起进入 ChatGPT Plus，并覆盖欧盟。",
+      "summary": "Sam Altman 宣布 Dots 当日起进入 ChatGPT Plus，并覆盖欧盟。",
+      "category": "产品动态",
+      "topic": "AI 产品",
+      "priority": "normal",
+      "platform": "X",
+      "authorHandle": "sama",
+      "sourceGroup": "行业与创业",
+      "sourceName": "Sam Altman · @sama",
+      "feedName": "X：Sam Altman (@sama)",
+      "sourceUrl": "https://x.com/sama/status/2128248766792618217",
+      "aggregateUrl": "https://aihot.news/items/bwz6zdodjaarq9w8x7cfl02cl",
+      "acquiredVia": "AIHot",
+      "publishedAt": "2026-12-02T22:03:41.000Z",
+      "timeBasis": "published",
+      "verification": "AIHOT 摘要 · 原文可查",
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "产品动态",
+        "author": {
+          "name": "Sam Altman",
+          "asset": "/assets/identities/sama.jpg",
+          "assetSource": "https://x.com/sama",
+          "tone": "#e9e4dc"
+        }
+      }
+    },
+    {
+      "id": "aihot-ua15sf3loqssqkgrec0l569pd",
+      "title": "OpenAI 与 Salesforce 扩大合作推出 ChatGPTforce",
+      "brief": "推出 ChatGPTforce——扩大我们与 @salesforce 的合作",
+      "summary": "推出 ChatGPTforce——扩大我们与 @salesforce 的合作",
       "category": "行业观察",
       "topic": "AI 产品",
       "priority": "normal",
@@ -156,10 +267,10 @@
       "sourceGroup": "行业与创业",
       "sourceName": "Greg Brockman · @gdb",
       "feedName": "X：Greg Brockman (@gdb)",
-      "sourceUrl": "https://x.com/gdb/status/2127922680372633952",
-      "aggregateUrl": "https://aihot.news/items/hn2xg88ijty9kaqbkizopy71e",
+      "sourceUrl": "https://x.com/gdb/status/2128346455891222668",
+      "aggregateUrl": "https://aihot.news/items/ua15sf3loqssqkgrec0l569pd",
       "acquiredVia": "AIHot",
-      "publishedAt": "2026-12-02T00:27:56.000Z",
+      "publishedAt": "2026-12-03T04:31:52.000Z",
       "timeBasis": "published",
       "verification": "AIHOT 摘要 · 原文可查",
       "visual": {
@@ -181,11 +292,11 @@
       }
     },
     {
-      "id": "aihot-jdq6yrhk0lu6wo5plpyj90yon",
-      "title": "Perplexity 网页应用可转为桌面应用",
-      "brief": "在 Perplexity 上构建的网页应用，现在可以变成独立的桌面应用了。",
-      "summary": "在 Perplexity 上构建的网页应用，现在可以变成独立的桌面应用了。",
-      "category": "产品动态",
+      "id": "aihot-bplt00aiey2ivl6gyt6hbmd3d",
+      "title": "Perplexity Context API 用 $0.24 读取 241 个 NOAA 浮标页面并生成 3D 海浪可视化",
+      "brief": "作者引用 @jeffgrimes9 的案例：用 Perplexity Context API 读取 NOAA 天气浮标网页，并根据文本中的波浪测量数据绘制 3D 海面。",
+      "summary": "作者引用 @jeffgrimes9 的案例：用 Perplexity Context API 读取 NOAA 天气浮标网页，并根据文本中的波浪测量数据绘制 3D 海面。",
+      "category": "实践与观点",
       "topic": "AI 产品",
       "priority": "normal",
       "platform": "X",
@@ -193,10 +304,10 @@
       "sourceGroup": "行业与创业",
       "sourceName": "Aravind Srinivas · @AravSrinivas",
       "feedName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
-      "sourceUrl": "https://x.com/AravSrinivas/status/2127824990779408592",
-      "aggregateUrl": "https://aihot.news/items/jdq6yrhk0lu6wo5plpyj90yon",
+      "sourceUrl": "https://x.com/AravSrinivas/status/2128284538665332740",
+      "aggregateUrl": "https://aihot.news/items/bplt00aiey2ivl6gyt6hbmd3d",
       "acquiredVia": "AIHot",
-      "publishedAt": "2026-12-01T17:59:45.000Z",
+      "publishedAt": "2026-12-03T00:25:50.000Z",
       "timeBasis": "published",
       "verification": "AIHOT 摘要 · 原文可查",
       "visual": {
@@ -208,7 +319,7 @@
             "tone": "#dcebea"
           }
         ],
-        "caption": "产品动态",
+        "caption": "实践与观点",
         "author": {
           "name": "Aravind Srinivas",
           "asset": "/assets/identities/aravsrinivas.jpg",
@@ -258,38 +369,88 @@
   "ranking": [
     {
       "rank": 1,
+      "id": "zdjrszsvuvk9l9rdbehkvwit4",
+      "title": "八家科技公司联合支持后量子密码迁移",
+      "sourceName": "Anthropic：Newsroom（网页）",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "aihotUrl": "https://aihot.news/items/zdjrszsvuvk9l9rdbehkvwit4",
+      "storyUrl": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8",
+      "sourceCount": 7,
+      "participantCount": 42,
+      "latestAt": "2026-12-03T10:28:30.000Z",
+      "expanded": true,
+      "latest": "Anthropic、OpenAI 等联合声明敦促尽快迁移至 NIST 后量子加密标准",
+      "reports": [
+        {
+          "title": "Anthropic、OpenAI 等联合声明敦促尽快迁移至 NIST 后量子加密标准",
+          "sourceName": "The Verge：AI（RSS）",
+          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "aihotUrl": "https://aihot.news/items/z7u9nrtubu4uft06qxygq0djx",
+          "publishedAt": "2026-12-03T10:28:30.000Z"
+        },
+        {
+          "title": "NSA、CISA 和 ONCD 警告 AI 对现有加密系统构成新风险",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "sourceUrl": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+          "aihotUrl": "https://aihot.news/items/bmq4lqe6bfjawjqu3ugitan47",
+          "publishedAt": "2026-12-03T10:02:11.000Z"
+        },
+        {
+          "title": "Cloudflare CEO Matthew Prince 呼吁尽快将加密系统迁移到抗量子标准",
+          "sourceName": "Simon Willison 博客",
+          "sourceUrl": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+          "aihotUrl": "https://aihot.news/items/xjbcvnhl7rgxprz3wg67abyr8",
+          "publishedAt": "2026-12-03T05:06:41.000Z"
+        }
+      ],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "Anthropic：Newsroom（网页）",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 2,
       "id": "iqb8bdk0zq0ou8gmb77xx2ap6",
       "title": "Amazon 发布首个开源权重模型 Ergo",
       "sourceName": "The Decoder：AI News（RSS）",
       "sourceUrl": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
       "aihotUrl": "https://aihot.news/items/iqb8bdk0zq0ou8gmb77xx2ap6",
       "storyUrl": "https://aihot.news/story/0ff167e3-98d9-4102-b8fe-9b56fa172386",
-      "sourceCount": 8,
-      "participantCount": 59,
-      "latestAt": "2026-12-02T06:25:46.000Z",
+      "sourceCount": 7,
+      "participantCount": 66,
+      "latestAt": "2026-12-02T11:24:52.000Z",
       "expanded": true,
-      "latest": "Amazon 发布 1.1T 参数开源权重 MoE 编码模型 Ergo",
+      "latest": "Hugging Face 趋势榜 Ergo 登顶",
       "reports": [
         {
-          "title": "Amazon 发布 1.1T 参数开源权重 MoE 编码模型 Ergo",
-          "sourceName": "MarkTechPost（RSS）",
-          "sourceUrl": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
-          "aihotUrl": "https://aihot.news/items/ag222gnhbe4vuesp57hh0ox37",
-          "publishedAt": "2026-12-02T06:25:46.000Z"
+          "title": "播客讨论Amazon Ergo开放模型与中美开放模型差距",
+          "sourceName": "Nathan Lambert：Interconnects（RSS）",
+          "sourceUrl": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+          "aihotUrl": "https://aihot.news/items/ydp6gtqgtbks9vhyudlmy51c5",
+          "publishedAt": "2026-12-02T19:56:47.000Z"
         },
         {
-          "title": "亚马逊发布开放权重推理模型 Ergo，称比 Kimi K3.1 Pro 快 50%、成本低约 10%",
-          "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/035/434.htm",
-          "aihotUrl": "https://aihot.news/items/zoep20gv2inceogc65blj1uq7",
-          "publishedAt": "2026-12-02T01:42:34.087Z"
+          "title": "AWS 发布 Trainium3SR 双芯片方案，并计划 2028 年底前再部署 200 万块 Nvidia GPU",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "sourceUrl": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+          "aihotUrl": "https://aihot.news/items/durccfpha1q2jkf6jrrz8tixq",
+          "publishedAt": "2026-12-02T12:41:00.000Z"
         },
         {
-          "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
-          "sourceName": "Latent Space（RSS）",
-          "sourceUrl": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-          "aihotUrl": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
-          "publishedAt": "2026-12-02T00:02:51.000Z"
+          "title": "Hugging Face 趋势榜 Ergo 登顶",
+          "sourceName": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
+          "sourceUrl": "https://x.com/ClementDelangue/status/2128088004602245313",
+          "aihotUrl": "https://aihot.news/items/ubkn1otovozdg0z65fl7ixln5",
+          "publishedAt": "2026-12-02T11:24:52.000Z"
         }
       ],
       "related": [
@@ -320,104 +481,49 @@
       }
     },
     {
-      "rank": 2,
-      "id": "ozkgyrhgjproaq8kp1mpin5gf",
-      "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
-      "sourceName": "Cloudflare AI 博客",
-      "sourceUrl": "https://blog.cloudflare.com/pq-is-still-safe/",
-      "aihotUrl": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf",
-      "storyUrl": "https://aihot.news/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523",
-      "sourceCount": 8,
-      "participantCount": 46,
-      "latestAt": "2026-12-01T21:07:43.000Z",
-      "expanded": true,
-      "latest": "Anthropic 发布四篇密码学论文，称 2048-bit RSA 标准目前仍然安全",
-      "reports": [
-        {
-          "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
-          "sourceName": "Latent Space（RSS）",
-          "sourceUrl": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-          "aihotUrl": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
-          "publishedAt": "2026-12-02T00:02:51.000Z"
-        },
-        {
-          "title": "Anthropic 发布四篇密码学论文，称 2048-bit RSA 标准目前仍然安全",
-          "sourceName": "The Verge：AI（RSS）",
-          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-          "aihotUrl": "https://aihot.news/items/rrtmgwrsiwtmbx75k7admu5sp",
-          "publishedAt": "2026-12-01T21:07:43.000Z"
-        },
-        {
-          "title": "别被夸张标题带偏：Anthropic 参与撰写的加密论文到底说了什么",
-          "sourceName": "Ars Technica：AI（RSS）",
-          "sourceUrl": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-          "aihotUrl": "https://aihot.news/items/pl37ely9w7ks9fdz11cys7464",
-          "publishedAt": "2026-12-01T19:17:08.000Z"
-        }
-      ],
-      "related": [
-        {
-          "title": "数学家警告AI或威胁RSA加密",
-          "storyUrl": "https://aihot.news/story/04ee4171-a508-4e8c-afaf-ce1cf5492560"
-        }
-      ],
-      "visual": {
-        "entities": [
-          {
-            "name": "Anthropic",
-            "asset": "/assets/identities/anthropicai.jpg",
-            "assetSource": "https://x.com/AnthropicAI",
-            "tone": "#eddfd0"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
       "rank": 3,
-      "id": "ffrrvz6zmq5axo865jlny7d6w",
-      "title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
-      "sourceName": "NVIDIA：Newsroom（RSS）",
-      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-      "aihotUrl": "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w",
-      "storyUrl": "https://aihot.news/story/f97b9a06-2447-4438-9704-de9f48e34000",
-      "sourceCount": 7,
-      "participantCount": 30,
-      "latestAt": "2026-12-01T21:31:12.000Z",
+      "id": "aezc9cgamzs2bxrihpjy3b9i4",
+      "title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
+      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+      "sourceUrl": "https://x.com/rohanpaul_ai/status/2128288058709774648",
+      "aihotUrl": "https://aihot.news/items/aezc9cgamzs2bxrihpjy3b9i4",
+      "storyUrl": "https://aihot.news/story/3f6ff8b8-072c-4dcc-a5f1-8778696713d8",
+      "sourceCount": 6,
+      "participantCount": 29,
+      "latestAt": "2026-12-03T02:10:36.000Z",
       "expanded": true,
-      "latest": "Nvidia 与 SpaceX 联合发布太空版计算机系统 Kyber Galaxy，SpaceX 计划每年发射 190 亿美元芯片",
+      "latest": "OpenAI 与 SpaceX 达成新协议，撤销对 Cursor 的模型断供",
       "reports": [
         {
-          "title": "NVIDIA GTC DC：Ian Buck 发布 Kyber Galaxy 轨道计算系统与 DSX POD 等多项基础设施产品",
-          "sourceName": "NVIDIA Blog（RSS）",
-          "sourceUrl": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-          "aihotUrl": "https://aihot.news/items/hrtx9r3w5xqf9robg4pim5mea",
-          "publishedAt": "2026-12-01T22:12:59.000Z"
-        },
-        {
-          "title": "Nvidia 与 SpaceX 联合发布太空版计算机系统 Kyber Galaxy，SpaceX 计划每年发射 190 亿美元芯片",
+          "title": "OpenAI 与 SpaceX 达成新协议，撤销对 Cursor 的模型断供",
           "sourceName": "TechCrunch：AI（RSS）",
-          "sourceUrl": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-          "aihotUrl": "https://aihot.news/items/y3bmuatbz8fhaxcp5veqcs2wt",
-          "publishedAt": "2026-12-01T21:31:12.000Z"
+          "sourceUrl": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "aihotUrl": "https://aihot.news/items/nhxxanqo3qegfffrsipet6x4w",
+          "publishedAt": "2026-12-03T02:10:36.000Z"
         },
         {
-          "title": "Nvidia 将 72-GPU Kyber 机架缩至三分之一",
+          "title": "OpenAI 与 SpaceX 达成新协议，Astra 等模型将继续供应 Build（原 Cursor）",
           "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-          "sourceUrl": "https://x.com/rohanpaul_ai/status/2127858790733385973",
-          "aihotUrl": "https://aihot.news/items/l8nbxqmewytsdcw0lvn7qqu6y",
-          "publishedAt": "2026-12-01T20:14:04.000Z"
+          "sourceUrl": "https://x.com/rohanpaul_ai/status/2128288058709774648",
+          "aihotUrl": "https://aihot.news/items/aezc9cgamzs2bxrihpjy3b9i4",
+          "publishedAt": "2026-12-03T00:39:49.000Z"
+        },
+        {
+          "title": "OpenAI 与 SpaceX 达成新协议，含 Astra 在内的模型将接入 Grok Build",
+          "sourceName": "IT之家·人工智能",
+          "sourceUrl": "https://www.ithome.com/1/036/081.htm",
+          "aihotUrl": "https://aihot.news/items/zeazzw2afcdx6hu2bzxlgemg6",
+          "publishedAt": "2026-12-03T00:20:11.173Z"
         }
       ],
       "related": [],
       "visual": {
         "entities": [
           {
-            "name": "NVIDIA",
-            "asset": "/assets/identities/nvidia.jpg",
-            "assetSource": "https://x.com/nvidia",
-            "tone": "#e7edda"
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
           }
         ],
         "caption": "热点",
@@ -426,71 +532,15 @@
     },
     {
       "rank": 4,
-      "id": "d5k1tq2gbskrefb6s5d7lhfrc",
-      "title": "Cursor 更名 Grok Build 并宣布从零重写",
-      "sourceName": "Grok：News（网页）",
-      "sourceUrl": "https://grok.com/news/cursor-is-now-grok-build",
-      "aihotUrl": "https://aihot.news/items/d5k1tq2gbskrefb6s5d7lhfrc",
-      "storyUrl": "https://aihot.news/story/f4ad855d-fcbb-4f2a-ac53-d30005635b8c",
-      "sourceCount": 5,
-      "participantCount": 41,
-      "latestAt": "2026-12-01T16:47:25.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "Grok：News（网页）",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 5,
-      "id": "v8ll2kxqcobo35vsfut7bu42i",
-      "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
-      "sourceName": "Dario Amodei：Blog（网页）",
-      "sourceUrl": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "aihotUrl": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
-      "storyUrl": "https://aihot.news/story/03c0909d-80e6-4593-803c-f10a5af664bd",
-      "sourceCount": 7,
-      "participantCount": 47,
-      "latestAt": "2026-11-30T23:55:19.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "Anthropic",
-            "asset": "/assets/identities/anthropicai.jpg",
-            "assetSource": "https://x.com/AnthropicAI",
-            "tone": "#eddfd0"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 6,
-      "id": "dty6g0cbqyqw94lwnyc6r6qg2",
-      "title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
-      "sourceName": "Google DeepMind：Blog（RSS）",
-      "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "aihotUrl": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
-      "storyUrl": "https://aihot.news/story/e5f57401-b8fe-4ac8-8f86-e1fb1251a765",
-      "sourceCount": 4,
-      "participantCount": 22,
-      "latestAt": "2026-12-02T06:54:35.000Z",
+      "id": "ubu8f35tq1clz0ejtx6su14jv",
+      "title": "Google发布Gemini 4 Live与实时翻译模型",
+      "sourceName": "X：Google AI (@GoogleAI)",
+      "sourceUrl": "https://x.com/GoogleAI/status/2128176366466093527",
+      "aihotUrl": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+      "storyUrl": "https://aihot.news/story/0debe83c-baba-4dcd-99f7-dff16f586384",
+      "sourceCount": 9,
+      "participantCount": 31,
+      "latestAt": "2026-12-02T23:17:59.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -509,16 +559,16 @@
       }
     },
     {
-      "rank": 7,
-      "id": "v3h3v8b98rs158cldei2dgxf4",
-      "title": "阶跃星辰发布 Step 5，上线 Qoder、CommandCodeAI 与 OpenRouter",
-      "sourceName": "X：阶跃星辰 StepFun (@StepFun_ai)",
-      "sourceUrl": "https://x.com/StepFun_ai/status/2127593712020799889",
-      "aihotUrl": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
-      "storyUrl": "https://aihot.news/story/3149d335-2d9b-4de3-a506-e8ee14bacdbf",
-      "sourceCount": 4,
-      "participantCount": 20,
-      "latestAt": "2026-12-01T13:03:01.000Z",
+      "rank": 5,
+      "id": "lk1pi512d2ghitztfsmmmzd4g",
+      "title": "OpenAI 将 Dots 扩展至全球付费计划",
+      "sourceName": "OpenAI 官网动态",
+      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "aihotUrl": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+      "storyUrl": "https://aihot.news/story/9ba36bba-3cd1-40c9-b311-35e022a99425",
+      "sourceCount": 5,
+      "participantCount": 29,
+      "latestAt": "2026-12-02T22:03:41.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -526,10 +576,66 @@
       "visual": {
         "entities": [
           {
-            "name": "X：阶跃星辰 StepFun (@StepFun_ai)",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 6,
+      "id": "ozkgyrhgjproaq8kp1mpin5gf",
+      "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
+      "sourceName": "Cloudflare AI 博客",
+      "sourceUrl": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "aihotUrl": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf",
+      "storyUrl": "https://aihot.news/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523",
+      "sourceCount": 5,
+      "participantCount": 21,
+      "latestAt": "2026-12-03T07:19:23.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "Anthropic",
+            "asset": "/assets/identities/anthropicai.jpg",
+            "assetSource": "https://x.com/AnthropicAI",
+            "tone": "#eddfd0"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 7,
+      "id": "lfqgyg1q425angg2smahjv8pz",
+      "title": "黄仁勋复任英伟达CEO，将出席两院听证会",
+      "sourceName": "TechCrunch：AI（RSS）",
+      "sourceUrl": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
+      "aihotUrl": "https://aihot.news/items/lfqgyg1q425angg2smahjv8pz",
+      "storyUrl": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e",
+      "sourceCount": 1,
+      "participantCount": 19,
+      "latestAt": "2026-12-02T05:07:58.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "NVIDIA",
+            "asset": "/assets/identities/nvidia.jpg",
+            "assetSource": "https://x.com/nvidia",
+            "tone": "#e7edda"
           }
         ],
         "caption": "热点",
@@ -538,15 +644,15 @@
     },
     {
       "rank": 8,
-      "id": "fpgrp59hbnai4o8zc1wuca5iw",
-      "title": "AWS 推出 Quick 三款 AI 办公应用",
-      "sourceName": "TechCrunch：AI（RSS）",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "aihotUrl": "https://aihot.news/items/fpgrp59hbnai4o8zc1wuca5iw",
-      "storyUrl": "https://aihot.news/story/5fd6c55d-2625-4c34-b193-0d3f9321e118",
-      "sourceCount": 6,
+      "id": "ffrrvz6zmq5axo865jlny7d6w",
+      "title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
+      "sourceName": "NVIDIA：Newsroom（RSS）",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "aihotUrl": "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w",
+      "storyUrl": "https://aihot.news/story/f97b9a06-2447-4438-9704-de9f48e34000",
+      "sourceCount": 5,
       "participantCount": 28,
-      "latestAt": "2026-11-30T22:51:52.000Z",
+      "latestAt": "2026-12-03T03:49:30.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -554,10 +660,10 @@
       "visual": {
         "entities": [
           {
-            "name": "TechCrunch：AI（RSS）",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
+            "name": "NVIDIA",
+            "asset": "/assets/identities/nvidia.jpg",
+            "assetSource": "https://x.com/nvidia",
+            "tone": "#e7edda"
           }
         ],
         "caption": "热点",
@@ -566,15 +672,15 @@
     },
     {
       "rank": 9,
-      "id": "ad7vg3afd3adoivb1d5xzzqcz",
-      "title": "DeepSeek开源昇腾平台生产级推理代码",
-      "sourceName": "公众号：DeepSeek（深度求索）",
-      "sourceUrl": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg",
-      "aihotUrl": "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz",
-      "storyUrl": "https://aihot.news/story/ce060ce8-bcba-430b-b64b-ea0bb9cb2991",
-      "sourceCount": 2,
-      "participantCount": 14,
-      "latestAt": "2026-12-01T12:35:48.363Z",
+      "id": "tsraexbfn5f7gqs6jteis7d2v",
+      "title": "Meta Muse Charm 定价 299 美元并在美国开售",
+      "sourceName": "X：Mark Zuckerberg (@finkd)",
+      "sourceUrl": "https://x.com/finkd/status/2127817557554143561",
+      "aihotUrl": "https://aihot.news/items/tsraexbfn5f7gqs6jteis7d2v",
+      "storyUrl": "https://aihot.news/story/2463d589-e0e9-4642-b52b-8056a255d3e2",
+      "sourceCount": 5,
+      "participantCount": 23,
+      "latestAt": "2026-12-02T12:43:38.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -582,7 +688,7 @@
       "visual": {
         "entities": [
           {
-            "name": "公众号：DeepSeek（深度求索）",
+            "name": "X：Mark Zuckerberg (@finkd)",
             "asset": null,
             "assetSource": null,
             "tone": "#e9e4dc"
@@ -594,15 +700,15 @@
     },
     {
       "rank": 10,
-      "id": "qu0rz0b6kmxvlr63gh4cbjhk8",
-      "title": "百度开源文心 Unlimited SVG 图像转矢量模型",
-      "sourceName": "IT之家·人工智能",
-      "sourceUrl": "https://www.ithome.com/1/035/053.htm",
-      "aihotUrl": "https://aihot.news/items/qu0rz0b6kmxvlr63gh4cbjhk8",
-      "storyUrl": "https://aihot.news/story/b5af680b-485c-41dd-aca3-18a80b58e4bb",
-      "sourceCount": 2,
-      "participantCount": 17,
-      "latestAt": "2026-12-02T10:11:11.000Z",
+      "id": "dty6g0cbqyqw94lwnyc6r6qg2",
+      "title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
+      "sourceName": "Google DeepMind：Blog（RSS）",
+      "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "aihotUrl": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+      "storyUrl": "https://aihot.news/story/e5f57401-b8fe-4ac8-8f86-e1fb1251a765",
+      "sourceCount": 5,
+      "participantCount": 26,
+      "latestAt": "2026-12-02T12:59:04.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -610,10 +716,10 @@
       "visual": {
         "entities": [
           {
-            "name": "IT之家·人工智能",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
+            "name": "Google DeepMind",
+            "asset": "/assets/identities/googledeepmind.jpg",
+            "assetSource": "https://x.com/GoogleDeepMind",
+            "tone": "#e4eaf4"
           }
         ],
         "caption": "热点",
