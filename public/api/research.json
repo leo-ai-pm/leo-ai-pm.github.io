@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-03T12:56:23.573Z",
-      "lastSuccessAt": "2026-12-03T12:56:23.573Z",
-      "nextCheckAt": 1796306183573,
+      "checkedAt": "2026-12-04T08:16:14.030Z",
+      "lastSuccessAt": "2026-12-04T08:16:14.030Z",
+      "nextCheckAt": 1796375774030,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-03T12:56:23.573Z",
-      "lastSuccessAt": "2026-12-03T12:56:23.573Z",
-      "nextCheckAt": 1796306183573,
+      "checkedAt": "2026-12-04T08:16:14.032Z",
+      "lastSuccessAt": "2026-12-04T08:16:14.032Z",
+      "nextCheckAt": 1796375774032,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-03T12:56:23.574Z",
-      "lastSuccessAt": "2026-12-03T12:56:23.574Z",
-      "nextCheckAt": 1796306183574,
+      "checkedAt": "2026-12-04T08:16:14.033Z",
+      "lastSuccessAt": "2026-12-04T08:16:14.033Z",
+      "nextCheckAt": 1796375774033,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,9 +68,9 @@
     },
     {
       "id": "n8n",
-      "checkedAt": "2026-12-03T12:56:23.716Z",
-      "lastSuccessAt": "2026-12-03T12:56:23.716Z",
-      "nextCheckAt": 1796306183716,
+      "checkedAt": "2026-12-04T08:16:14.140Z",
+      "lastSuccessAt": "2026-12-04T08:16:14.140Z",
+      "nextCheckAt": 1796375774140,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -90,27 +90,28 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1796306183573,
+  "nextCheckAt": 1796375774030,
   "refreshing": false,
   "items": [
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6504945.html",
-      "title": "腾讯新产品「爱造」上线，一个游戏创作Agent，实测夯爆",
-      "summary": "输入一句「做一个 3D 火山逃生跑酷游戏」，腾讯「爱造」会先确认规模、玩法、视觉、音频四个方向，再自建一份 18 个任务的清单往下执行，中途报错还能自己修。口号是让每个想法都能玩起来，新用户先送 1 万钻石、每天再送 400。 腾讯 Agent 工厂，又出新产品。 这次是一个叫做「爱造」的产品，一个AI 驱动的游戏创作 Agent。 只需要输入一句话，或者一个灵感。 爱造 Agent 就能帮你完善创意，落地成游戏。 从玩法、逻辑、程序实",
-      "publishedAt": "2026-12-03T08:51:32.000Z",
-      "url": "https://www.woshipm.com/ai/6504945.html",
+      "id": "woshipm:https://www.woshipm.com/ai/6505476.html",
+      "title": "AI 视频的 Codex 时刻来了（附实测+玩法）",
+      "summary": "真不敢相信，我的破电脑也能本地跑 H3 了。LibTV 桌面端把 Agent 塞进整台电脑：自己找参考图、调 Blender 搭白模预演、再交给视频模型出片，画布堆到 5000+ 节点也不卡。 真不敢相信啊，我的破电脑也能本地跑H3了，给大家看看我半小时跑的几支视频。 而且关键吧，这几个视频一分钱没花，只花了我那张破 4060Ti 半小时的电费。 不仅如此，它还非常流畅，画布里哪怕已经堆到了 5000+ 节点，依然收放自如，就很爽。 同",
+      "publishedAt": "2026-12-04T07:56:16.000Z",
+      "url": "https://www.woshipm.com/ai/6505476.html",
       "linkKind": "original",
       "opportunity": {
-        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
-        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
+        "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
+        "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
         "entities": [
           {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
           }
         ],
         "caption": "产品拆解",
@@ -122,11 +123,11 @@
       },
       "researchId": "woshipm",
       "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6504945.html",
+      "sourceUrl": "https://www.woshipm.com/ai/6505476.html",
       "sourceGroup": "产品拆解",
       "category": "产品拆解",
       "platform": "中文产品社区",
-      "brief": "输入一句「做一个 3D 火山逃生跑酷游戏」，腾讯「爱造」会先确认规模、玩法、视觉、音频四个方向，再自建一份 18 个任务的清单往下执行，中途报错还能自己修。口号是让每个想法都能玩起来，新用户先送 1 万钻石、每天再送 400。 腾讯 Agent 工厂，又出新产品。 这次是一个叫做「爱造」的产品，一个AI 驱动的游戏创作 Agent。 只需要输入一句话，或者一个灵感。 爱造 Agent 就能帮你完善创意，落地成游戏。 从玩法、逻辑、程序实",
+      "brief": "真不敢相信，我的破电脑也能本地跑 H3 了。LibTV 桌面端把 Agent 塞进整台电脑：自己找参考图、调 Blender 搭白模预演、再交给视频模型出片，画布堆到 5000+ 节点也不卡。 真不敢相信啊，我的破电脑也能本地跑H3了，给大家看看我半小时跑的几支视频。 而且关键吧，这几个视频一分钱没花，只花了我那张破 4060Ti 半小时的电费。 不仅如此，它还非常流畅，画布里哪怕已经堆到了 5000+ 节点，依然收放自如，就很爽。 同",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -134,11 +135,11 @@
       "priority": "lead"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/aera-browser",
-      "title": "Aera",
-      "summary": "A team of agents, built for you, that get real work done",
-      "publishedAt": "2026-12-03T03:48:26.000Z",
-      "url": "https://www.producthunt.com/products/aera-browser",
+      "id": "ph:https://www.producthunt.com/products/experiential-labs",
+      "title": "Experiential Observability",
+      "summary": "Agent first observability",
+      "publishedAt": "2026-12-04T05:39:33.000Z",
+      "url": "https://www.producthunt.com/products/experiential-labs",
       "linkKind": "original",
       "opportunity": {
         "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
@@ -162,11 +163,11 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/aera-browser",
+      "sourceUrl": "https://www.producthunt.com/products/experiential-labs",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "A team of agents, built for you, that get real work done",
+      "brief": "Agent first observability",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -174,11 +175,11 @@
       "priority": "important"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/waku-one",
-      "title": "Waku Agent",
-      "summary": "Say it once on your phone, and every AI agent remembers",
-      "publishedAt": "2026-12-02T20:23:15.000Z",
-      "url": "https://www.producthunt.com/products/waku-one",
+      "id": "ph:https://www.producthunt.com/products/loupe-7",
+      "title": "Loupe",
+      "summary": "Point at your Mac app. Your agent fixes it.",
+      "publishedAt": "2026-12-04T02:31:31.000Z",
+      "url": "https://www.producthunt.com/products/loupe-7",
       "linkKind": "original",
       "opportunity": {
         "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
@@ -202,11 +203,11 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/waku-one",
+      "sourceUrl": "https://www.producthunt.com/products/loupe-7",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "Say it once on your phone, and every AI agent remembers",
+      "brief": "Point at your Mac app. Your agent fixes it.",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -214,11 +215,51 @@
       "priority": "important"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/chui-ai-meeting-notes",
-      "title": "Chui: AI Meeting Notes",
-      "summary": "Meeting notes, plus scripts, live help and a voice keyboard",
-      "publishedAt": "2026-12-02T19:32:49.000Z",
-      "url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
+      "id": "ph:https://www.producthunt.com/products/1send",
+      "title": "1send",
+      "summary": "Let your app, or your AI agent, send email in one call",
+      "publishedAt": "2026-12-03T22:13:06.000Z",
+      "url": "https://www.producthunt.com/products/1send",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/1send",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "Let your app, or your AI agent, send email in one call",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "n8n:https://blog.n8n.io/llm-evaluation/",
+      "title": "LLM Evaluation: What To Measure, How To Score, and When To Automate",
+      "summary": "Explore LLM evaluation methods and metric scoring. Discover how to build evaluation pipelines for reliable, production-grade AI systems.",
+      "publishedAt": "2026-12-03T21:46:10.000Z",
+      "url": "https://blog.n8n.io/llm-evaluation/",
       "linkKind": "original",
       "opportunity": {
         "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
@@ -228,29 +269,69 @@
       "visual": {
         "entities": [
           {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
+            "name": "n8n Blog",
+            "asset": "/assets/identities/n8n.png",
+            "tone": "#f2e0df"
           }
         ],
-        "caption": "新品与竞品",
+        "caption": "工作流与实践",
         "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
+          "name": "n8n Blog",
+          "asset": "/assets/identities/n8n.png",
+          "tone": "#f2e0df"
         }
       },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "Meeting notes, plus scripts, live help and a voice keyboard",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "researchId": "n8n",
+      "sourceName": "n8n Blog",
+      "sourceUrl": "https://blog.n8n.io/llm-evaluation/",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "英文官方博客",
+      "brief": "Explore LLM evaluation methods and metric scoring. Discover how to build evaluation pipelines for reliable, production-grade AI systems.",
+      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
+      "aggregateUrl": "https://blog.n8n.io/rss/",
+      "priority": "normal"
+    },
+    {
+      "id": "n8n:https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams/",
+      "title": "Infrastructure Automation: Workflows for DevOps and IT Teams",
+      "summary": "Learn how infrastructure automation works. See the core tools for IaC, configuration, and orchestration and how to connect them into DevOps workflows.",
+      "publishedAt": "2026-12-03T15:13:49.000Z",
+      "url": "https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams/",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "n8n Blog",
+            "asset": "/assets/identities/n8n.png",
+            "tone": "#f2e0df"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "n8n Blog",
+          "asset": "/assets/identities/n8n.png",
+          "tone": "#f2e0df"
+        }
+      },
+      "researchId": "n8n",
+      "sourceName": "n8n Blog",
+      "sourceUrl": "https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams/",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "英文官方博客",
+      "brief": "Learn how infrastructure automation works. See the core tools for IaC, configuration, and orchestration and how to connect them into DevOps workflows.",
+      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://blog.n8n.io/rss/",
       "priority": "normal"
     },
     {
@@ -287,86 +368,6 @@
       "category": "工作流与实践",
       "platform": "英文官方博客",
       "brief": "AI agent lifecycle management helps you catch failures before users do. Learn how to test agent behavior and keep production workflows on track.",
-      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
-      "title": "Skills over MCP support in n8n",
-      "summary": "If you've built up a set of agent skills, you'll know the pain. Every client wants its own copy. A folder for one, an upload for another, something else again for the next tool, and the moment you change one skill the re",
-      "publishedAt": "2026-12-02T16:30:00.000Z",
-      "url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "n8n Blog",
-          "asset": "/assets/identities/n8n.png",
-          "tone": "#f2e0df"
-        }
-      },
-      "researchId": "n8n",
-      "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "英文官方博客",
-      "brief": "If you've built up a set of agent skills, you'll know the pain. Every client wants its own copy. A folder for one, an upload for another, something else again for the next tool, and the moment you change one skill the re",
-      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/introducing-self-healing-workflows/",
-      "title": "Introducing Self-healing workflows",
-      "summary": "If you run workflows in production, you know how this goes. An error notification lands, or someone asks why the CRM hasn’t updated since Tuesday. Then the routine starts: find the execution, read the error, work out whi",
-      "publishedAt": "2026-12-01T14:00:11.000Z",
-      "url": "https://blog.n8n.io/introducing-self-healing-workflows/",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "n8n Blog",
-          "asset": "/assets/identities/n8n.png",
-          "tone": "#f2e0df"
-        }
-      },
-      "researchId": "n8n",
-      "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/introducing-self-healing-workflows/",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "英文官方博客",
-      "brief": "If you run workflows in production, you know how this goes. An error notification lands, or someone asks why the CRM hasn’t updated since Tuesday. Then the routine starts: find the execution, read the error, work out whi",
       "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
