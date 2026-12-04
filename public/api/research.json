@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-04T08:16:14.030Z",
-      "lastSuccessAt": "2026-12-04T08:16:14.030Z",
-      "nextCheckAt": 1796375774030,
+      "checkedAt": "2026-12-04T17:04:37.894Z",
+      "lastSuccessAt": "2026-12-04T17:04:37.894Z",
+      "nextCheckAt": 1796407477894,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-04T08:16:14.032Z",
-      "lastSuccessAt": "2026-12-04T08:16:14.032Z",
-      "nextCheckAt": 1796375774032,
+      "checkedAt": "2026-12-04T17:04:37.895Z",
+      "lastSuccessAt": "2026-12-04T17:04:37.895Z",
+      "nextCheckAt": 1796407477895,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-04T08:16:14.033Z",
-      "lastSuccessAt": "2026-12-04T08:16:14.033Z",
-      "nextCheckAt": 1796375774033,
+      "checkedAt": "2026-12-04T17:04:37.896Z",
+      "lastSuccessAt": "2026-12-04T17:04:37.896Z",
+      "nextCheckAt": 1796407477896,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,9 +68,9 @@
     },
     {
       "id": "n8n",
-      "checkedAt": "2026-12-04T08:16:14.140Z",
-      "lastSuccessAt": "2026-12-04T08:16:14.140Z",
-      "nextCheckAt": 1796375774140,
+      "checkedAt": "2026-12-04T17:04:38.039Z",
+      "lastSuccessAt": "2026-12-04T17:04:38.039Z",
+      "nextCheckAt": 1796407478039,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -90,9 +90,49 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1796375774030,
+  "nextCheckAt": 1796407477894,
   "refreshing": false,
   "items": [
+    {
+      "id": "woshipm:https://www.woshipm.com/chuangye/6505484.html",
+      "title": "一个非程序员做了款免费的 AI 生图工具，上线一个月，月活用户突破100万",
+      "summary": "2025 年 1 月 16 日，刘小排把 Raphael AI 发在 V2EX 上：免费、不注册、不限次数。第二个月月活就破 100 万，靠几块闲置的 A100 起家，两年后他还在靠免费生图这门生意养活一支小团队。 2025年1月16日，刘小排在国内开发者社区 V2EX 上发布了自己的新产品 Raphael AI（https://raphael.app/）。 这是一个 AI 生图网站，使用当时效果相当不错的 FLUX.1-Dev 模型。",
+      "publishedAt": "2026-12-04T07:59:14.000Z",
+      "url": "https://www.woshipm.com/chuangye/6505484.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
+        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/chuangye/6505484.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "2025 年 1 月 16 日，刘小排把 Raphael AI 发在 V2EX 上：免费、不注册、不限次数。第二个月月活就破 100 万，靠几块闲置的 A100 起家，两年后他还在靠免费生图这门生意养活一支小团队。 2025年1月16日，刘小排在国内开发者社区 V2EX 上发布了自己的新产品 Raphael AI（https://raphael.app/）。 这是一个 AI 生图网站，使用当时效果相当不错的 FLUX.1-Dev 模型。",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "lead"
+    },
     {
       "id": "woshipm:https://www.woshipm.com/ai/6505476.html",
       "title": "AI 视频的 Codex 时刻来了（附实测+玩法）",
@@ -132,7 +172,47 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "lead"
+      "priority": "important"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/propello-2",
+      "title": "Propello",
+      "summary": "Build with Claude, Codex or Gemini. Launch apps for $8/mo.",
+      "publishedAt": "2026-12-04T07:39:28.000Z",
+      "url": "https://www.producthunt.com/products/propello-2",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
+        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/propello-2",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "Build with Claude, Codex or Gemini. Launch apps for $8/mo.",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "important"
     },
     {
       "id": "ph:https://www.producthunt.com/products/experiential-labs",
@@ -172,7 +252,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "important"
+      "priority": "normal"
     },
     {
       "id": "ph:https://www.producthunt.com/products/loupe-7",
@@ -208,46 +288,6 @@
       "category": "新品与竞品",
       "platform": "英文产品社区",
       "brief": "Point at your Mac app. Your agent fixes it.",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "important"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/1send",
-      "title": "1send",
-      "summary": "Let your app, or your AI agent, send email in one call",
-      "publishedAt": "2026-12-03T22:13:06.000Z",
-      "url": "https://www.producthunt.com/products/1send",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/1send",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "Let your app, or your AI agent, send email in one call",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",

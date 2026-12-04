@@ -1,7 +1,7 @@
 {
-  "date": "2026年12月4日",
+  "date": "2026年12月5日",
   "demo": false,
-  "updatedAt": "2026-12-04T08:16:26.406Z",
+  "updatedAt": "2026-12-04T17:04:46.733Z",
   "editionLabel": "AIHOT 2.0 · 个人阅读版",
   "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
   "sync": {
@@ -12,7 +12,7 @@
     "rankingUrl": "https://aihot.news/hot",
     "sourcePoolPages": 3,
     "poolHasMore": false,
-    "received": 240,
+    "received": 218,
     "latestCount": 1,
     "archiveCount": 1,
     "peopleStatus": "ok"
@@ -128,7 +128,7 @@
         "group": "行业与创业",
         "focus": "AI 搜索与产品创业",
         "url": "https://x.com/AravSrinivas",
-        "matched": 4,
+        "matched": 3,
         "status": "本次收录"
       },
       {
@@ -228,11 +228,18 @@
       "aihotUrl": "https://aihot.news/items/zdjrszsvuvk9l9rdbehkvwit4",
       "storyUrl": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8",
       "sourceCount": 7,
-      "participantCount": 54,
+      "participantCount": 55,
       "latestAt": "2026-12-03T15:16:24.000Z",
       "expanded": true,
       "latest": "AI 安全风险警告后比特币跌至约 $52,000，多家科技公司支持迁移后量子密码",
       "reports": [
+        {
+          "title": "AI加密安全恐慌与抗量子迁移建议：一周AI行业动态梳理",
+          "sourceName": "Newcomer 新闻长文（RSS）",
+          "sourceUrl": "https://www.newcomer.co/p/cybersecurity-fears-and-the-jensen",
+          "aihotUrl": "https://aihot.news/items/aio45q6n20ysdvo8dyyf8ghnv",
+          "publishedAt": "2026-12-04T14:57:03.000Z"
+        },
         {
           "title": "AI 安全风险警告后比特币跌至约 $52,000，多家科技公司支持迁移后量子密码",
           "sourceName": "The Verge：AI（RSS）",
@@ -246,13 +253,6 @@
           "sourceUrl": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
           "aihotUrl": "https://aihot.news/items/f8cgs3cu8r65zlfoea4zfvj8r",
           "publishedAt": "2026-12-03T14:21:39.000Z"
-        },
-        {
-          "title": "Anthropic、OpenAI 等联合声明敦促尽快迁移至 NIST 后量子加密标准",
-          "sourceName": "The Verge：AI（RSS）",
-          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-          "aihotUrl": "https://aihot.news/items/z7u9nrtubu4uft06qxygq0djx",
-          "publishedAt": "2026-12-03T10:28:30.000Z"
         }
       ],
       "related": [
@@ -276,38 +276,38 @@
     },
     {
       "rank": 2,
-      "id": "lh39lmgejvzjio6dieq32pkd2",
+      "id": "ggjutsnq1o0mtfu2i441hgt6i",
       "title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
-      "sourceName": "MiniMax GitHub",
-      "sourceUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "aihotUrl": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2",
+      "sourceName": "MiniMax：Blog（网页）",
+      "sourceUrl": "https://www.minimax.io/blog/m4",
+      "aihotUrl": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
       "storyUrl": "https://aihot.news/story/62b82e67-c663-4fe3-9b0c-ea3ba9098a51",
-      "sourceCount": 5,
-      "participantCount": 35,
-      "latestAt": "2026-12-04T05:28:03.000Z",
+      "sourceCount": 6,
+      "participantCount": 37,
+      "latestAt": "2026-12-04T14:13:47.000Z",
       "expanded": true,
-      "latest": "MiniMax 发布 2.74T 参数开源权重 MoE 模型 M4，针对有限 HBM 硬件设计",
+      "latest": "MiniMax M4 上线词元所模型市场，2.74 万亿参数原生多模态",
       "reports": [
+        {
+          "title": "MiniMax M4 上线词元所模型市场，2.74 万亿参数原生多模态",
+          "sourceName": "公众号：百度智能云（文心）",
+          "sourceUrl": "https://mp.weixin.qq.com/s/-qMo-Qzl9U4tqNAq4FxvqA",
+          "aihotUrl": "https://aihot.news/items/sm2glat3zobhmxyl9zky0864z",
+          "publishedAt": "2026-12-04T14:13:47.000Z"
+        },
+        {
+          "title": "MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文",
+          "sourceName": "MiniMax：Blog（网页）",
+          "sourceUrl": "https://www.minimax.io/blog/m4",
+          "aihotUrl": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
+          "publishedAt": "2026-12-04T12:00:00.000Z"
+        },
         {
           "title": "MiniMax 发布 2.74T 参数开源权重 MoE 模型 M4，针对有限 HBM 硬件设计",
           "sourceName": "MarkTechPost（RSS）",
           "sourceUrl": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
           "aihotUrl": "https://aihot.news/items/ymyi4kedjud7ia58xc4w3j0ys",
           "publishedAt": "2026-12-04T05:28:03.000Z"
-        },
-        {
-          "title": "MiniMax M4 上线 Vercel AI Gateway",
-          "sourceName": "X：MiniMax (@MiniMax_AI)",
-          "sourceUrl": "https://x.com/MiniMax_AI/status/2128599744457167252",
-          "aihotUrl": "https://aihot.news/items/em6b1yd61997wqc22emkxgdiw",
-          "publishedAt": "2026-12-03T21:18:21.000Z"
-        },
-        {
-          "title": "MiniMax-M4 登顶 Agent Arena 帕累托前沿",
-          "sourceName": "X：Arena (@arena)",
-          "sourceUrl": "https://x.com/arena/status/2128529127036825702",
-          "aihotUrl": "https://aihot.news/items/f6i6mdlzgyj5wy8t7rvjlgznc",
-          "publishedAt": "2026-12-03T16:37:44.000Z"
         }
       ],
       "related": [
@@ -316,18 +316,18 @@
           "storyUrl": "https://aihot.news/story/41007f5e-7f4d-429c-8c88-8005da4a625e"
         },
         {
-          "title": "MiniMax M4 多模态模型上线 OpenRouter",
-          "storyUrl": "https://aihot.news/story/65becb73-f664-4c4e-88d6-38e30101f14f"
+          "title": "MiniMax M4 上线 OpenCode Go",
+          "storyUrl": "https://aihot.news/story/0a74e83d-4568-42e9-b2ca-cce09c91cc14"
         },
         {
-          "title": "OpenClaw 上线 MiniMax M4 模型",
-          "storyUrl": "https://aihot.news/story/2176c23f-08ad-4c64-b092-f37246243ae4"
+          "title": "MiniMax M4 多模态模型上线 OpenRouter",
+          "storyUrl": "https://aihot.news/story/65becb73-f664-4c4e-88d6-38e30101f14f"
         }
       ],
       "visual": {
         "entities": [
           {
-            "name": "MiniMax GitHub",
+            "name": "MiniMax：Blog（网页）",
             "asset": null,
             "assetSource": null,
             "tone": "#e9e4dc"
@@ -339,40 +339,81 @@
     },
     {
       "rank": 3,
-      "id": "lfqgyg1q425angg2smahjv8pz",
-      "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
-      "sourceName": "TechCrunch：AI（RSS）",
-      "sourceUrl": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-      "aihotUrl": "https://aihot.news/items/lfqgyg1q425angg2smahjv8pz",
-      "storyUrl": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e",
-      "sourceCount": 3,
-      "participantCount": 34,
-      "latestAt": "2026-12-04T00:35:52.000Z",
+      "id": "qstci8ya2akqdfr6xtc3nynqa",
+      "title": "千问开源 Qwen4-35B-A3B，vLLM 首日支持",
+      "sourceName": "Hugging Face 官方团队博客",
+      "sourceUrl": "https://huggingface.co/blog/qwen4",
+      "aihotUrl": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+      "storyUrl": "https://aihot.news/story/e086f6c3-bf88-4034-b10b-8db26c5bc0b4",
+      "sourceCount": 8,
+      "participantCount": 28,
+      "latestAt": "2026-12-04T10:50:28.000Z",
       "expanded": true,
-      "latest": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "latest": "阿里千问发布 Qwen4-35B-A3B：Apache 2.0 开源 MoE 模型，原生 1M 上下文",
       "reports": [
         {
-          "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
-          "sourceName": "TechCrunch：AI（RSS）",
-          "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-          "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
-          "publishedAt": "2026-12-04T00:35:52.000Z"
+          "title": "阿里千问发布 Qwen4-35B-A3B：Apache 2.0 开源 MoE 模型，原生 1M 上下文",
+          "sourceName": "MarkTechPost（RSS）",
+          "sourceUrl": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+          "aihotUrl": "https://aihot.news/items/b0bl9ja0ztww1ksswl1acm6ok",
+          "publishedAt": "2026-12-04T10:50:28.000Z"
         },
         {
-          "title": "The Verge 评论黄仁勋参议院听证会表现，称其证词漏洞百出",
-          "sourceName": "The Verge：AI（RSS）",
-          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-          "aihotUrl": "https://aihot.news/items/zgr3yfk1zvu07b7w7fsus0066",
-          "publishedAt": "2026-12-03T23:15:00.000Z"
+          "title": "Qwen 发布开源 Qwen4-35B-A3B，单任务成本 $0.55 约为上代 1/6",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "sourceUrl": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+          "aihotUrl": "https://aihot.news/items/pwpvvszg89w6wn9ks491qqls8",
+          "publishedAt": "2026-12-04T10:17:36.000Z"
         },
         {
-          "title": "英伟达CEO黄仁勋在参议院听证会上将芯片走私归因于供应链漏洞",
-          "sourceName": "TechCrunch：AI（RSS）",
-          "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-          "aihotUrl": "https://aihot.news/items/gl2ieyvr192ou0prqoc6djvn9",
-          "publishedAt": "2026-12-03T19:52:11.000Z"
+          "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
+          "sourceName": "X：通义千问 / Qwen (@Alibaba_Qwen)",
+          "sourceUrl": "https://x.com/Alibaba_Qwen/status/2128689014370918506",
+          "aihotUrl": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
+          "publishedAt": "2026-12-04T03:13:04.000Z"
         }
       ],
+      "related": [
+        {
+          "title": "Unsloth 发布 Qwen4-35B-A3B 本地量化版本",
+          "storyUrl": "https://aihot.news/story/7882e1a7-b951-42a5-836a-b1daa4650856"
+        },
+        {
+          "title": "Qwen4-35B-A3B 模型上线 Ollama 平台",
+          "storyUrl": "https://aihot.news/story/e7007dbc-33f5-4219-92df-4ba1c4cc12f8"
+        },
+        {
+          "title": "Qwen4-35B-A3B上线Arena智能体评测",
+          "storyUrl": "https://aihot.news/story/12129901-c73c-40d5-81e3-924bf94c2ca9"
+        }
+      ],
+      "visual": {
+        "entities": [
+          {
+            "name": "Hugging Face 官方团队博客",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 4,
+      "id": "dc1hnvve5qwfme72tu6bjuwdh",
+      "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
+      "sourceName": "TechCrunch：AI（RSS）",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+      "storyUrl": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e",
+      "sourceCount": 4,
+      "participantCount": 30,
+      "latestAt": "2026-12-04T16:01:22.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
       "related": [],
       "visual": {
         "entities": [
@@ -388,63 +429,7 @@
       }
     },
     {
-      "rank": 4,
-      "id": "qstci8ya2akqdfr6xtc3nynqa",
-      "title": "千问开源 Qwen4-35B-A3B，vLLM 首日支持",
-      "sourceName": "Hugging Face 官方团队博客",
-      "sourceUrl": "https://huggingface.co/blog/qwen4",
-      "aihotUrl": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
-      "storyUrl": "https://aihot.news/story/e086f6c3-bf88-4034-b10b-8db26c5bc0b4",
-      "sourceCount": 5,
-      "participantCount": 19,
-      "latestAt": "2026-12-04T03:13:04.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "Hugging Face 官方团队博客",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
       "rank": 5,
-      "id": "aezc9cgamzs2bxrihpjy3b9i4",
-      "title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
-      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-      "sourceUrl": "https://x.com/rohanpaul_ai/status/2128288058709774648",
-      "aihotUrl": "https://aihot.news/items/aezc9cgamzs2bxrihpjy3b9i4",
-      "storyUrl": "https://aihot.news/story/3f6ff8b8-072c-4dcc-a5f1-8778696713d8",
-      "sourceCount": 6,
-      "participantCount": 31,
-      "latestAt": "2026-12-03T02:10:36.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 6,
       "id": "ubu8f35tq1clz0ejtx6su14jv",
       "title": "Google发布Gemini 4 Live与实时翻译模型",
       "sourceName": "X：Google AI (@GoogleAI)",
@@ -472,16 +457,16 @@
       }
     },
     {
-      "rank": 7,
-      "id": "lk1pi512d2ghitztfsmmmzd4g",
-      "title": "OpenAI 将 Dots 扩展至全球付费计划",
-      "sourceName": "OpenAI 官网动态",
-      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "aihotUrl": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
-      "storyUrl": "https://aihot.news/story/9ba36bba-3cd1-40c9-b311-35e022a99425",
-      "sourceCount": 5,
-      "participantCount": 31,
-      "latestAt": "2026-12-03T18:19:45.000Z",
+      "rank": 6,
+      "id": "aezc9cgamzs2bxrihpjy3b9i4",
+      "title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
+      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+      "sourceUrl": "https://x.com/rohanpaul_ai/status/2128288058709774648",
+      "aihotUrl": "https://aihot.news/items/aezc9cgamzs2bxrihpjy3b9i4",
+      "storyUrl": "https://aihot.news/story/3f6ff8b8-072c-4dcc-a5f1-8778696713d8",
+      "sourceCount": 6,
+      "participantCount": 30,
+      "latestAt": "2026-12-03T02:10:36.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -500,15 +485,15 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "xvlhbknjgzhvl3zpfxr3qsa0t",
       "title": "Cognition融资超30亿美元，估值780亿",
       "sourceName": "Cognition 模型 / Devin 博客（网页）",
       "sourceUrl": "https://cognition.com/blog/cognition-at-78b",
       "aihotUrl": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t",
       "storyUrl": "https://aihot.news/story/47d77e42-44f0-4930-aa40-77e8a9b80a9e",
-      "sourceCount": 4,
-      "participantCount": 14,
+      "sourceCount": 3,
+      "participantCount": 15,
       "latestAt": "2026-12-03T21:59:25.000Z",
       "expanded": false,
       "latest": "",
@@ -528,35 +513,7 @@
       }
     },
     {
-      "rank": 9,
-      "id": "dtiw8ea9bygosvzwowkagswwi",
-      "title": "Meta 发布 Muse Charm 随身 AI 设备，299 美元美国限量开售",
-      "sourceName": "Meta：Newsroom · AI（RSS）",
-      "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-      "aihotUrl": "https://aihot.news/items/dtiw8ea9bygosvzwowkagswwi",
-      "storyUrl": "https://aihot.news/story/2463d589-e0e9-4642-b52b-8056a255d3e2",
-      "sourceCount": 3,
-      "participantCount": 19,
-      "latestAt": "2026-12-03T16:54:25.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "Meta：Newsroom · AI（RSS）",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "id": "gl70gx9orxemwdbi2v4nj3j86",
       "title": "DeepSeek发布AI风险管理政策，设三级发布标准",
       "sourceName": "IT之家·人工智能",
@@ -564,7 +521,7 @@
       "aihotUrl": "https://aihot.news/items/gl70gx9orxemwdbi2v4nj3j86",
       "storyUrl": "https://aihot.news/story/b45e61db-deda-4dda-8dc2-37d692af63b7",
       "sourceCount": 1,
-      "participantCount": 11,
+      "participantCount": 14,
       "latestAt": "2026-12-03T13:47:50.373Z",
       "expanded": false,
       "latest": "",
@@ -577,6 +534,62 @@
             "asset": null,
             "assetSource": null,
             "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 9,
+      "id": "d25agm15tgin4tpsvvtrcga0l",
+      "title": "抖音开放平台推出官方CLI工具，可接入AI Agent代发内容",
+      "sourceName": "IT之家·人工智能",
+      "sourceUrl": "https://www.ithome.com/1/037/258.htm",
+      "aihotUrl": "https://aihot.news/items/d25agm15tgin4tpsvvtrcga0l",
+      "storyUrl": "https://aihot.news/story/9f71d9c9-fa6a-435f-a525-8cfd1ab0adf3",
+      "sourceCount": 1,
+      "participantCount": 11,
+      "latestAt": "2026-12-04T11:15:21.077Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "IT之家·人工智能",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 10,
+      "id": "ozkgyrhgjproaq8kp1mpin5gf",
+      "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
+      "sourceName": "Cloudflare AI 博客",
+      "sourceUrl": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "aihotUrl": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf",
+      "storyUrl": "https://aihot.news/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523",
+      "sourceCount": 2,
+      "participantCount": 19,
+      "latestAt": "2026-12-03T07:19:23.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "Anthropic",
+            "asset": "/assets/identities/anthropicai.jpg",
+            "assetSource": "https://x.com/AnthropicAI",
+            "tone": "#eddfd0"
           }
         ],
         "caption": "热点",
