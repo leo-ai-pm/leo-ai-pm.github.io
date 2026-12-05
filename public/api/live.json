@@ -2,7 +2,7 @@
   "data": {
     "date": "2026年12月5日",
     "demo": false,
-    "updatedAt": "2026-12-04T23:49:45.650Z",
+    "updatedAt": "2026-12-05T04:45:41.539Z",
     "editionLabel": "AIHOT 2.0 · 个人阅读版",
     "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
     "sync": {
@@ -13,7 +13,7 @@
       "rankingUrl": "https://aihot.news/hot",
       "sourcePoolPages": 3,
       "poolHasMore": false,
-      "received": 192,
+      "received": 148,
       "latestCount": 0,
       "archiveCount": 1,
       "peopleStatus": "ok"
@@ -185,61 +185,6 @@
     "ranking": [
       {
         "rank": 1,
-        "id": "zdjrszsvuvk9l9rdbehkvwit4",
-        "title": "八家科技公司联合支持后量子密码迁移",
-        "sourceName": "Anthropic：Newsroom（网页）",
-        "sourceUrl": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-        "aihotUrl": "https://aihot.news/items/zdjrszsvuvk9l9rdbehkvwit4",
-        "storyUrl": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8",
-        "sourceCount": 7,
-        "participantCount": 55,
-        "latestAt": "2026-12-03T15:16:24.000Z",
-        "expanded": true,
-        "latest": "AI 安全风险警告后比特币跌至约 $52,000，多家科技公司支持迁移后量子密码",
-        "reports": [
-          {
-            "title": "AI加密安全恐慌与抗量子迁移建议：一周AI行业动态梳理",
-            "sourceName": "Newcomer 新闻长文（RSS）",
-            "sourceUrl": "https://www.newcomer.co/p/cybersecurity-fears-and-the-jensen",
-            "aihotUrl": "https://aihot.news/items/aio45q6n20ysdvo8dyyf8ghnv",
-            "publishedAt": "2026-12-04T14:57:03.000Z"
-          },
-          {
-            "title": "AI 安全风险警告后比特币跌至约 $52,000，多家科技公司支持迁移后量子密码",
-            "sourceName": "The Verge：AI（RSS）",
-            "sourceUrl": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-            "aihotUrl": "https://aihot.news/items/sqw18vjrm1oo8w7fde1ow60kf",
-            "publishedAt": "2026-12-03T15:16:24.000Z"
-          },
-          {
-            "title": "德国 BSI 呼吁加快迁移后量子加密，Cloudflare 将时间表提前至 2027",
-            "sourceName": "The Decoder：AI News（RSS）",
-            "sourceUrl": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
-            "aihotUrl": "https://aihot.news/items/f8cgs3cu8r65zlfoea4zfvj8r",
-            "publishedAt": "2026-12-03T14:21:39.000Z"
-          }
-        ],
-        "related": [
-          {
-            "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
-            "storyUrl": "https://aihot.news/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
-          }
-        ],
-        "visual": {
-          "entities": [
-            {
-              "name": "Anthropic：Newsroom（网页）",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 2,
         "id": "dc1hnvve5qwfme72tu6bjuwdh",
         "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
         "sourceName": "TechCrunch：AI（RSS）",
@@ -289,14 +234,14 @@
         }
       },
       {
-        "rank": 3,
+        "rank": 2,
         "id": "qstci8ya2akqdfr6xtc3nynqa",
         "title": "千问开源 Qwen4-35B-A3B，vLLM 首日支持",
         "sourceName": "Hugging Face 官方团队博客",
         "sourceUrl": "https://huggingface.co/blog/qwen4",
         "aihotUrl": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
         "storyUrl": "https://aihot.news/story/e086f6c3-bf88-4034-b10b-8db26c5bc0b4",
-        "sourceCount": 8,
+        "sourceCount": 7,
         "participantCount": 30,
         "latestAt": "2026-12-04T10:50:28.000Z",
         "expanded": true,
@@ -352,20 +297,55 @@
         }
       },
       {
-        "rank": 4,
+        "rank": 3,
         "id": "ggjutsnq1o0mtfu2i441hgt6i",
         "title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
         "sourceName": "MiniMax：Blog（网页）",
         "sourceUrl": "https://www.minimax.io/blog/m4",
         "aihotUrl": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
         "storyUrl": "https://aihot.news/story/62b82e67-c663-4fe3-9b0c-ea3ba9098a51",
-        "sourceCount": 6,
-        "participantCount": 37,
+        "sourceCount": 5,
+        "participantCount": 36,
         "latestAt": "2026-12-04T14:13:47.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
+        "expanded": true,
+        "latest": "MiniMax M4 上线词元所模型市场，2.74 万亿参数原生多模态",
+        "reports": [
+          {
+            "title": "MiniMax M4 上线词元所模型市场，2.74 万亿参数原生多模态",
+            "sourceName": "公众号：百度智能云（文心）",
+            "sourceUrl": "https://mp.weixin.qq.com/s/-qMo-Qzl9U4tqNAq4FxvqA",
+            "aihotUrl": "https://aihot.news/items/sm2glat3zobhmxyl9zky0864z",
+            "publishedAt": "2026-12-04T14:13:47.000Z"
+          },
+          {
+            "title": "MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文",
+            "sourceName": "MiniMax：Blog（网页）",
+            "sourceUrl": "https://www.minimax.io/blog/m4",
+            "aihotUrl": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
+            "publishedAt": "2026-12-04T12:00:00.000Z"
+          },
+          {
+            "title": "MiniMax 发布 2.74T 参数开源权重 MoE 模型 M4，针对有限 HBM 硬件设计",
+            "sourceName": "MarkTechPost（RSS）",
+            "sourceUrl": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+            "aihotUrl": "https://aihot.news/items/ymyi4kedjud7ia58xc4w3j0ys",
+            "publishedAt": "2026-12-04T05:28:03.000Z"
+          }
+        ],
+        "related": [
+          {
+            "title": "MiniMax-M4 上线 Command Code GOAT，规格与开源说法待确认",
+            "storyUrl": "https://aihot.news/story/41007f5e-7f4d-429c-8c88-8005da4a625e"
+          },
+          {
+            "title": "MiniMax M4 上线 OpenCode Go",
+            "storyUrl": "https://aihot.news/story/0a74e83d-4568-42e9-b2ca-cce09c91cc14"
+          },
+          {
+            "title": "MiniMax M4 多模态模型上线 OpenRouter",
+            "storyUrl": "https://aihot.news/story/65becb73-f664-4c4e-88d6-38e30101f14f"
+          }
+        ],
         "visual": {
           "entities": [
             {
@@ -380,16 +360,44 @@
         }
       },
       {
+        "rank": 4,
+        "id": "zdjrszsvuvk9l9rdbehkvwit4",
+        "title": "八家科技公司联合支持后量子密码迁移",
+        "sourceName": "Anthropic：Newsroom（网页）",
+        "sourceUrl": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "aihotUrl": "https://aihot.news/items/zdjrszsvuvk9l9rdbehkvwit4",
+        "storyUrl": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8",
+        "sourceCount": 3,
+        "participantCount": 47,
+        "latestAt": "2026-12-03T15:16:24.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "Anthropic：Newsroom（网页）",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
         "rank": 5,
-        "id": "aezc9cgamzs2bxrihpjy3b9i4",
-        "title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
-        "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-        "sourceUrl": "https://x.com/rohanpaul_ai/status/2128288058709774648",
-        "aihotUrl": "https://aihot.news/items/aezc9cgamzs2bxrihpjy3b9i4",
-        "storyUrl": "https://aihot.news/story/3f6ff8b8-072c-4dcc-a5f1-8778696713d8",
-        "sourceCount": 6,
-        "participantCount": 31,
-        "latestAt": "2026-12-03T02:10:36.000Z",
+        "id": "yyd2gojnyx854l0x6zjzmgrq4",
+        "title": "OpenAI 提超级智能设限，Anthropic 回应指标争议",
+        "sourceName": "OpenAI 官网动态",
+        "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "aihotUrl": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
+        "storyUrl": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322",
+        "sourceCount": 2,
+        "participantCount": 13,
+        "latestAt": "2026-12-05T00:00:51.187Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -401,6 +409,12 @@
               "asset": "/assets/identities/openai.jpg",
               "assetSource": "https://x.com/OpenAI",
               "tone": "#e6eeea"
+            },
+            {
+              "name": "Anthropic",
+              "asset": "/assets/identities/anthropicai.jpg",
+              "assetSource": "https://x.com/AnthropicAI",
+              "tone": "#eddfd0"
             }
           ],
           "caption": "热点",
@@ -409,15 +423,15 @@
       },
       {
         "rank": 6,
-        "id": "yyd2gojnyx854l0x6zjzmgrq4",
-        "title": "OpenAI 提出为超级智能设智能上限",
-        "sourceName": "OpenAI 官网动态",
-        "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-        "aihotUrl": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
-        "storyUrl": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322",
-        "sourceCount": 1,
-        "participantCount": 9,
-        "latestAt": "2026-12-04T19:21:03.000Z",
+        "id": "ba11d27bcgmgsm9xksm1x4zhm",
+        "title": "OpenAI 第四季度营收未达内部目标",
+        "sourceName": "The Decoder：AI News（RSS）",
+        "sourceUrl": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+        "aihotUrl": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+        "storyUrl": "https://aihot.news/story/35ccf47c-0618-48fd-98a5-143cf9655609",
+        "sourceCount": 4,
+        "participantCount": 11,
+        "latestAt": "2026-12-05T00:14:47.000Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -527,8 +541,8 @@
         "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics/",
         "aihotUrl": "https://aihot.news/items/e280ab2r3mh0noemd07ir9izg",
         "storyUrl": "https://aihot.news/story/b2b4f803-8b09-46bb-9ebe-10399ed12d49",
-        "sourceCount": 6,
-        "participantCount": 14,
+        "sourceCount": 5,
+        "participantCount": 13,
         "latestAt": "2026-12-04T16:37:31.000Z",
         "expanded": false,
         "latest": "",
@@ -551,8 +565,8 @@
   },
   "live": {
     "status": "ok",
-    "checkedAt": "2026-12-04T23:49:45.650Z",
-    "nextCheckAt": 1796428485650,
+    "checkedAt": "2026-12-05T04:45:41.539Z",
+    "nextCheckAt": 1796446241539,
     "intervalSeconds": 300,
     "message": ""
   }

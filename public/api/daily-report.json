@@ -1,25 +1,25 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-04T23:49:48.655Z",
+  "checkedAt": "2026-12-05T04:45:43.145Z",
   "message": "",
   "report": {
-    "date": "2026-12-04",
-    "dateLabel": "2026年12月4日",
-    "weekday": "周五",
-    "issue": 82,
-    "generatedAt": "2026-12-04T00:00:25.428Z",
-    "aihotUrl": "https://aihot.news/daily/2026-12-04",
+    "date": "2026-12-05",
+    "dateLabel": "2026年12月5日",
+    "weekday": "周六",
+    "issue": 83,
+    "generatedAt": "2026-12-05T00:00:13.100Z",
+    "aihotUrl": "https://aihot.news/daily/2026-12-05",
     "lead": {
-      "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
-      "summary": "MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。",
-      "aihotUrl": "https://aihot.news/daily/2026-12-04",
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "summary": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。",
+      "aihotUrl": "https://aihot.news/daily/2026-12-05",
       "visual": {
         "entities": [
           {
-            "name": "AIHOT",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
+            "name": "Hugging Face",
+            "asset": "/assets/identities/huggingface.jpg",
+            "assetSource": "https://x.com/huggingface",
+            "tone": "#f3ebd3"
           }
         ],
         "caption": "今日导读",
@@ -31,39 +31,44 @@
         "label": "模型发布/更新",
         "items": [
           {
-            "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
-            "summary": "MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。",
-            "sourceName": "MiniMax GitHub",
-            "sourceUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
-            "aihotUrl": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2"
+            "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+            "summary": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。",
+            "sourceName": "Hugging Face 官方团队博客",
+            "sourceUrl": "https://huggingface.co/blog/qwen4",
+            "aihotUrl": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa"
           },
           {
-            "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
-            "summary": "Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 15 秒，第三方 Elo 排名较 FLUX 3 Image 上升 14 位并超过 Nano Banana 2.1。",
-            "sourceName": "Black Forest Labs：Blog（网页）",
-            "sourceUrl": "https://bfl.ai/blog/flux-3-1",
-            "aihotUrl": "https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs"
+            "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+            "summary": "作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。",
+            "sourceName": "公众号：数字生命卡兹克",
+            "sourceUrl": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA",
+            "aihotUrl": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1"
           },
           {
-            "title": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用",
-            "summary": "Google 宣布面向医疗 AI 开发者的开源模型 MedGemma 2 正式可用，基于 Gemma 4，将链式推理与结构化函数调用结合，可作为临床智能体的推理与编排骨干。",
-            "sourceName": "Google Research：Blog（网页）",
-            "sourceUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-            "aihotUrl": "https://aihot.news/items/naglf45177cbsywvvtc98aeq8"
+            "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+            "summary": "Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。",
+            "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
+            "sourceUrl": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+            "aihotUrl": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78"
+          }
+        ]
+      },
+      {
+        "label": "产品发布/更新",
+        "items": [
+          {
+            "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+            "summary": "Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。",
+            "sourceName": "X：Unsloth (@UnslothAI)",
+            "sourceUrl": "https://x.com/UnslothAI/status/2128672937003917660",
+            "aihotUrl": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu"
           },
           {
-            "title": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言",
-            "summary": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，支持 65 种语言、最多 10,000 个关键词偏置，价格 $0.10 每小时音频，一小时音频可在 6 秒内转写完成。",
-            "sourceName": "Microsoft AI：官方博客（RSS）",
-            "sourceUrl": "https://microsoft.ai/news/mai-transcribe-2-5/",
-            "aihotUrl": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0"
-          },
-          {
-            "title": "面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型",
-            "summary": "面壁智能 OpenBMB 发布开源基础模型 MiniCPM5-15B-A2.5B，面向端侧智能体，总参数 15B、激活参数仅 2.5B。",
-            "sourceName": "X：面壁智能 OpenBMB (@OpenBMB)",
-            "sourceUrl": "https://x.com/OpenBMB/status/2128481966773452987",
-            "aihotUrl": "https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68"
+            "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+            "summary": "Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。",
+            "sourceName": "Comfy Blog",
+            "sourceUrl": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+            "aihotUrl": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah"
           }
         ]
       },
@@ -71,25 +76,32 @@
         "label": "行业动态",
         "items": [
           {
-            "title": "Cognition 完成 30 亿美元融资，估值达 780 亿美元",
-            "summary": "Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。",
-            "sourceName": "Cognition 模型 / Devin 博客（网页）",
-            "sourceUrl": "https://cognition.com/blog/cognition-at-78b",
-            "aihotUrl": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t"
+            "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+            "summary": "Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。",
+            "sourceName": "TechCrunch：AI（RSS）",
+            "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+            "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh"
           },
           {
-            "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
-            "summary": "国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。",
+            "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+            "summary": "据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
+            "sourceName": "The Decoder：AI News（RSS）",
+            "sourceUrl": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+            "aihotUrl": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm"
+          },
+          {
+            "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+            "summary": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
             "sourceName": "IT之家·人工智能",
-            "sourceUrl": "https://www.ithome.com/1/036/607.htm",
-            "aihotUrl": "https://aihot.news/items/cixfia95kxof1q17n10fzpls1"
+            "sourceUrl": "https://www.ithome.com/1/037/328.htm",
+            "aihotUrl": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez"
           },
           {
-            "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
-            "summary": "Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。",
-            "sourceName": "Latent Space（RSS）",
-            "sourceUrl": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-            "aihotUrl": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0"
+            "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+            "summary": "SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。",
+            "sourceName": "SemiAnalysis",
+            "sourceUrl": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+            "aihotUrl": "https://aihot.news/items/rdickp8zooc1r408faowh23p6"
           }
         ]
       },
@@ -97,25 +109,18 @@
         "label": "论文研究",
         "items": [
           {
-            "title": "Meta 用 AI 改进 AEGIS-128L 密码安全边际分析",
-            "summary": "Meta 发布 AI 辅助密码分析结果，在 AEGIS-128L 弱化版本上两项指标超越已发表最佳成果：可观测 keystream 区分器从 2 轮推进到 4 轮，数据需求从 2¹²⁸ 降至 2¹⁶（65,536 次加密）；内部状态六轮结果用减少 2⁹⁶ 倍的数据复现。",
-            "sourceName": "Meta Engineering Blog（RSS）",
-            "sourceUrl": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
-            "aihotUrl": "https://aihot.news/items/k484dos1zae0nszd44tmmxtjy"
+            "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+            "summary": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+            "sourceName": "OpenRouter：Announcements（RSS）",
+            "sourceUrl": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+            "aihotUrl": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc"
           },
           {
-            "title": "Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现",
-            "summary": "Fireworks AI 宣布 Specialized Intelligence Index 扩展，Zoom、ServiceNow、HubSpot、You.com 等 45 家伙伴新增 68 个基准，使 Index 达到 87 家伙伴、20 个领域、134 项评测。",
-            "sourceName": "Fireworks AI（网页）",
-            "sourceUrl": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/",
-            "aihotUrl": "https://aihot.news/items/se5rte1whdam0v3yy699kskjz"
-          },
-          {
-            "title": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟",
-            "summary": "Apple 机器学习研究团队发布 FastFrames，一系列自回归视频扩散模型，在不牺牲质量的前提下实现交互级延迟。",
-            "sourceName": "Apple Machine Learning Research（RSS）",
-            "sourceUrl": "https://machinelearning.apple.com/research/fastframes-video-generation",
-            "aihotUrl": "https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx"
+            "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+            "summary": "腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。",
+            "sourceName": "公众号：腾讯混元",
+            "sourceUrl": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A",
+            "aihotUrl": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12"
           }
         ]
       },
@@ -123,66 +128,103 @@
         "label": "技巧与观点",
         "items": [
           {
-            "title": "Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码",
-            "summary": "Factory 发布开源技能 migrate-post-quantum，指导 AI Agent 盘点系统中使用 RSA、椭圆曲线密码和 Diffie-Hellman 的位置，按紧迫度排序并提交修复 pull request，兼容 Factory Droid 及任何支持 Agent Skills 格式的智能体。",
-            "sourceName": "Factory 研究 / 产品（RSS）",
-            "sourceUrl": "https://factory.com/news/migrate-post-quantum",
-            "aihotUrl": "https://aihot.news/items/rqewu49razhy8anz26keaq4s8"
+            "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+            "summary": "OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+            "sourceName": "OpenRouter：Announcements（RSS）",
+            "sourceUrl": "https://openrouter.ai/blog/tutorials/agent-memory/",
+            "aihotUrl": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8"
           }
         ]
       }
     ],
     "flashes": [
       {
-        "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
-        "summary": "",
-        "sourceName": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
-        "sourceUrl": "https://x.com/poteto/status/2128595523787431957",
-        "aihotUrl": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
-        "publishedAt": "2026-12-03T21:01:34.000Z"
-      },
-      {
-        "title": "Google Labs 推出实验性游戏创作画布 Pillowfort",
-        "summary": "",
-        "sourceName": "X：Google Labs (@GoogleLabs)",
-        "sourceUrl": "https://x.com/GoogleLabs/status/2128554301614420249",
-        "aihotUrl": "https://aihot.news/items/fsxtu0dgtp15jitmmalkwyo21",
-        "publishedAt": "2026-12-03T18:17:46.000Z"
-      },
-      {
-        "title": "Ai2 发布开源视觉语言模型 Molmo 3，带来 3D 理解与空间定位能力",
-        "summary": "",
-        "sourceName": "Ai2 / Allen Institute for AI（RSS）",
-        "sourceUrl": "https://allenai.org/blog/molmo3",
-        "aihotUrl": "https://aihot.news/items/dkcn21py7fowx9fcu7elnyfor",
-        "publishedAt": "2026-12-03T08:00:00.000Z"
-      },
-      {
-        "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
-        "summary": "",
-        "sourceName": "X：MiniMax (@MiniMax_AI)",
-        "sourceUrl": "https://x.com/MiniMax_AI/status/2128587377556013236",
-        "aihotUrl": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
-        "publishedAt": "2026-12-03T20:29:12.000Z"
-      },
-      {
-        "title": "Anthropic 发布 2026 美国中期选举期间 Claude 使用回顾",
+        "title": "Anthropic 首席科学家回应 OpenAI 前沿限速提案，公开预训练损失曲线并指出损失指标的三个缺陷",
         "summary": "",
         "sourceName": "Anthropic：Research（发表成果 · 网页）",
-        "sourceUrl": "https://www.anthropic.com/research/2026-midterms",
-        "aihotUrl": "https://aihot.news/items/iz0m4664piqiidm3oegom9cct",
-        "publishedAt": "2026-12-02T16:00:00.000Z"
+        "sourceUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "aihotUrl": "https://aihot.news/items/gy26m1p5q53urk3m8f1sef2oy",
+        "publishedAt": "2026-12-03T16:00:00.000Z"
       },
       {
-        "title": "Linear 推出 Documents 文档功能",
+        "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
         "summary": "",
-        "sourceName": "Linear：Now（RSS）",
-        "sourceUrl": "https://linear.app/now/documents",
-        "aihotUrl": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
-        "publishedAt": "2026-12-03T16:50:29.000Z"
+        "sourceName": "Amazon Science（RSS）",
+        "sourceUrl": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+        "aihotUrl": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
+        "publishedAt": "2026-12-04T21:43:06.000Z"
+      },
+      {
+        "title": "Mistral 发布物理基础模型 Crash Dynamics，秒级预测整车正面碰撞变形",
+        "summary": "",
+        "sourceName": "Mistral AI：News（网页）",
+        "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "aihotUrl": "https://aihot.news/items/e280ab2r3mh0noemd07ir9izg",
+        "publishedAt": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+        "summary": "",
+        "sourceName": "OpenAI 官网动态",
+        "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+        "aihotUrl": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
+        "publishedAt": "2026-12-04T16:00:00.000Z"
+      },
+      {
+        "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+        "summary": "",
+        "sourceName": "X：Satya Nadella (@satyanadella)",
+        "sourceUrl": "https://x.com/satyanadella/status/2128913324612219128",
+        "aihotUrl": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+        "publishedAt": "2026-12-04T18:04:24.000Z"
+      },
+      {
+        "title": "UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力",
+        "summary": "",
+        "sourceName": "Berkeley RDI：Blog（AI 安全与评测）",
+        "sourceUrl": "https://rdi.berkeley.edu/blog/fantasticml",
+        "aihotUrl": "https://aihot.news/items/chy1pqqfkaza4gi6mqhzrbuaj",
+        "publishedAt": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "title": "Gemini API 推出会话中途系统指令与工具更新（预览版）",
+        "summary": "",
+        "sourceName": "Google Blog：AI（RSS）",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+        "aihotUrl": "https://aihot.news/items/posglspcr95zro6k253o2zvyy",
+        "publishedAt": "2026-12-03T18:00:00.000Z"
+      },
+      {
+        "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+        "summary": "",
+        "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceUrl": "https://x.com/adocomplete/status/2128985231051120656",
+        "aihotUrl": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+        "publishedAt": "2026-12-04T22:50:08.000Z"
+      },
+      {
+        "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
+        "summary": "",
+        "sourceName": "X：通义千问 / Qwen (@Alibaba_Qwen)",
+        "sourceUrl": "https://x.com/Alibaba_Qwen/status/2128684188610261276",
+        "aihotUrl": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
+        "publishedAt": "2026-12-04T02:53:54.000Z"
+      },
+      {
+        "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+        "summary": "",
+        "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceUrl": "https://x.com/adocomplete/status/2128928384361394413",
+        "aihotUrl": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
+        "publishedAt": "2026-12-04T19:04:15.000Z"
       }
     ],
     "archive": [
+      {
+        "date": "2026-12-05",
+        "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+        "aihotUrl": "https://aihot.news/daily/2026-12-05"
+      },
       {
         "date": "2026-12-04",
         "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
@@ -282,13 +324,8 @@
         "date": "2026-11-15",
         "title": "Nathan Lambert 分析黄仁勋辞职后美国开源模型生态的真空",
         "aihotUrl": "https://aihot.news/daily/2026-11-15"
-      },
-      {
-        "date": "2026-11-14",
-        "title": "Nvidia 领导层变动引发以色列科技界关注，投资人认为挑战者或有机会",
-        "aihotUrl": "https://aihot.news/daily/2026-11-14"
       }
     ],
-    "shapedAt": "2026-12-04T23:49:48.655Z"
+    "shapedAt": "2026-12-05T04:45:43.145Z"
   }
 }
