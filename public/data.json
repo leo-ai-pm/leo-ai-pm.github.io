@@ -1,7 +1,7 @@
 {
-  "date": "2026年12月5日",
+  "date": "2026年12月6日",
   "demo": false,
-  "updatedAt": "2026-12-05T13:50:49.607Z",
+  "updatedAt": "2026-12-05T21:35:31.018Z",
   "editionLabel": "AIHOT 2.0 · 个人阅读版",
   "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
   "sync": {
@@ -12,7 +12,7 @@
     "rankingUrl": "https://aihot.news/hot",
     "sourcePoolPages": 3,
     "poolHasMore": false,
-    "received": 124,
+    "received": 59,
     "latestCount": 0,
     "archiveCount": 1,
     "peopleStatus": "ok"
@@ -184,48 +184,67 @@
   "ranking": [
     {
       "rank": 1,
-      "id": "dc1hnvve5qwfme72tu6bjuwdh",
-      "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
-      "sourceName": "TechCrunch：AI（RSS）",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
-      "storyUrl": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e",
-      "sourceCount": 4,
-      "participantCount": 31,
-      "latestAt": "2026-12-04T18:40:32.000Z",
+      "id": "zdjrszsvuvk9l9rdbehkvwit4",
+      "title": "八家科技公司支持后量子密码迁移，OpenAI与Anthropic披露模型发现密码学弱点",
+      "sourceName": "Anthropic：Newsroom（网页）",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "aihotUrl": "https://aihot.news/items/zdjrszsvuvk9l9rdbehkvwit4",
+      "storyUrl": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8",
+      "sourceCount": 5,
+      "participantCount": 18,
+      "latestAt": "2026-12-05T20:04:56.000Z",
       "expanded": true,
-      "latest": "特朗普回应黄仁勋听证会证词，盛赞英伟达",
+      "latest": "OpenAI 与 Anthropic 确认未发布模型发现互联网加密弱点，迁移提前至 2027 年上半年",
       "reports": [
         {
-          "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
-          "sourceName": "SemiAnalysis",
-          "sourceUrl": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-          "aihotUrl": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-          "publishedAt": "2026-12-04T22:19:30.000Z"
+          "title": "OpenAI 和 Anthropic 联合声明称发现的密码学弱点不构成即时威胁",
+          "sourceName": "TechCrunch：AI（RSS）",
+          "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "aihotUrl": "https://aihot.news/items/g8w7fyfxraepuzzqu3yweqq9a",
+          "publishedAt": "2026-12-05T20:22:40.000Z"
         },
         {
-          "title": "特朗普回应黄仁勋听证会证词，盛赞英伟达",
-          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-          "sourceUrl": "https://x.com/rohanpaul_ai/status/2128922418324648232",
-          "aihotUrl": "https://aihot.news/items/gz3snu88kydpabme2kydoaeu8",
-          "publishedAt": "2026-12-04T18:40:32.000Z"
+          "title": "OpenAI 与 Anthropic 确认未发布模型发现互联网加密弱点，迁移提前至 2027 年上半年",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "sourceUrl": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+          "aihotUrl": "https://aihot.news/items/jkevlt4kq2t6vz91xdiy2atrs",
+          "publishedAt": "2026-12-05T20:04:56.000Z"
         },
         {
-          "title": "黄仁勋出席美参议院听证会接受质询，Nvidia面临华盛顿持续审查",
-          "sourceName": "Big Technology（热点 RSS）",
-          "sourceUrl": "https://www.bigtechnology.com/p/jensen-huangs-washington-disaster",
-          "aihotUrl": "https://aihot.news/items/radl3opvrx1840x8r3qn39ev3",
-          "publishedAt": "2026-12-04T16:01:22.000Z"
+          "title": "OpenAI 和 Anthropic 联合声明称发现互联网底层密码学弱点",
+          "sourceName": "The Verge：AI（RSS）",
+          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "aihotUrl": "https://aihot.news/items/oijusxaf3xf42ftsy7ows8c44",
+          "publishedAt": "2026-12-05T19:49:32.000Z"
         }
       ],
-      "related": [],
+      "related": [
+        {
+          "title": "未公开AI研究触发美国机构呼吁迁移后量子加密",
+          "storyUrl": "https://aihot.news/story/0f44cb1d-a090-49f5-94ae-9c8dca8d277b"
+        },
+        {
+          "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
+          "storyUrl": "https://aihot.news/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
+        },
+        {
+          "title": "数学家警告AI或威胁RSA加密",
+          "storyUrl": "https://aihot.news/story/04ee4171-a508-4e8c-afaf-ce1cf5492560"
+        }
+      ],
       "visual": {
         "entities": [
           {
-            "name": "TechCrunch：AI（RSS）",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          },
+          {
+            "name": "Anthropic",
+            "asset": "/assets/identities/anthropicai.jpg",
+            "assetSource": "https://x.com/AnthropicAI",
+            "tone": "#eddfd0"
           }
         ],
         "caption": "热点",
@@ -241,7 +260,7 @@
       "aihotUrl": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
       "storyUrl": "https://aihot.news/story/e086f6c3-bf88-4034-b10b-8db26c5bc0b4",
       "sourceCount": 7,
-      "participantCount": 31,
+      "participantCount": 32,
       "latestAt": "2026-12-04T10:50:28.000Z",
       "expanded": true,
       "latest": "阿里千问发布 Qwen4-35B-A3B：Apache 2.0 开源 MoE 模型，原生 1M 上下文",
@@ -297,58 +316,45 @@
     },
     {
       "rank": 3,
-      "id": "ggjutsnq1o0mtfu2i441hgt6i",
-      "title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
-      "sourceName": "MiniMax：Blog（网页）",
-      "sourceUrl": "https://www.minimax.io/blog/m4",
-      "aihotUrl": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
-      "storyUrl": "https://aihot.news/story/62b82e67-c663-4fe3-9b0c-ea3ba9098a51",
+      "id": "dc1hnvve5qwfme72tu6bjuwdh",
+      "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
+      "sourceName": "TechCrunch：AI（RSS）",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+      "storyUrl": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e",
       "sourceCount": 4,
-      "participantCount": 31,
-      "latestAt": "2026-12-04T14:13:47.000Z",
+      "participantCount": 25,
+      "latestAt": "2026-12-04T18:40:32.000Z",
       "expanded": true,
-      "latest": "MiniMax M4 上线词元所模型市场，2.74 万亿参数原生多模态",
+      "latest": "特朗普回应黄仁勋听证会证词，盛赞英伟达",
       "reports": [
         {
-          "title": "MiniMax M4 上线词元所模型市场，2.74 万亿参数原生多模态",
-          "sourceName": "公众号：百度智能云（文心）",
-          "sourceUrl": "https://mp.weixin.qq.com/s/-qMo-Qzl9U4tqNAq4FxvqA",
-          "aihotUrl": "https://aihot.news/items/sm2glat3zobhmxyl9zky0864z",
-          "publishedAt": "2026-12-04T14:13:47.000Z"
+          "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+          "sourceName": "SemiAnalysis",
+          "sourceUrl": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+          "aihotUrl": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+          "publishedAt": "2026-12-04T22:19:30.000Z"
         },
         {
-          "title": "MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文",
-          "sourceName": "MiniMax：Blog（网页）",
-          "sourceUrl": "https://www.minimax.io/blog/m4",
-          "aihotUrl": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
-          "publishedAt": "2026-12-04T12:00:00.000Z"
+          "title": "特朗普回应黄仁勋听证会证词，盛赞英伟达",
+          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+          "sourceUrl": "https://x.com/rohanpaul_ai/status/2128922418324648232",
+          "aihotUrl": "https://aihot.news/items/gz3snu88kydpabme2kydoaeu8",
+          "publishedAt": "2026-12-04T18:40:32.000Z"
         },
         {
-          "title": "MiniMax 发布 2.74T 参数开源权重 MoE 模型 M4，针对有限 HBM 硬件设计",
-          "sourceName": "MarkTechPost（RSS）",
-          "sourceUrl": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
-          "aihotUrl": "https://aihot.news/items/ymyi4kedjud7ia58xc4w3j0ys",
-          "publishedAt": "2026-12-04T05:28:03.000Z"
+          "title": "黄仁勋出席美参议院听证会接受质询，Nvidia面临华盛顿持续审查",
+          "sourceName": "Big Technology（热点 RSS）",
+          "sourceUrl": "https://www.bigtechnology.com/p/jensen-huangs-washington-disaster",
+          "aihotUrl": "https://aihot.news/items/radl3opvrx1840x8r3qn39ev3",
+          "publishedAt": "2026-12-04T16:01:22.000Z"
         }
       ],
-      "related": [
-        {
-          "title": "MiniMax发布M4：智能指数追平Kimi K3.1 Pro",
-          "storyUrl": "https://aihot.news/story/80b05e6b-91df-4e59-9242-f968a6dbc5b1"
-        },
-        {
-          "title": "MiniMax-M4 上线 Command Code GOAT，规格与开源说法待确认",
-          "storyUrl": "https://aihot.news/story/41007f5e-7f4d-429c-8c88-8005da4a625e"
-        },
-        {
-          "title": "MiniMax M4 上线 OpenCode Go",
-          "storyUrl": "https://aihot.news/story/0a74e83d-4568-42e9-b2ca-cce09c91cc14"
-        }
-      ],
+      "related": [],
       "visual": {
         "entities": [
           {
-            "name": "MiniMax：Blog（网页）",
+            "name": "TechCrunch：AI（RSS）",
             "asset": null,
             "assetSource": null,
             "tone": "#e9e4dc"
@@ -366,9 +372,9 @@
       "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "aihotUrl": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
       "storyUrl": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322",
-      "sourceCount": 2,
-      "participantCount": 15,
-      "latestAt": "2026-12-05T00:00:51.187Z",
+      "sourceCount": 3,
+      "participantCount": 17,
+      "latestAt": "2026-12-05T13:32:45.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -401,7 +407,7 @@
       "aihotUrl": "https://aihot.news/items/ue0blqhyai2x8i9drjd9qxl82",
       "storyUrl": "https://aihot.news/story/fe8cb724-4bef-464e-a1c1-297efe93d16d",
       "sourceCount": 2,
-      "participantCount": 10,
+      "participantCount": 12,
       "latestAt": "2026-12-05T02:36:15.603Z",
       "expanded": false,
       "latest": "",
@@ -422,6 +428,62 @@
     },
     {
       "rank": 6,
+      "id": "ggjutsnq1o0mtfu2i441hgt6i",
+      "title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
+      "sourceName": "MiniMax：Blog（网页）",
+      "sourceUrl": "https://www.minimax.io/blog/m4",
+      "aihotUrl": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
+      "storyUrl": "https://aihot.news/story/62b82e67-c663-4fe3-9b0c-ea3ba9098a51",
+      "sourceCount": 3,
+      "participantCount": 17,
+      "latestAt": "2026-12-04T14:13:47.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "MiniMax：Blog（网页）",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 7,
+      "id": "f1bra9wacqplyry74h709o3u7",
+      "title": "YouTube 将纯 AI 音乐排除出 Premium 分成",
+      "sourceName": "TechCrunch：AI（RSS）",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "aihotUrl": "https://aihot.news/items/f1bra9wacqplyry74h709o3u7",
+      "storyUrl": "https://aihot.news/story/0b9e608e-410f-42c5-9d41-3bcfdeb3f2d8",
+      "sourceCount": 3,
+      "participantCount": 8,
+      "latestAt": "2026-12-05T18:51:03.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "TechCrunch：AI（RSS）",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 8,
       "id": "ba11d27bcgmgsm9xksm1x4zhm",
       "title": "OpenAI 第四季度营收未达内部目标",
       "sourceName": "The Decoder：AI News（RSS）",
@@ -449,7 +511,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 9,
       "id": "kxgy74yugh74g5z8n4l9o666x",
       "title": "OpenAI否认P=BQP证明传闻",
       "sourceName": "The Decoder：AI News（RSS）",
@@ -477,7 +539,7 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 10,
       "id": "f5lnph7i371gxm8t37btgviwb",
       "title": "Anthropic 称多数 Claude 模型训练算力低于 10²⁶ FLOPs",
       "sourceName": "IT之家·人工智能",
@@ -498,62 +560,6 @@
             "asset": "/assets/identities/anthropicai.jpg",
             "assetSource": "https://x.com/AnthropicAI",
             "tone": "#eddfd0"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 9,
-      "id": "xvlhbknjgzhvl3zpfxr3qsa0t",
-      "title": "Cognition融资超30亿美元，估值780亿",
-      "sourceName": "Cognition 模型 / Devin 博客（网页）",
-      "sourceUrl": "https://cognition.com/blog/cognition-at-78b",
-      "aihotUrl": "https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t",
-      "storyUrl": "https://aihot.news/story/47d77e42-44f0-4930-aa40-77e8a9b80a9e",
-      "sourceCount": 3,
-      "participantCount": 15,
-      "latestAt": "2026-12-03T21:59:25.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "Cognition 模型 / Devin 博客（网页）",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 10,
-      "id": "d25agm15tgin4tpsvvtrcga0l",
-      "title": "抖音开放平台推出官方CLI工具，可接入AI Agent代发内容",
-      "sourceName": "IT之家·人工智能",
-      "sourceUrl": "https://www.ithome.com/1/037/258.htm",
-      "aihotUrl": "https://aihot.news/items/d25agm15tgin4tpsvvtrcga0l",
-      "storyUrl": "https://aihot.news/story/9f71d9c9-fa6a-435f-a525-8cfd1ab0adf3",
-      "sourceCount": 1,
-      "participantCount": 11,
-      "latestAt": "2026-12-04T11:15:21.077Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "IT之家·人工智能",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
           }
         ],
         "caption": "热点",
