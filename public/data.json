@@ -1,7 +1,7 @@
 {
   "date": "2026年12月6日",
   "demo": false,
-  "updatedAt": "2026-12-06T02:41:54.424Z",
+  "updatedAt": "2026-12-06T10:56:38.710Z",
   "editionLabel": "AIHOT 2.0 · 个人阅读版",
   "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
   "sync": {
@@ -12,7 +12,7 @@
     "rankingUrl": "https://aihot.news/hot",
     "sourcePoolPages": 3,
     "poolHasMore": false,
-    "received": 59,
+    "received": 65,
     "latestCount": 2,
     "archiveCount": 1,
     "peopleStatus": "ok"
@@ -271,7 +271,7 @@
       "aihotUrl": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
       "storyUrl": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8",
       "sourceCount": 7,
-      "participantCount": 33,
+      "participantCount": 34,
       "latestAt": "2026-12-05T22:48:03.080Z",
       "expanded": true,
       "latest": "Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密算法漏洞，支持加快转向后量子密码学",
@@ -394,81 +394,33 @@
     },
     {
       "rank": 3,
-      "id": "qstci8ya2akqdfr6xtc3nynqa",
-      "title": "千问开源 Qwen4-35B-A3B，vLLM 首日支持",
-      "sourceName": "Hugging Face 官方团队博客",
-      "sourceUrl": "https://huggingface.co/blog/qwen4",
-      "aihotUrl": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
-      "storyUrl": "https://aihot.news/story/e086f6c3-bf88-4034-b10b-8db26c5bc0b4",
-      "sourceCount": 4,
-      "participantCount": 27,
-      "latestAt": "2026-12-04T10:50:28.000Z",
-      "expanded": true,
-      "latest": "阿里千问发布 Qwen4-35B-A3B：Apache 2.0 开源 MoE 模型，原生 1M 上下文",
-      "reports": [
-        {
-          "title": "阿里千问发布 Qwen4-35B-A3B：Apache 2.0 开源 MoE 模型，原生 1M 上下文",
-          "sourceName": "MarkTechPost（RSS）",
-          "sourceUrl": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
-          "aihotUrl": "https://aihot.news/items/b0bl9ja0ztww1ksswl1acm6ok",
-          "publishedAt": "2026-12-04T10:50:28.000Z"
-        },
-        {
-          "title": "Qwen 发布开源 Qwen4-35B-A3B，单任务成本 $0.55 约为上代 1/6",
-          "sourceName": "The Decoder：AI News（RSS）",
-          "sourceUrl": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
-          "aihotUrl": "https://aihot.news/items/pwpvvszg89w6wn9ks491qqls8",
-          "publishedAt": "2026-12-04T10:17:36.000Z"
-        },
-        {
-          "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
-          "sourceName": "X：通义千问 / Qwen (@Alibaba_Qwen)",
-          "sourceUrl": "https://x.com/Alibaba_Qwen/status/2128689014370918506",
-          "aihotUrl": "https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz",
-          "publishedAt": "2026-12-04T03:13:04.000Z"
-        }
-      ],
-      "related": [
-        {
-          "title": "Qwen4-35B-A3B 模型上线 Ollama 平台",
-          "storyUrl": "https://aihot.news/story/e7007dbc-33f5-4219-92df-4ba1c4cc12f8"
-        },
-        {
-          "title": "Qwen4-35B-A3B 首登 Agent Arena 开源第 11",
-          "storyUrl": "https://aihot.news/story/12129901-c73c-40d5-81e3-924bf94c2ca9"
-        },
-        {
-          "title": "Unsloth 发布 Qwen4-35B-A3B 本地量化版本",
-          "storyUrl": "https://aihot.news/story/7882e1a7-b951-42a5-836a-b1daa4650856"
-        }
-      ],
-      "visual": {
-        "entities": [
-          {
-            "name": "Hugging Face 官方团队博客",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 4,
       "id": "bu8jma3ghjjq0xdgfav3492ez",
-      "title": "谷歌Antigravity周活达500万，Pichai宣布重置Gemini配额",
+      "title": "谷歌Antigravity周活破500万，将重置Gemini额度",
       "sourceName": "X：Sundar Pichai (@sundarpichai)",
       "sourceUrl": "https://x.com/sundarpichai/status/2129340863381942277",
       "aihotUrl": "https://aihot.news/items/bu8jma3ghjjq0xdgfav3492ez",
       "storyUrl": "https://aihot.news/story/b2cfd94e-3e8f-4658-8040-eb4250e02ef2",
-      "sourceCount": 1,
-      "participantCount": 9,
-      "latestAt": "2026-12-05T22:23:17.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
+      "sourceCount": 2,
+      "participantCount": 13,
+      "latestAt": "2026-12-06T06:52:46.347Z",
+      "expanded": true,
+      "latest": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
+      "reports": [
+        {
+          "title": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
+          "sourceName": "IT之家·人工智能",
+          "sourceUrl": "https://www.ithome.com/1/037/679.htm",
+          "aihotUrl": "https://aihot.news/items/cdfsygxwtga99melo3hul4bgn",
+          "publishedAt": "2026-12-06T06:52:46.347Z"
+        },
+        {
+          "title": "Sundar Pichai 确认 Antigravity 达 500 万周活并将重置所有人 Gemini 配额",
+          "sourceName": "X：Sundar Pichai (@sundarpichai)",
+          "sourceUrl": "https://x.com/sundarpichai/status/2129340863381942277",
+          "aihotUrl": "https://aihot.news/items/bu8jma3ghjjq0xdgfav3492ez",
+          "publishedAt": "2026-12-05T22:23:17.000Z"
+        }
+      ],
       "related": [],
       "visual": {
         "entities": [
@@ -477,6 +429,34 @@
             "asset": "/assets/identities/googledeepmind.jpg",
             "assetSource": "https://x.com/GoogleDeepMind",
             "tone": "#e4eaf4"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 4,
+      "id": "ue0blqhyai2x8i9drjd9qxl82",
+      "title": "美众议院就间谍风险与内控问题问询英伟达",
+      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+      "sourceUrl": "https://x.com/rohanpaul_ai/status/2128289834456490280",
+      "aihotUrl": "https://aihot.news/items/ue0blqhyai2x8i9drjd9qxl82",
+      "storyUrl": "https://aihot.news/story/fe8cb724-4bef-464e-a1c1-297efe93d16d",
+      "sourceCount": 2,
+      "participantCount": 12,
+      "latestAt": "2026-12-05T02:36:15.603Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "NVIDIA",
+            "asset": "/assets/identities/nvidia.jpg",
+            "assetSource": "https://x.com/nvidia",
+            "tone": "#e7edda"
           }
         ],
         "caption": "热点",
@@ -513,6 +493,34 @@
     },
     {
       "rank": 6,
+      "id": "ro5394tuiufwbssde54u4s9qq",
+      "title": "OpenAI称模型证伪光滑四维庞加莱猜想，评审未完成",
+      "sourceName": "The Decoder：AI News（RSS）",
+      "sourceUrl": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "aihotUrl": "https://aihot.news/items/ro5394tuiufwbssde54u4s9qq",
+      "storyUrl": "https://aihot.news/story/8fe2489d-beca-4c1f-be65-1ba42112a42f",
+      "sourceCount": 1,
+      "participantCount": 9,
+      "latestAt": "2026-12-06T09:57:43.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 7,
       "id": "dc1hnvve5qwfme72tu6bjuwdh",
       "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
       "sourceName": "TechCrunch：AI（RSS）",
@@ -520,7 +528,7 @@
       "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
       "storyUrl": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e",
       "sourceCount": 2,
-      "participantCount": 15,
+      "participantCount": 14,
       "latestAt": "2026-12-04T18:40:32.000Z",
       "expanded": false,
       "latest": "",
@@ -540,16 +548,16 @@
       }
     },
     {
-      "rank": 7,
-      "id": "ue0blqhyai2x8i9drjd9qxl82",
-      "title": "美众议院就间谍风险与内控问题问询英伟达",
-      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-      "sourceUrl": "https://x.com/rohanpaul_ai/status/2128289834456490280",
-      "aihotUrl": "https://aihot.news/items/ue0blqhyai2x8i9drjd9qxl82",
-      "storyUrl": "https://aihot.news/story/fe8cb724-4bef-464e-a1c1-297efe93d16d",
-      "sourceCount": 2,
-      "participantCount": 12,
-      "latestAt": "2026-12-05T02:36:15.603Z",
+      "rank": 8,
+      "id": "koo5c1eny6cmgc97to2pp1v0d",
+      "title": "Gemini API 累计处理 100 万亿 Neon tokens",
+      "sourceName": "X：Sundar Pichai (@sundarpichai)",
+      "sourceUrl": "https://x.com/sundarpichai/status/2129009868380279120",
+      "aihotUrl": "https://aihot.news/items/koo5c1eny6cmgc97to2pp1v0d",
+      "storyUrl": "https://aihot.news/story/2f7c910a-55ed-4d71-8ab8-531ca6fb43d4",
+      "sourceCount": 3,
+      "participantCount": 9,
+      "latestAt": "2026-12-05T21:06:52.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -557,10 +565,10 @@
       "visual": {
         "entities": [
           {
-            "name": "NVIDIA",
-            "asset": "/assets/identities/nvidia.jpg",
-            "assetSource": "https://x.com/nvidia",
-            "tone": "#e7edda"
+            "name": "Google DeepMind",
+            "asset": "/assets/identities/googledeepmind.jpg",
+            "assetSource": "https://x.com/GoogleDeepMind",
+            "tone": "#e4eaf4"
           }
         ],
         "caption": "热点",
@@ -568,7 +576,7 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "f1bra9wacqplyry74h709o3u7",
       "title": "YouTube 将纯 AI 音乐排除出 Premium 分成",
       "sourceName": "TechCrunch：AI（RSS）",
@@ -596,50 +604,16 @@
       }
     },
     {
-      "rank": 9,
-      "id": "crw4tsq5rknyz5r8urr18du0y",
-      "title": "OpenAI 提议以困惑度设安全上限，Anthropic 质疑",
-      "sourceName": "The Decoder：AI News（RSS）",
-      "sourceUrl": "https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/",
-      "aihotUrl": "https://aihot.news/items/crw4tsq5rknyz5r8urr18du0y",
-      "storyUrl": "https://aihot.news/story/c5ab5cf5-6316-4ad6-9d74-f0b378a2b064",
-      "sourceCount": 3,
-      "participantCount": 10,
-      "latestAt": "2026-12-05T07:16:41.923Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          },
-          {
-            "name": "Anthropic",
-            "asset": "/assets/identities/anthropicai.jpg",
-            "assetSource": "https://x.com/AnthropicAI",
-            "tone": "#eddfd0"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
       "rank": 10,
-      "id": "koo5c1eny6cmgc97to2pp1v0d",
-      "title": "Gemini API 累计处理 100 万亿 Neon tokens",
-      "sourceName": "X：Sundar Pichai (@sundarpichai)",
-      "sourceUrl": "https://x.com/sundarpichai/status/2129009868380279120",
-      "aihotUrl": "https://aihot.news/items/koo5c1eny6cmgc97to2pp1v0d",
-      "storyUrl": "https://aihot.news/story/2f7c910a-55ed-4d71-8ab8-531ca6fb43d4",
-      "sourceCount": 3,
-      "participantCount": 8,
-      "latestAt": "2026-12-05T21:06:52.000Z",
+      "id": "kidb5bdkw1516h4efq5mu3n0u",
+      "title": "摩尔线程交付2万卡GPU智算集群并点亮",
+      "sourceName": "IT之家·人工智能",
+      "sourceUrl": "https://www.ithome.com/1/037/721.htm",
+      "aihotUrl": "https://aihot.news/items/kidb5bdkw1516h4efq5mu3n0u",
+      "storyUrl": "https://aihot.news/story/376e8c42-9b9c-471b-9a0a-a971c6524dd3",
+      "sourceCount": 1,
+      "participantCount": 4,
+      "latestAt": "2026-12-06T09:48:22.053Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -647,10 +621,10 @@
       "visual": {
         "entities": [
           {
-            "name": "Google DeepMind",
-            "asset": "/assets/identities/googledeepmind.jpg",
-            "assetSource": "https://x.com/GoogleDeepMind",
-            "tone": "#e4eaf4"
+            "name": "IT之家·人工智能",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
           }
         ],
         "caption": "热点",

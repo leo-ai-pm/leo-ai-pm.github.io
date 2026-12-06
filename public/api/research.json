@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-06T02:41:44.740Z",
-      "lastSuccessAt": "2026-12-06T02:41:44.740Z",
-      "nextCheckAt": 1796528504740,
+      "checkedAt": "2026-12-06T10:56:27.962Z",
+      "lastSuccessAt": "2026-12-06T10:56:27.962Z",
+      "nextCheckAt": 1796558187962,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-06T02:41:44.741Z",
-      "lastSuccessAt": "2026-12-06T02:41:44.741Z",
-      "nextCheckAt": 1796528504741,
+      "checkedAt": "2026-12-06T10:56:27.963Z",
+      "lastSuccessAt": "2026-12-06T10:56:27.963Z",
+      "nextCheckAt": 1796558187963,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-06T02:41:44.742Z",
-      "lastSuccessAt": "2026-12-06T02:41:44.742Z",
-      "nextCheckAt": 1796528504742,
+      "checkedAt": "2026-12-06T10:56:27.964Z",
+      "lastSuccessAt": "2026-12-06T10:56:27.964Z",
+      "nextCheckAt": 1796558187964,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -69,9 +69,9 @@
     {
       "id": "n8n",
       "status": "ok",
-      "nextCheckAt": 1796528504894,
-      "checkedAt": "2026-12-06T02:41:44.894Z",
-      "lastSuccessAt": "2026-12-06T02:41:44.894Z",
+      "nextCheckAt": 1796558188136,
+      "checkedAt": "2026-12-06T10:56:28.136Z",
+      "lastSuccessAt": "2026-12-06T10:56:28.136Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,9 +90,49 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1796528504740,
+  "nextCheckAt": 1796558187962,
   "refreshing": false,
   "items": [
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6506078.html",
+      "title": "AI悄悄改变生意：有人收入暴涨8倍，有人转化飙升240%",
+      "summary": "AI 数字人主播按小时计价，12 块钱一小时，24 小时不间断开播。约1.9亿小微经营者里，97.4%听说过AI，53.2%用过AI，真正把AI装进经营流程的仅6%左右。 12块钱一小时，这是一份AI数字人主播的报价单。 服务商把AI主播按小时计价，24小时不间断开播，一天成本不到300元。而就在3年前，真人带货主播还是直播间里最贵的生产资料，头部主播的坑位费以6位数起步。 AI正在改变生意。但这样的改变，似乎并没有普及到沉默的大多数。",
+      "publishedAt": "2026-12-06T07:37:58.000Z",
+      "url": "https://www.woshipm.com/ai/6506078.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
+        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6506078.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "AI 数字人主播按小时计价，12 块钱一小时，24 小时不间断开播。约1.9亿小微经营者里，97.4%听说过AI，53.2%用过AI，真正把AI装进经营流程的仅6%左右。 12块钱一小时，这是一份AI数字人主播的报价单。 服务商把AI主播按小时计价，24小时不间断开播，一天成本不到300元。而就在3年前，真人带货主播还是直播间里最贵的生产资料，头部主播的坑位费以6位数起步。 AI正在改变生意。但这样的改变，似乎并没有普及到沉默的大多数。",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "lead"
+    },
     {
       "id": "woshipm:https://www.woshipm.com/ai/6505993.html",
       "title": "Agent 外面再包一层：ADE 这一波，谁在造壳，谁已经退场",
@@ -131,18 +171,18 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "lead"
+      "priority": "important"
     },
     {
-      "id": "woshipm:https://www.woshipm.com/embodied/6505716.html",
-      "title": "大模型越强，机器人的“大脑”越不值钱",
-      "summary": "DeepSeek、MiniMax、月之暗面等大模型企业密集布局具身智能，但都默契地选择从“大脑”切入，而非自研本体。本文拆解“大脑”生意的四种模式，探讨大模型公司能否用最低成本抢占机器人大脑的生态位。 近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道，Mini",
-      "publishedAt": "2026-12-06T01:03:21.000Z",
-      "url": "https://www.woshipm.com/embodied/6505716.html",
+      "id": "woshipm:https://www.woshipm.com/ai/6506055.html",
+      "title": "15秒TVC换英文，Flova × SeedAudio 1.5实测",
+      "summary": "一条 15 秒的咖啡 TVC，画面挺满意，台词却像在念稿。作者用 Flova 与 SeedAudio 1.5 先把中文对白里的情绪调出来，再沿用同一条画面和剪辑，做成英文配音版，少掉重做一遍的功夫。 《疯狂动物城》里的尼克，总带着那股爱调侃的劲儿，迪士尼的角色介绍里也用了这样的描述。我觉得，一个角色的性格，应该能从声音里听出来。 一条AI广告片做完，画面挺满意，台词却像在念稿。想调一调情绪，又担心背景声跟着变；再需要一个英文版，翻译、配",
+      "publishedAt": "2026-12-06T01:47:47.000Z",
+      "url": "https://www.woshipm.com/ai/6506055.html",
       "linkKind": "original",
       "opportunity": {
-        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
-        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
+        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
@@ -162,11 +202,11 @@
       },
       "researchId": "woshipm",
       "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/embodied/6505716.html",
+      "sourceUrl": "https://www.woshipm.com/ai/6506055.html",
       "sourceGroup": "产品拆解",
       "category": "产品拆解",
       "platform": "中文产品社区",
-      "brief": "DeepSeek、MiniMax、月之暗面等大模型企业密集布局具身智能，但都默契地选择从“大脑”切入，而非自研本体。本文拆解“大脑”生意的四种模式，探讨大模型公司能否用最低成本抢占机器人大脑的生态位。 近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道，Mini",
+      "brief": "一条 15 秒的咖啡 TVC，画面挺满意，台词却像在念稿。作者用 Flova 与 SeedAudio 1.5 先把中文对白里的情绪调出来，再沿用同一条画面和剪辑，做成英文配音版，少掉重做一遍的功夫。 《疯狂动物城》里的尼克，总带着那股爱调侃的劲儿，迪士尼的角色介绍里也用了这样的描述。我觉得，一个角色的性格，应该能从声音里听出来。 一条AI广告片做完，画面挺满意，台词却像在念稿。想调一调情绪，又担心背景声跟着变；再需要一个英文版，翻译、配",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -174,44 +214,44 @@
       "priority": "important"
     },
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6505894.html",
-      "title": "真正的 AI 原生组织，需要重新设计管理体系",
-      "summary": "《智能组织》系列第四篇提出：AI 并没有改变管理的本质，也没有创造出第三种治理方式，它真正改变的是人治与法治之间的平衡，把已知问题交给 AI 去执行，人的精力留给未知。 管理的诀窍其实是一种平衡，因为问题是难以全部杀死的，所以我们才需要引入 AI 的能力，这里先看一张大图： 如果加入 AI 的话，整个问题都变了： 人治与法治的平衡 这里继续往下推衍，管理的目标是追求人效最高，也就是让正确的人、事拿到相关的资源，所以第三节才会强调两个排序",
-      "publishedAt": "2026-12-05T09:31:06.000Z",
-      "url": "https://www.woshipm.com/ai/6505894.html",
+      "id": "ph:https://www.producthunt.com/products/pandaprobe",
+      "title": "PandaProbe",
+      "summary": "Help your agents make fewer mistakes.",
+      "publishedAt": "2026-12-04T09:02:33.000Z",
+      "url": "https://www.producthunt.com/products/pandaprobe",
       "linkKind": "original",
       "opportunity": {
-        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
-        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
         "entities": [
           {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
           }
         ],
-        "caption": "产品拆解",
+        "caption": "新品与竞品",
         "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
         }
       },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6505894.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "《智能组织》系列第四篇提出：AI 并没有改变管理的本质，也没有创造出第三种治理方式，它真正改变的是人治与法治之间的平衡，把已知问题交给 AI 去执行，人的精力留给未知。 管理的诀窍其实是一种平衡，因为问题是难以全部杀死的，所以我们才需要引入 AI 的能力，这里先看一张大图： 如果加入 AI 的话，整个问题都变了： 人治与法治的平衡 这里继续往下推衍，管理的目标是追求人效最高，也就是让正确的人、事拿到相关的资源，所以第三节才会强调两个排序",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/pandaprobe",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "Help your agents make fewer mistakes.",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
     },
     {
       "id": "ph:https://www.producthunt.com/products/personae-4",
@@ -254,11 +294,11 @@
       "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/writer-mode",
-      "title": "Writer Mode",
-      "summary": "A calm, accessible workspace for writing, research & AI",
-      "publishedAt": "2026-12-04T02:05:02.000Z",
-      "url": "https://www.producthunt.com/products/writer-mode",
+      "id": "ph:https://www.producthunt.com/products/google",
+      "title": "Google Pillowfort",
+      "summary": "Google's AI canvas to sketch, build and edit playable games",
+      "publishedAt": "2026-12-04T04:53:13.000Z",
+      "url": "https://www.producthunt.com/products/google",
       "linkKind": "original",
       "opportunity": {
         "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
@@ -268,9 +308,10 @@
       "visual": {
         "entities": [
           {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
+            "name": "Google DeepMind",
+            "asset": "/assets/identities/googledeepmind.jpg",
+            "assetSource": "https://x.com/GoogleDeepMind",
+            "tone": "#e4eaf4"
           }
         ],
         "caption": "新品与竞品",
@@ -282,11 +323,11 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/writer-mode",
+      "sourceUrl": "https://www.producthunt.com/products/google",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "A calm, accessible workspace for writing, research & AI",
+      "brief": "Google's AI canvas to sketch, build and edit playable games",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -331,46 +372,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/capies",
-      "title": "Capies",
-      "summary": "Your desktop companion for a smoother workflow",
-      "publishedAt": "2026-12-03T18:09:39.000Z",
-      "url": "https://www.producthunt.com/products/capies",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/capies",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "Your desktop companion for a smoother workflow",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
       "priority": "normal"
     },
     {
