@@ -1,8 +1,8 @@
 {
   "data": {
-    "date": "2026年12月6日",
+    "date": "2026年12月7日",
     "demo": false,
-    "updatedAt": "2026-12-06T10:56:38.710Z",
+    "updatedAt": "2026-12-06T19:10:22.827Z",
     "editionLabel": "AIHOT 2.0 · 个人阅读版",
     "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
     "sync": {
@@ -13,8 +13,8 @@
       "rankingUrl": "https://aihot.news/hot",
       "sourcePoolPages": 3,
       "poolHasMore": false,
-      "received": 65,
-      "latestCount": 2,
+      "received": 62,
+      "latestCount": 1,
       "archiveCount": 1,
       "peopleStatus": "ok"
     },
@@ -111,8 +111,8 @@
           "group": "行业与创业",
           "focus": "模型发布与行业方向",
           "url": "https://x.com/sama",
-          "matched": 1,
-          "status": "本次收录"
+          "matched": 0,
+          "status": "本次未检出"
         },
         {
           "handle": "gdb",
@@ -144,49 +144,6 @@
       ]
     },
     "items": [
-      {
-        "id": "aihot-a1hu64nf8y0527gd7ycyxf3ul",
-        "title": "Sam Altman 感谢 Anthropic 分享预训练损失趋势",
-        "brief": "非常感谢 Anthropic 的分享！",
-        "summary": "非常感谢 Anthropic 的分享！",
-        "category": "AI 动态",
-        "topic": "AI 产品",
-        "priority": "normal",
-        "platform": "X",
-        "authorHandle": "sama",
-        "sourceGroup": "行业与创业",
-        "sourceName": "Sam Altman · @sama",
-        "feedName": "X：Sam Altman (@sama)",
-        "sourceUrl": "https://x.com/sama/status/2129286759980941733",
-        "aggregateUrl": "https://aihot.news/items/a1hu64nf8y0527gd7ycyxf3ul",
-        "acquiredVia": "AIHot",
-        "publishedAt": "2026-12-05T18:48:18.000Z",
-        "timeBasis": "published",
-        "verification": "AIHOT 摘要 · 原文可查",
-        "visual": {
-          "entities": [
-            {
-              "name": "Sam Altman",
-              "asset": "/assets/identities/sama.jpg",
-              "assetSource": "https://x.com/sama",
-              "tone": "#e9e4dc"
-            },
-            {
-              "name": "Anthropic",
-              "asset": "/assets/identities/anthropicai.jpg",
-              "assetSource": "https://x.com/AnthropicAI",
-              "tone": "#eddfd0"
-            }
-          ],
-          "caption": "AI 动态",
-          "author": {
-            "name": "Sam Altman",
-            "asset": "/assets/identities/sama.jpg",
-            "assetSource": "https://x.com/sama",
-            "tone": "#e9e4dc"
-          }
-        }
-      },
       {
         "id": "aihot-pof6pt4a3y8empeoj9rj35mwy",
         "title": "Perplexity Orchestrator API 上线 18 天处理 8.59 万亿 token",
@@ -272,11 +229,18 @@
         "aihotUrl": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
         "storyUrl": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8",
         "sourceCount": 7,
-        "participantCount": 34,
+        "participantCount": 37,
         "latestAt": "2026-12-05T22:48:03.080Z",
         "expanded": true,
         "latest": "Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密算法漏洞，支持加快转向后量子密码学",
         "reports": [
+          {
+            "title": "互联网遭攻击、首个月均温破2°C与人类-机器人情感：Exponential View 周报",
+            "sourceName": "Azeem Azhar：Exponential View（RSS）",
+            "sourceUrl": "https://www.exponentialview.co/p/ev-613",
+            "aihotUrl": "https://aihot.news/items/rjbvnrt2tuznbopmjqpxqir2f",
+            "publishedAt": "2026-12-06T09:55:01.000Z"
+          },
           {
             "title": "Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密算法漏洞，支持加快转向后量子密码学",
             "sourceName": "IT之家·人工智能",
@@ -290,13 +254,6 @@
             "sourceUrl": "https://x.com/rohanpaul_ai/status/2129319895892627855",
             "aihotUrl": "https://aihot.news/items/r20y4jplbzeu55f2cai8r6s5v",
             "publishedAt": "2026-12-05T20:59:58.000Z"
-          },
-          {
-            "title": "OpenAI 和 Anthropic 联合声明称发现的密码学弱点不构成即时威胁",
-            "sourceName": "TechCrunch：AI（RSS）",
-            "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-            "aihotUrl": "https://aihot.news/items/g8w7fyfxraepuzzqu3yweqq9a",
-            "publishedAt": "2026-12-05T20:22:40.000Z"
           }
         ],
         "related": [
@@ -402,7 +359,7 @@
         "aihotUrl": "https://aihot.news/items/bu8jma3ghjjq0xdgfav3492ez",
         "storyUrl": "https://aihot.news/story/b2cfd94e-3e8f-4658-8040-eb4250e02ef2",
         "sourceCount": 2,
-        "participantCount": 13,
+        "participantCount": 14,
         "latestAt": "2026-12-06T06:52:46.347Z",
         "expanded": true,
         "latest": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
@@ -438,6 +395,62 @@
       },
       {
         "rank": 4,
+        "id": "t8i5y93eswhnsvizx4fpohrm6",
+        "title": "YouTube 将纯 AI 音乐排除出 Premium 分成",
+        "sourceName": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+        "sourceUrl": "https://x.com/mustafasuleyman/status/2129628585657094295",
+        "aihotUrl": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
+        "storyUrl": "https://aihot.news/story/0b9e608e-410f-42c5-9d41-3bcfdeb3f2d8",
+        "sourceCount": 6,
+        "participantCount": 12,
+        "latestAt": "2026-12-06T17:26:36.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 5,
+        "id": "dca5i910zydopbmuirys7ldcs",
+        "title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
+        "sourceName": "公众号：MiniMax（稀宇科技）",
+        "sourceUrl": "https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A",
+        "aihotUrl": "https://aihot.news/items/dca5i910zydopbmuirys7ldcs",
+        "storyUrl": "https://aihot.news/story/6aee7ad5-bc18-4d79-a78a-03cb81430b61",
+        "sourceCount": 2,
+        "participantCount": 7,
+        "latestAt": "2026-12-06T12:46:47.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "公众号：MiniMax（稀宇科技）",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 6,
         "id": "ue0blqhyai2x8i9drjd9qxl82",
         "title": "美众议院就间谍风险与内控问题问询英伟达",
         "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
@@ -445,7 +458,7 @@
         "aihotUrl": "https://aihot.news/items/ue0blqhyai2x8i9drjd9qxl82",
         "storyUrl": "https://aihot.news/story/fe8cb724-4bef-464e-a1c1-297efe93d16d",
         "sourceCount": 2,
-        "participantCount": 12,
+        "participantCount": 11,
         "latestAt": "2026-12-05T02:36:15.603Z",
         "expanded": false,
         "latest": "",
@@ -465,7 +478,35 @@
         }
       },
       {
-        "rank": 5,
+        "rank": 7,
+        "id": "koo5c1eny6cmgc97to2pp1v0d",
+        "title": "Gemini API 累计处理 100 万亿 Neon tokens",
+        "sourceName": "X：Sundar Pichai (@sundarpichai)",
+        "sourceUrl": "https://x.com/sundarpichai/status/2129009868380279120",
+        "aihotUrl": "https://aihot.news/items/koo5c1eny6cmgc97to2pp1v0d",
+        "storyUrl": "https://aihot.news/story/2f7c910a-55ed-4d71-8ab8-531ca6fb43d4",
+        "sourceCount": 3,
+        "participantCount": 10,
+        "latestAt": "2026-12-05T21:06:52.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "Google DeepMind",
+              "asset": "/assets/identities/googledeepmind.jpg",
+              "assetSource": "https://x.com/GoogleDeepMind",
+              "tone": "#e4eaf4"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 8,
         "id": "cc1p2j1dx1k573a6bcekhtvix",
         "title": "OpenAI否认已证明P=BQP传闻",
         "sourceName": "X：Mark Chen（OpenAI 首席研究官，@markchen90）",
@@ -493,7 +534,7 @@
         }
       },
       {
-        "rank": 6,
+        "rank": 9,
         "id": "ro5394tuiufwbssde54u4s9qq",
         "title": "OpenAI称模型证伪光滑四维庞加莱猜想，评审未完成",
         "sourceName": "The Decoder：AI News（RSS）",
@@ -521,100 +562,16 @@
         }
       },
       {
-        "rank": 7,
-        "id": "dc1hnvve5qwfme72tu6bjuwdh",
-        "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
-        "sourceName": "TechCrunch：AI（RSS）",
-        "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-        "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
-        "storyUrl": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e",
-        "sourceCount": 2,
-        "participantCount": 14,
-        "latestAt": "2026-12-04T18:40:32.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "TechCrunch：AI（RSS）",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 8,
-        "id": "koo5c1eny6cmgc97to2pp1v0d",
-        "title": "Gemini API 累计处理 100 万亿 Neon tokens",
-        "sourceName": "X：Sundar Pichai (@sundarpichai)",
-        "sourceUrl": "https://x.com/sundarpichai/status/2129009868380279120",
-        "aihotUrl": "https://aihot.news/items/koo5c1eny6cmgc97to2pp1v0d",
-        "storyUrl": "https://aihot.news/story/2f7c910a-55ed-4d71-8ab8-531ca6fb43d4",
-        "sourceCount": 3,
-        "participantCount": 9,
-        "latestAt": "2026-12-05T21:06:52.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "Google DeepMind",
-              "asset": "/assets/identities/googledeepmind.jpg",
-              "assetSource": "https://x.com/GoogleDeepMind",
-              "tone": "#e4eaf4"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 9,
-        "id": "f1bra9wacqplyry74h709o3u7",
-        "title": "YouTube 将纯 AI 音乐排除出 Premium 分成",
-        "sourceName": "TechCrunch：AI（RSS）",
-        "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-        "aihotUrl": "https://aihot.news/items/f1bra9wacqplyry74h709o3u7",
-        "storyUrl": "https://aihot.news/story/0b9e608e-410f-42c5-9d41-3bcfdeb3f2d8",
-        "sourceCount": 4,
-        "participantCount": 9,
-        "latestAt": "2026-12-05T22:44:56.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "TechCrunch：AI（RSS）",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
         "rank": 10,
-        "id": "kidb5bdkw1516h4efq5mu3n0u",
-        "title": "摩尔线程交付2万卡GPU智算集群并点亮",
-        "sourceName": "IT之家·人工智能",
-        "sourceUrl": "https://www.ithome.com/1/037/721.htm",
-        "aihotUrl": "https://aihot.news/items/kidb5bdkw1516h4efq5mu3n0u",
-        "storyUrl": "https://aihot.news/story/376e8c42-9b9c-471b-9a0a-a971c6524dd3",
+        "id": "q02ve2wq0dt2j17fax7ser92k",
+        "title": "Greg Brockman 谈品味、愿景、能动性与判断力",
+        "sourceName": "X：Greg Brockman (@gdb)",
+        "sourceUrl": "https://x.com/gdb/status/2129457635930124301",
+        "aihotUrl": "https://aihot.news/items/q02ve2wq0dt2j17fax7ser92k",
+        "storyUrl": "https://aihot.news/story/cf6a2ce4-4fd1-47df-a6f3-262935e7eda6",
         "sourceCount": 1,
         "participantCount": 4,
-        "latestAt": "2026-12-06T09:48:22.053Z",
+        "latestAt": "2026-12-06T06:07:18.000Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -622,7 +579,7 @@
         "visual": {
           "entities": [
             {
-              "name": "IT之家·人工智能",
+              "name": "X：Greg Brockman (@gdb)",
               "asset": null,
               "assetSource": null,
               "tone": "#e9e4dc"
@@ -636,8 +593,8 @@
   },
   "live": {
     "status": "ok",
-    "checkedAt": "2026-12-06T10:56:38.710Z",
-    "nextCheckAt": 1796554898710,
+    "checkedAt": "2026-12-06T19:10:22.827Z",
+    "nextCheckAt": 1796584522827,
     "intervalSeconds": 300,
     "message": ""
   }

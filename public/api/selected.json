@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-06T10:57:02.464Z",
+  "checkedAt": "2026-12-06T19:10:44.120Z",
   "message": "",
   "categories": [
     {
@@ -26,6 +26,20 @@
   ],
   "today": [
     {
+      "id": "xxoh229389ls5p4v77o8sx32a",
+      "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+      "reason": "作者转发自己接受 CBS 采访的视频，提到时间太短未能谈及开源 AI 等话题。",
+      "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。",
+      "sourceName": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
+      "sourceUrl": "https://x.com/ClementDelangue/status/2129624519023469036",
+      "aihotUrl": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+      "publishedAt": "2026-12-06T17:10:26.000Z",
+      "timeBasis": "published",
+      "category": "industry",
+      "categoryLabel": "行业",
+      "unselected": false
+    },
+    {
       "id": "ld81vvm5nmclj5b1cr9tebahi",
       "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
       "reason": "Anthropic 员工演示 Artifacts 可直接调用 Claude，无需 API key 也无需部署，展示了交互页面的新玩法。",
@@ -48,20 +62,6 @@
       "sourceUrl": "https://x.com/fchollet/status/2129285542634570186",
       "aihotUrl": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
       "publishedAt": "2026-12-05T18:43:28.000Z",
-      "timeBasis": "published",
-      "category": "industry",
-      "categoryLabel": "行业",
-      "unselected": false
-    },
-    {
-      "id": "ujdegcwcs84zpwby1npilkvrb",
-      "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
-      "reason": "声明说明漏洞性质、政府通报和两家公司提前到2027年上半年的迁移计划，读者可据此理解AI对密码学防御节奏的影响。",
-      "summary": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
-      "sourceName": "Anthropic：Newsroom（网页）",
-      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "aihotUrl": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
       "timeBasis": "published",
       "category": "industry",
       "categoryLabel": "行业",
@@ -294,6 +294,20 @@
       "unselected": false
     },
     {
+      "id": "xxoh229389ls5p4v77o8sx32a",
+      "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+      "reason": "作者转发自己接受 CBS 采访的视频，提到时间太短未能谈及开源 AI 等话题。",
+      "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。",
+      "sourceName": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
+      "sourceUrl": "https://x.com/ClementDelangue/status/2129624519023469036",
+      "aihotUrl": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+      "publishedAt": "2026-12-06T17:10:26.000Z",
+      "timeBasis": "published",
+      "category": "industry",
+      "categoryLabel": "行业",
+      "unselected": false
+    },
+    {
       "id": "ky4elc2n99ufxed6nny04x6q0",
       "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
       "reason": "作者对 ECC 现状给出明确判断，指出 256 bit 及以下强度用合理算力即可实际破解，读者可据此评估自身系统风险。",
@@ -350,6 +364,20 @@
       "unselected": false
     },
     {
+      "id": "t8i5y93eswhnsvizx4fpohrm6",
+      "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
+      "reason": "Mustafa Suleyman 转引 YouTube 的三项音乐人保护措施，并抛出该规则还可应用到哪些领域的开放问题，值得展开讨论。",
+      "summary": "Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。",
+      "sourceName": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+      "sourceUrl": "https://x.com/mustafasuleyman/status/2129628585657094295",
+      "aihotUrl": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
+      "publishedAt": "2026-12-06T17:26:36.000Z",
+      "timeBasis": "published",
+      "category": "industry",
+      "categoryLabel": "行业",
+      "unselected": false
+    },
+    {
       "id": "ykpqhx2alv7ss0vxgwg92i9ez",
       "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
       "reason": "转载彭博社对 OpenAI 内部备忘录的报道，读者可以借此了解上市前考核指标转向营收的具体内容与经营数据。",
@@ -372,34 +400,6 @@
       "sourceUrl": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
       "aihotUrl": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
       "publishedAt": "2026-12-04T22:19:30.000Z",
-      "timeBasis": "published",
-      "category": "industry",
-      "categoryLabel": "行业",
-      "unselected": false
-    },
-    {
-      "id": "o8y09hlmr0s8g7j8bce9lnqhg",
-      "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
-      "reason": "原文来自合作方官方公告，给出了定价条款和接入方式，读者可以据此了解政府侧的部署成本与流程。",
-      "summary": "OpenAI for Government 宣布与加州州政府达成全州协议，向州和地方政府的约 4000 万居民服务机构开放 AI 工具。",
-      "sourceName": "OpenAI 官网动态",
-      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
-      "aihotUrl": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "timeBasis": "published",
-      "category": "industry",
-      "categoryLabel": "行业",
-      "unselected": false
-    },
-    {
-      "id": "ba11d27bcgmgsm9xksm1x4zhm",
-      "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
-      "reason": "原文给出 OpenAI 收入缺口的具体数字和原因，读者可对照其 IPO 进展与 Anthropic 的竞争差距。",
-      "summary": "据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
-      "sourceName": "The Decoder：AI News（RSS）",
-      "sourceUrl": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-      "aihotUrl": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
-      "publishedAt": "2026-12-04T11:23:35.000Z",
       "timeBasis": "published",
       "category": "industry",
       "categoryLabel": "行业",
