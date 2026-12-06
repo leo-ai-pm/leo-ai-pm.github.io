@@ -1,7 +1,7 @@
 {
   "date": "2026年12月6日",
   "demo": false,
-  "updatedAt": "2026-12-05T21:35:31.018Z",
+  "updatedAt": "2026-12-06T02:41:54.424Z",
   "editionLabel": "AIHOT 2.0 · 个人阅读版",
   "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
   "sync": {
@@ -13,7 +13,7 @@
     "sourcePoolPages": 3,
     "poolHasMore": false,
     "received": 59,
-    "latestCount": 0,
+    "latestCount": 2,
     "archiveCount": 1,
     "peopleStatus": "ok"
   },
@@ -110,8 +110,8 @@
         "group": "行业与创业",
         "focus": "模型发布与行业方向",
         "url": "https://x.com/sama",
-        "matched": 0,
-        "status": "本次未检出"
+        "matched": 1,
+        "status": "本次收录"
       },
       {
         "handle": "gdb",
@@ -128,8 +128,8 @@
         "group": "行业与创业",
         "focus": "AI 搜索与产品创业",
         "url": "https://x.com/AravSrinivas",
-        "matched": 0,
-        "status": "本次未检出"
+        "matched": 1,
+        "status": "本次收录"
       },
       {
         "handle": "Thom_Wolf",
@@ -143,6 +143,86 @@
     ]
   },
   "items": [
+    {
+      "id": "aihot-a1hu64nf8y0527gd7ycyxf3ul",
+      "title": "Sam Altman 感谢 Anthropic 分享预训练损失趋势",
+      "brief": "非常感谢 Anthropic 的分享！",
+      "summary": "非常感谢 Anthropic 的分享！",
+      "category": "AI 动态",
+      "topic": "AI 产品",
+      "priority": "normal",
+      "platform": "X",
+      "authorHandle": "sama",
+      "sourceGroup": "行业与创业",
+      "sourceName": "Sam Altman · @sama",
+      "feedName": "X：Sam Altman (@sama)",
+      "sourceUrl": "https://x.com/sama/status/2129286759980941733",
+      "aggregateUrl": "https://aihot.news/items/a1hu64nf8y0527gd7ycyxf3ul",
+      "acquiredVia": "AIHot",
+      "publishedAt": "2026-12-05T18:48:18.000Z",
+      "timeBasis": "published",
+      "verification": "AIHOT 摘要 · 原文可查",
+      "visual": {
+        "entities": [
+          {
+            "name": "Sam Altman",
+            "asset": "/assets/identities/sama.jpg",
+            "assetSource": "https://x.com/sama",
+            "tone": "#e9e4dc"
+          },
+          {
+            "name": "Anthropic",
+            "asset": "/assets/identities/anthropicai.jpg",
+            "assetSource": "https://x.com/AnthropicAI",
+            "tone": "#eddfd0"
+          }
+        ],
+        "caption": "AI 动态",
+        "author": {
+          "name": "Sam Altman",
+          "asset": "/assets/identities/sama.jpg",
+          "assetSource": "https://x.com/sama",
+          "tone": "#e9e4dc"
+        }
+      }
+    },
+    {
+      "id": "aihot-pof6pt4a3y8empeoj9rj35mwy",
+      "title": "Perplexity Orchestrator API 上线 18 天处理 8.59 万亿 token",
+      "brief": "Perplexity CEO Aravind Srinivas 披露 Orchestrator API 上线 18 天以来已服务 8.59 万亿 token、7580 万次请求，当前运行速率约每月 15 万亿 token，单日峰值 622B token，周环比增长约 11%，活跃机构数较上线日增长 6 倍。",
+      "summary": "Perplexity CEO Aravind Srinivas 披露 Orchestrator API 上线 18 天以来已服务 8.59 万亿 token、7580 万次请求，当前运行速率约每月 15 万亿 token，单日峰值 622B token，周环比增长约 11%，活跃机构数较上线日增长 6 倍。",
+      "category": "行业观察",
+      "topic": "AI 产品",
+      "priority": "normal",
+      "platform": "X",
+      "authorHandle": "AravSrinivas",
+      "sourceGroup": "行业与创业",
+      "sourceName": "Aravind Srinivas · @AravSrinivas",
+      "feedName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
+      "sourceUrl": "https://x.com/AravSrinivas/status/2129350984346526148",
+      "aggregateUrl": "https://aihot.news/items/pof6pt4a3y8empeoj9rj35mwy",
+      "acquiredVia": "AIHot",
+      "publishedAt": "2026-12-05T23:03:30.000Z",
+      "timeBasis": "published",
+      "verification": "AIHOT 摘要 · 原文可查",
+      "visual": {
+        "entities": [
+          {
+            "name": "Perplexity",
+            "asset": "/assets/identities/perplexity_ai.jpg",
+            "assetSource": "https://x.com/perplexity_ai",
+            "tone": "#dcebea"
+          }
+        ],
+        "caption": "行业观察",
+        "author": {
+          "name": "Aravind Srinivas",
+          "asset": "/assets/identities/aravsrinivas.jpg",
+          "assetSource": "https://x.com/AravSrinivas",
+          "tone": "#e9e4dc"
+        }
+      }
+    },
     {
       "id": "x-karpathy-2079610838143623371",
       "title": "Karpathy：用自由讲述给 LLM 补足上下文",
@@ -184,38 +264,38 @@
   "ranking": [
     {
       "rank": 1,
-      "id": "zdjrszsvuvk9l9rdbehkvwit4",
+      "id": "ujdegcwcs84zpwby1npilkvrb",
       "title": "八家科技公司支持后量子密码迁移，OpenAI与Anthropic披露模型发现密码学弱点",
       "sourceName": "Anthropic：Newsroom（网页）",
-      "sourceUrl": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "aihotUrl": "https://aihot.news/items/zdjrszsvuvk9l9rdbehkvwit4",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "aihotUrl": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
       "storyUrl": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8",
-      "sourceCount": 5,
-      "participantCount": 18,
-      "latestAt": "2026-12-05T20:04:56.000Z",
+      "sourceCount": 7,
+      "participantCount": 33,
+      "latestAt": "2026-12-05T22:48:03.080Z",
       "expanded": true,
-      "latest": "OpenAI 与 Anthropic 确认未发布模型发现互联网加密弱点，迁移提前至 2027 年上半年",
+      "latest": "Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密算法漏洞，支持加快转向后量子密码学",
       "reports": [
+        {
+          "title": "Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密算法漏洞，支持加快转向后量子密码学",
+          "sourceName": "IT之家·人工智能",
+          "sourceUrl": "https://www.ithome.com/1/037/562.htm",
+          "aihotUrl": "https://aihot.news/items/e2cxxaz0it30cyjvaap7mk0ey",
+          "publishedAt": "2026-12-05T22:48:03.080Z"
+        },
+        {
+          "title": "OpenAI 与 Anthropic 联合声明称未发布模型发现互联网密码学底层弱点",
+          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+          "sourceUrl": "https://x.com/rohanpaul_ai/status/2129319895892627855",
+          "aihotUrl": "https://aihot.news/items/r20y4jplbzeu55f2cai8r6s5v",
+          "publishedAt": "2026-12-05T20:59:58.000Z"
+        },
         {
           "title": "OpenAI 和 Anthropic 联合声明称发现的密码学弱点不构成即时威胁",
           "sourceName": "TechCrunch：AI（RSS）",
           "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
           "aihotUrl": "https://aihot.news/items/g8w7fyfxraepuzzqu3yweqq9a",
           "publishedAt": "2026-12-05T20:22:40.000Z"
-        },
-        {
-          "title": "OpenAI 与 Anthropic 确认未发布模型发现互联网加密弱点，迁移提前至 2027 年上半年",
-          "sourceName": "The Decoder：AI News（RSS）",
-          "sourceUrl": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-          "aihotUrl": "https://aihot.news/items/jkevlt4kq2t6vz91xdiy2atrs",
-          "publishedAt": "2026-12-05T20:04:56.000Z"
-        },
-        {
-          "title": "OpenAI 和 Anthropic 联合声明称发现互联网底层密码学弱点",
-          "sourceName": "The Verge：AI（RSS）",
-          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "aihotUrl": "https://aihot.news/items/oijusxaf3xf42ftsy7ows8c44",
-          "publishedAt": "2026-12-05T19:49:32.000Z"
         }
       ],
       "related": [
@@ -253,14 +333,75 @@
     },
     {
       "rank": 2,
+      "id": "yyd2gojnyx854l0x6zjzmgrq4",
+      "title": "OpenAI 提超级智能设限，Anthropic 回应指标争议",
+      "sourceName": "OpenAI 官网动态",
+      "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "aihotUrl": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
+      "storyUrl": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322",
+      "sourceCount": 5,
+      "participantCount": 28,
+      "latestAt": "2026-12-05T18:31:08.000Z",
+      "expanded": true,
+      "latest": "OpenAI与Anthropic共推安全标准",
+      "reports": [
+        {
+          "title": "OpenAI与Anthropic共推安全标准",
+          "sourceName": "X：Jakub Pachocki（OpenAI 首席科学家，@merettm）",
+          "sourceUrl": "https://x.com/merettm/status/2129282439050830031",
+          "aihotUrl": "https://aihot.news/items/uqi9bwlonzckluinxe3930ix5",
+          "publishedAt": "2026-12-05T18:31:08.000Z"
+        },
+        {
+          "title": "Anthropic 首次公开预训练损失曲线，提醒勿单独用它衡量模型能力",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "sourceUrl": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+          "aihotUrl": "https://aihot.news/items/bhh552tnu5iws1tktb2ondtpg",
+          "publishedAt": "2026-12-05T13:32:45.000Z"
+        },
+        {
+          "title": "Anthropic 公布从 Claude 1 到三款未发布内部模型的预训练损失曲线",
+          "sourceName": "Latent Space（RSS）",
+          "sourceUrl": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+          "aihotUrl": "https://aihot.news/items/tpcry5pb2jm4nu8knltu1jm7y",
+          "publishedAt": "2026-12-05T02:53:58.000Z"
+        }
+      ],
+      "related": [
+        {
+          "title": "OpenAI 提议以困惑度设安全上限，Anthropic 质疑",
+          "storyUrl": "https://aihot.news/story/c5ab5cf5-6316-4ad6-9d74-f0b378a2b064"
+        }
+      ],
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          },
+          {
+            "name": "Anthropic",
+            "asset": "/assets/identities/anthropicai.jpg",
+            "assetSource": "https://x.com/AnthropicAI",
+            "tone": "#eddfd0"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 3,
       "id": "qstci8ya2akqdfr6xtc3nynqa",
       "title": "千问开源 Qwen4-35B-A3B，vLLM 首日支持",
       "sourceName": "Hugging Face 官方团队博客",
       "sourceUrl": "https://huggingface.co/blog/qwen4",
       "aihotUrl": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
       "storyUrl": "https://aihot.news/story/e086f6c3-bf88-4034-b10b-8db26c5bc0b4",
-      "sourceCount": 7,
-      "participantCount": 32,
+      "sourceCount": 4,
+      "participantCount": 27,
       "latestAt": "2026-12-04T10:50:28.000Z",
       "expanded": true,
       "latest": "阿里千问发布 Qwen4-35B-A3B：Apache 2.0 开源 MoE 模型，原生 1M 上下文",
@@ -289,16 +430,16 @@
       ],
       "related": [
         {
+          "title": "Qwen4-35B-A3B 模型上线 Ollama 平台",
+          "storyUrl": "https://aihot.news/story/e7007dbc-33f5-4219-92df-4ba1c4cc12f8"
+        },
+        {
           "title": "Qwen4-35B-A3B 首登 Agent Arena 开源第 11",
           "storyUrl": "https://aihot.news/story/12129901-c73c-40d5-81e3-924bf94c2ca9"
         },
         {
           "title": "Unsloth 发布 Qwen4-35B-A3B 本地量化版本",
           "storyUrl": "https://aihot.news/story/7882e1a7-b951-42a5-836a-b1daa4650856"
-        },
-        {
-          "title": "Qwen4-35B-A3B 模型上线 Ollama 平台",
-          "storyUrl": "https://aihot.news/story/e7007dbc-33f5-4219-92df-4ba1c4cc12f8"
         }
       ],
       "visual": {
@@ -315,41 +456,75 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "id": "bu8jma3ghjjq0xdgfav3492ez",
+      "title": "谷歌Antigravity周活达500万，Pichai宣布重置Gemini配额",
+      "sourceName": "X：Sundar Pichai (@sundarpichai)",
+      "sourceUrl": "https://x.com/sundarpichai/status/2129340863381942277",
+      "aihotUrl": "https://aihot.news/items/bu8jma3ghjjq0xdgfav3492ez",
+      "storyUrl": "https://aihot.news/story/b2cfd94e-3e8f-4658-8040-eb4250e02ef2",
+      "sourceCount": 1,
+      "participantCount": 9,
+      "latestAt": "2026-12-05T22:23:17.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "Google DeepMind",
+            "asset": "/assets/identities/googledeepmind.jpg",
+            "assetSource": "https://x.com/GoogleDeepMind",
+            "tone": "#e4eaf4"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 5,
+      "id": "cc1p2j1dx1k573a6bcekhtvix",
+      "title": "OpenAI否认已证明P=BQP传闻",
+      "sourceName": "X：Mark Chen（OpenAI 首席研究官，@markchen90）",
+      "sourceUrl": "https://x.com/markchen90/status/2129032404861907422",
+      "aihotUrl": "https://aihot.news/items/cc1p2j1dx1k573a6bcekhtvix",
+      "storyUrl": "https://aihot.news/story/8eb7845e-9782-4d5e-9117-001e46100ea0",
+      "sourceCount": 2,
+      "participantCount": 13,
+      "latestAt": "2026-12-05T10:50:03.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 6,
       "id": "dc1hnvve5qwfme72tu6bjuwdh",
       "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
       "sourceName": "TechCrunch：AI（RSS）",
       "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
       "storyUrl": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e",
-      "sourceCount": 4,
-      "participantCount": 25,
+      "sourceCount": 2,
+      "participantCount": 15,
       "latestAt": "2026-12-04T18:40:32.000Z",
-      "expanded": true,
-      "latest": "特朗普回应黄仁勋听证会证词，盛赞英伟达",
-      "reports": [
-        {
-          "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
-          "sourceName": "SemiAnalysis",
-          "sourceUrl": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-          "aihotUrl": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-          "publishedAt": "2026-12-04T22:19:30.000Z"
-        },
-        {
-          "title": "特朗普回应黄仁勋听证会证词，盛赞英伟达",
-          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-          "sourceUrl": "https://x.com/rohanpaul_ai/status/2128922418324648232",
-          "aihotUrl": "https://aihot.news/items/gz3snu88kydpabme2kydoaeu8",
-          "publishedAt": "2026-12-04T18:40:32.000Z"
-        },
-        {
-          "title": "黄仁勋出席美参议院听证会接受质询，Nvidia面临华盛顿持续审查",
-          "sourceName": "Big Technology（热点 RSS）",
-          "sourceUrl": "https://www.bigtechnology.com/p/jensen-huangs-washington-disaster",
-          "aihotUrl": "https://aihot.news/items/radl3opvrx1840x8r3qn39ev3",
-          "publishedAt": "2026-12-04T16:01:22.000Z"
-        }
-      ],
+      "expanded": false,
+      "latest": "",
+      "reports": [],
       "related": [],
       "visual": {
         "entities": [
@@ -365,41 +540,7 @@
       }
     },
     {
-      "rank": 4,
-      "id": "yyd2gojnyx854l0x6zjzmgrq4",
-      "title": "OpenAI 提超级智能设限，Anthropic 回应指标争议",
-      "sourceName": "OpenAI 官网动态",
-      "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "aihotUrl": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
-      "storyUrl": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322",
-      "sourceCount": 3,
-      "participantCount": 17,
-      "latestAt": "2026-12-05T13:32:45.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          },
-          {
-            "name": "Anthropic",
-            "asset": "/assets/identities/anthropicai.jpg",
-            "assetSource": "https://x.com/AnthropicAI",
-            "tone": "#eddfd0"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 5,
+      "rank": 7,
       "id": "ue0blqhyai2x8i9drjd9qxl82",
       "title": "美众议院就间谍风险与内控问题问询英伟达",
       "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
@@ -427,44 +568,16 @@
       }
     },
     {
-      "rank": 6,
-      "id": "ggjutsnq1o0mtfu2i441hgt6i",
-      "title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
-      "sourceName": "MiniMax：Blog（网页）",
-      "sourceUrl": "https://www.minimax.io/blog/m4",
-      "aihotUrl": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
-      "storyUrl": "https://aihot.news/story/62b82e67-c663-4fe3-9b0c-ea3ba9098a51",
-      "sourceCount": 3,
-      "participantCount": 17,
-      "latestAt": "2026-12-04T14:13:47.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "MiniMax：Blog（网页）",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "id": "f1bra9wacqplyry74h709o3u7",
       "title": "YouTube 将纯 AI 音乐排除出 Premium 分成",
       "sourceName": "TechCrunch：AI（RSS）",
       "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "aihotUrl": "https://aihot.news/items/f1bra9wacqplyry74h709o3u7",
       "storyUrl": "https://aihot.news/story/0b9e608e-410f-42c5-9d41-3bcfdeb3f2d8",
-      "sourceCount": 3,
-      "participantCount": 8,
-      "latestAt": "2026-12-05T18:51:03.000Z",
+      "sourceCount": 4,
+      "participantCount": 9,
+      "latestAt": "2026-12-05T22:44:56.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -483,71 +596,15 @@
       }
     },
     {
-      "rank": 8,
-      "id": "ba11d27bcgmgsm9xksm1x4zhm",
-      "title": "OpenAI 第四季度营收未达内部目标",
-      "sourceName": "The Decoder：AI News（RSS）",
-      "sourceUrl": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-      "aihotUrl": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
-      "storyUrl": "https://aihot.news/story/35ccf47c-0618-48fd-98a5-143cf9655609",
-      "sourceCount": 4,
-      "participantCount": 12,
-      "latestAt": "2026-12-05T00:14:47.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
       "rank": 9,
-      "id": "kxgy74yugh74g5z8n4l9o666x",
-      "title": "OpenAI否认P=BQP证明传闻",
+      "id": "crw4tsq5rknyz5r8urr18du0y",
+      "title": "OpenAI 提议以困惑度设安全上限，Anthropic 质疑",
       "sourceName": "The Decoder：AI News（RSS）",
-      "sourceUrl": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-      "aihotUrl": "https://aihot.news/items/kxgy74yugh74g5z8n4l9o666x",
-      "storyUrl": "https://aihot.news/story/8eb7845e-9782-4d5e-9117-001e46100ea0",
-      "sourceCount": 1,
-      "participantCount": 8,
-      "latestAt": "2026-12-05T10:50:03.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 10,
-      "id": "f5lnph7i371gxm8t37btgviwb",
-      "title": "Anthropic 称多数 Claude 模型训练算力低于 10²⁶ FLOPs",
-      "sourceName": "IT之家·人工智能",
-      "sourceUrl": "https://www.ithome.com/1/037/448.htm",
-      "aihotUrl": "https://aihot.news/items/f5lnph7i371gxm8t37btgviwb",
-      "storyUrl": "https://aihot.news/story/e7657c5d-8410-4333-8b81-310637844ff9",
-      "sourceCount": 1,
-      "participantCount": 8,
+      "sourceUrl": "https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/",
+      "aihotUrl": "https://aihot.news/items/crw4tsq5rknyz5r8urr18du0y",
+      "storyUrl": "https://aihot.news/story/c5ab5cf5-6316-4ad6-9d74-f0b378a2b064",
+      "sourceCount": 3,
+      "participantCount": 10,
       "latestAt": "2026-12-05T07:16:41.923Z",
       "expanded": false,
       "latest": "",
@@ -556,10 +613,44 @@
       "visual": {
         "entities": [
           {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          },
+          {
             "name": "Anthropic",
             "asset": "/assets/identities/anthropicai.jpg",
             "assetSource": "https://x.com/AnthropicAI",
             "tone": "#eddfd0"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 10,
+      "id": "koo5c1eny6cmgc97to2pp1v0d",
+      "title": "Gemini API 累计处理 100 万亿 Neon tokens",
+      "sourceName": "X：Sundar Pichai (@sundarpichai)",
+      "sourceUrl": "https://x.com/sundarpichai/status/2129009868380279120",
+      "aihotUrl": "https://aihot.news/items/koo5c1eny6cmgc97to2pp1v0d",
+      "storyUrl": "https://aihot.news/story/2f7c910a-55ed-4d71-8ab8-531ca6fb43d4",
+      "sourceCount": 3,
+      "participantCount": 8,
+      "latestAt": "2026-12-05T21:06:52.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "Google DeepMind",
+            "asset": "/assets/identities/googledeepmind.jpg",
+            "assetSource": "https://x.com/GoogleDeepMind",
+            "tone": "#e4eaf4"
           }
         ],
         "caption": "热点",

@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-05T21:35:23.825Z",
-      "lastSuccessAt": "2026-12-05T21:35:23.825Z",
-      "nextCheckAt": 1796510123825,
+      "checkedAt": "2026-12-06T02:41:44.740Z",
+      "lastSuccessAt": "2026-12-06T02:41:44.740Z",
+      "nextCheckAt": 1796528504740,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,10 +24,10 @@
     },
     {
       "id": "woshipm",
+      "checkedAt": "2026-12-06T02:41:44.741Z",
+      "lastSuccessAt": "2026-12-06T02:41:44.741Z",
+      "nextCheckAt": 1796528504741,
       "status": "ok",
-      "nextCheckAt": 1796510123827,
-      "checkedAt": "2026-12-05T21:35:23.827Z",
-      "lastSuccessAt": "2026-12-05T21:35:23.827Z",
       "failures": 0,
       "avatar": {
         "name": "人人都是产品经理",
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-05T21:35:23.828Z",
-      "lastSuccessAt": "2026-12-05T21:35:23.828Z",
-      "nextCheckAt": 1796510123828,
+      "checkedAt": "2026-12-06T02:41:44.742Z",
+      "lastSuccessAt": "2026-12-06T02:41:44.742Z",
+      "nextCheckAt": 1796528504742,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -69,9 +69,9 @@
     {
       "id": "n8n",
       "status": "ok",
-      "nextCheckAt": 1796510123898,
-      "checkedAt": "2026-12-05T21:35:23.898Z",
-      "lastSuccessAt": "2026-12-05T21:35:23.898Z",
+      "nextCheckAt": 1796528504894,
+      "checkedAt": "2026-12-06T02:41:44.894Z",
+      "lastSuccessAt": "2026-12-06T02:41:44.894Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,9 +90,89 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1796510123825,
+  "nextCheckAt": 1796528504740,
   "refreshing": false,
   "items": [
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6505993.html",
+      "title": "Agent 外面再包一层：ADE 这一波，谁在造壳，谁已经退场",
+      "summary": "编程 Agent 越来越多，终端窗口不够用了，一种叫 ADE 的新架构应运而生，试图把多个 Agent 拢进一个工作台。本文拆解了 Orca 等代表产品，梳理了第三方、大厂与退场者的众生相，并实测了 Orca 的真实体验，探讨 ADE 能否真正打通生态、上下文与记忆。 最近又出了一种新的架构，叫 Agent IDE，简称 ADE，在编程 Agent 外面再包一层壳，拿一个窗口同时管好几个 Agent 干活。 我对这类产品的态度很明确：要",
+      "publishedAt": "2026-12-06T02:07:40.000Z",
+      "url": "https://www.woshipm.com/ai/6505993.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
+        "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6505993.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "编程 Agent 越来越多，终端窗口不够用了，一种叫 ADE 的新架构应运而生，试图把多个 Agent 拢进一个工作台。本文拆解了 Orca 等代表产品，梳理了第三方、大厂与退场者的众生相，并实测了 Orca 的真实体验，探讨 ADE 能否真正打通生态、上下文与记忆。 最近又出了一种新的架构，叫 Agent IDE，简称 ADE，在编程 Agent 外面再包一层壳，拿一个窗口同时管好几个 Agent 干活。 我对这类产品的态度很明确：要",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "lead"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/embodied/6505716.html",
+      "title": "大模型越强，机器人的“大脑”越不值钱",
+      "summary": "DeepSeek、MiniMax、月之暗面等大模型企业密集布局具身智能，但都默契地选择从“大脑”切入，而非自研本体。本文拆解“大脑”生意的四种模式，探讨大模型公司能否用最低成本抢占机器人大脑的生态位。 近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道，Mini",
+      "publishedAt": "2026-12-06T01:03:21.000Z",
+      "url": "https://www.woshipm.com/embodied/6505716.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
+        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/embodied/6505716.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "DeepSeek、MiniMax、月之暗面等大模型企业密集布局具身智能，但都默契地选择从“大脑”切入，而非自研本体。本文拆解“大脑”生意的四种模式，探讨大模型公司能否用最低成本抢占机器人大脑的生态位。 近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道，Mini",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "important"
+    },
     {
       "id": "woshipm:https://www.woshipm.com/ai/6505894.html",
       "title": "真正的 AI 原生组织，需要重新设计管理体系",
@@ -127,86 +207,6 @@
       "category": "产品拆解",
       "platform": "中文产品社区",
       "brief": "《智能组织》系列第四篇提出：AI 并没有改变管理的本质，也没有创造出第三种治理方式，它真正改变的是人治与法治之间的平衡，把已知问题交给 AI 去执行，人的精力留给未知。 管理的诀窍其实是一种平衡，因为问题是难以全部杀死的，所以我们才需要引入 AI 的能力，这里先看一张大图： 如果加入 AI 的话，整个问题都变了： 人治与法治的平衡 这里继续往下推衍，管理的目标是追求人效最高，也就是让正确的人、事拿到相关的资源，所以第三节才会强调两个排序",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "lead"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6505892.html",
-      "title": "被 QBot 种草后，顺手用 AI 网关解锁 Qoder 的自定义模型玩法",
-      "summary": "Qoder 推出 QBot 后，云端任务按 Credits 计费，密钥与配额也分散在各处。作者在 Qoder 和模型之间加了一层阿里云 AI 网关，把 Qoder、Claude Code、Codex 和 OpenCode 的模型调用统一起来。 Qoder 最近推出了 QBot，定位是一支可以 7×24 小时在线的 AI 团队。用户只需要像给同事交代工作一样描述目标，QBot 就能在云端持续推进任务，只有需要授权或做关键决定时才回来确认。",
-      "publishedAt": "2026-12-05T08:31:05.000Z",
-      "url": "https://www.woshipm.com/ai/6505892.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6505892.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "Qoder 推出 QBot 后，云端任务按 Credits 计费，密钥与配额也分散在各处。作者在 Qoder 和模型之间加了一层阿里云 AI 网关，把 Qoder、Claude Code、Codex 和 OpenCode 的模型调用统一起来。 Qoder 最近推出了 QBot，定位是一支可以 7×24 小时在线的 AI 团队。用户只需要像给同事交代工作一样描述目标，QBot 就能在云端持续推进任务，只有需要授权或做关键决定时才回来确认。",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6505751.html",
-      "title": "今年春节若再打红包大战，5款 Personal Agent 谁能赢？",
-      "summary": "作者把灵光、千问 GO、小豆、小微和 Today AI 五款个人智能体放进同一批任务里实测：记账、订位、买咖啡、比价、抢云包场。结论是千问GO落地性最强，灵光最贴近个人管家，小豆主动性最好，小微受制于生态但潜力最大，没有一款十全十美。 最近看到个冷笑话，英伟达CEO黄仁勋在马拉松听证会上称，记不清与Alice Huang之间有几次的事情。 网友笑称：那他真的需要一个Personal Agent（后文简称PA）。 Personal Age",
-      "publishedAt": "2026-12-05T08:03:55.000Z",
-      "url": "https://www.woshipm.com/ai/6505751.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6505751.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "作者把灵光、千问 GO、小豆、小微和 Today AI 五款个人智能体放进同一批任务里实测：记账、订位、买咖啡、比价、抢云包场。结论是千问GO落地性最强，灵光最贴近个人管家，小豆主动性最好，小微受制于生态但潜力最大，没有一款十全十美。 最近看到个冷笑话，英伟达CEO黄仁勋在马拉松听证会上称，记不清与Alice Huang之间有几次的事情。 网友笑称：那他真的需要一个Personal Agent（后文简称PA）。 Personal Age",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -334,6 +334,46 @@
       "priority": "normal"
     },
     {
+      "id": "ph:https://www.producthunt.com/products/capies",
+      "title": "Capies",
+      "summary": "Your desktop companion for a smoother workflow",
+      "publishedAt": "2026-12-03T18:09:39.000Z",
+      "url": "https://www.producthunt.com/products/capies",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/capies",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "Your desktop companion for a smoother workflow",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
       "id": "n8n:https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams/",
       "title": "Infrastructure Automation: Workflows for DevOps and IT Teams",
       "summary": "Learn how infrastructure automation works. See the core tools for IaC, configuration, and orchestration and how to connect them into DevOps workflows.",
@@ -371,46 +411,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/daymoon",
-      "title": "Daymoon",
-      "summary": "Can ChatGPT read your docs? Find out and fix what it can't",
-      "publishedAt": "2026-12-03T12:03:12.000Z",
-      "url": "https://www.producthunt.com/products/daymoon",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/daymoon",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "Can ChatGPT read your docs? Find out and fix what it can't",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
       "priority": "normal"
     },
     {
