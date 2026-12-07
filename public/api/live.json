@@ -1,8 +1,8 @@
 {
   "data": {
-    "date": "2026年12月7日",
+    "date": "2026年12月8日",
     "demo": false,
-    "updatedAt": "2026-12-07T09:54:04.454Z",
+    "updatedAt": "2026-12-07T23:44:20.701Z",
     "editionLabel": "AIHOT 2.0 · 个人阅读版",
     "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
     "sync": {
@@ -13,8 +13,8 @@
       "rankingUrl": "https://aihot.news/hot",
       "sourcePoolPages": 3,
       "poolHasMore": false,
-      "received": 76,
-      "latestCount": 1,
+      "received": 180,
+      "latestCount": 2,
       "archiveCount": 1,
       "peopleStatus": "ok"
     },
@@ -129,8 +129,8 @@
           "group": "行业与创业",
           "focus": "AI 搜索与产品创业",
           "url": "https://x.com/AravSrinivas",
-          "matched": 0,
-          "status": "本次未检出"
+          "matched": 1,
+          "status": "本次收录"
         },
         {
           "handle": "Thom_Wolf",
@@ -182,6 +182,43 @@
         }
       },
       {
+        "id": "aihot-vmqnvdj3apkkf9hqltl1zxj2q",
+        "title": "Perplexity 智能体接管日常安全运营",
+        "brief": "在 Perplexity，智能体现在处理我们几乎所有的日常安全运营工作：告警分诊、PR 安全审查、漏洞赏金验证、持续渗透测试以及准备补丁，关键操作均强制要求人工审批。",
+        "summary": "在 Perplexity，智能体现在处理我们几乎所有的日常安全运营工作：告警分诊、PR 安全审查、漏洞赏金验证、持续渗透测试以及准备补丁，关键操作均强制要求人工审批。",
+        "category": "行业观察",
+        "topic": "Agent",
+        "priority": "normal",
+        "platform": "X",
+        "authorHandle": "AravSrinivas",
+        "sourceGroup": "行业与创业",
+        "sourceName": "Aravind Srinivas · @AravSrinivas",
+        "feedName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
+        "sourceUrl": "https://x.com/AravSrinivas/status/2130061558688653511",
+        "aggregateUrl": "https://aihot.news/items/vmqnvdj3apkkf9hqltl1zxj2q",
+        "acquiredVia": "AIHot",
+        "publishedAt": "2026-12-07T22:07:04.000Z",
+        "timeBasis": "published",
+        "verification": "AIHOT 摘要 · 原文可查",
+        "visual": {
+          "entities": [
+            {
+              "name": "Perplexity",
+              "asset": "/assets/identities/perplexity_ai.jpg",
+              "assetSource": "https://x.com/perplexity_ai",
+              "tone": "#dcebea"
+            }
+          ],
+          "caption": "行业观察",
+          "author": {
+            "name": "Aravind Srinivas",
+            "asset": "/assets/identities/aravsrinivas.jpg",
+            "assetSource": "https://x.com/AravSrinivas",
+            "tone": "#e9e4dc"
+          }
+        }
+      },
+      {
         "id": "x-karpathy-2079610838143623371",
         "title": "Karpathy：用自由讲述给 LLM 补足上下文",
         "brief": "先把目标讲清楚，再让模型开始工作。",
@@ -222,67 +259,46 @@
     "ranking": [
       {
         "rank": 1,
-        "id": "ujdegcwcs84zpwby1npilkvrb",
-        "title": "八家科技公司支持后量子密码迁移，OpenAI与Anthropic披露模型发现密码学弱点",
-        "sourceName": "Anthropic：Newsroom（网页）",
-        "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "aihotUrl": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
-        "storyUrl": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8",
-        "sourceCount": 7,
-        "participantCount": 39,
-        "latestAt": "2026-12-05T22:48:03.080Z",
+        "id": "i17j0mckx06vcsne81pwhbwht",
+        "title": "特斯拉与SpaceX因估值分歧终止合并谈判",
+        "sourceName": "TechCrunch：AI（RSS）",
+        "sourceUrl": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+        "aihotUrl": "https://aihot.news/items/i17j0mckx06vcsne81pwhbwht",
+        "storyUrl": "https://aihot.news/story/38b1505c-6140-4faf-9bdf-b186d6ed6af6",
+        "sourceCount": 2,
+        "participantCount": 14,
+        "latestAt": "2026-12-07T20:06:11.000Z",
         "expanded": true,
-        "latest": "Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密算法漏洞，支持加快转向后量子密码学",
+        "latest": "Tesla 因估值分歧终止与 SpaceX 合并谈判，披露 8-K 文件",
         "reports": [
           {
-            "title": "AI与密码学危机始末：从Anthropic格密码论文到OpenAI与Anthropic联合声明",
-            "sourceName": "X：卡兹克 (@Khazix0918)",
-            "sourceUrl": "https://x.com/Khazix0918/status/2129766608050815467",
-            "aihotUrl": "https://aihot.news/items/rmpkdgv6wo6rqscoogy1slvyg",
-            "publishedAt": "2026-12-07T02:35:03.000Z"
+            "title": "Tesla 因估值分歧终止与 SpaceX 合并谈判，披露 8-K 文件",
+            "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+            "sourceUrl": "https://x.com/rohanpaul_ai/status/2130031134121836630",
+            "aihotUrl": "https://aihot.news/items/f9482w0wkyn2zjlwjbl1bst69",
+            "publishedAt": "2026-12-07T20:06:11.000Z"
           },
           {
-            "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-            "sourceName": "公众号：数字生命卡兹克",
-            "sourceUrl": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
-            "aihotUrl": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
-            "publishedAt": "2026-12-06T23:56:00.000Z"
-          },
-          {
-            "title": "互联网遭攻击、首个月均温破2°C与人类-机器人情感：Exponential View 周报",
-            "sourceName": "Azeem Azhar：Exponential View（RSS）",
-            "sourceUrl": "https://www.exponentialview.co/p/ev-613",
-            "aihotUrl": "https://aihot.news/items/rjbvnrt2tuznbopmjqpxqir2f",
-            "publishedAt": "2026-12-06T09:55:01.000Z"
+            "title": "Tesla 与 SpaceX 因估值分歧终止合并谈判",
+            "sourceName": "TechCrunch：AI（RSS）",
+            "sourceUrl": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+            "aihotUrl": "https://aihot.news/items/i17j0mckx06vcsne81pwhbwht",
+            "publishedAt": "2026-12-07T14:09:15.000Z"
           }
         ],
         "related": [
           {
-            "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
-            "storyUrl": "https://aihot.news/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
-          },
-          {
-            "title": "未公开AI研究触发美国机构呼吁迁移后量子加密",
-            "storyUrl": "https://aihot.news/story/0f44cb1d-a090-49f5-94ae-9c8dca8d277b"
-          },
-          {
-            "title": "数学家警告AI或威胁RSA加密",
-            "storyUrl": "https://aihot.news/story/04ee4171-a508-4e8c-afaf-ce1cf5492560"
+            "title": "马斯克称AI推动SpaceX与Tesla融合，WSJ称双方接近全股票合并",
+            "storyUrl": "https://aihot.news/story/6dfe479f-98d9-42b7-9cc2-37e77383c4e4"
           }
         ],
         "visual": {
           "entities": [
             {
-              "name": "OpenAI",
-              "asset": "/assets/identities/openai.jpg",
-              "assetSource": "https://x.com/OpenAI",
-              "tone": "#e6eeea"
-            },
-            {
-              "name": "Anthropic",
-              "asset": "/assets/identities/anthropicai.jpg",
-              "assetSource": "https://x.com/AnthropicAI",
-              "tone": "#eddfd0"
+              "name": "TechCrunch：AI（RSS）",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
             }
           ],
           "caption": "热点",
@@ -297,9 +313,9 @@
         "sourceUrl": "https://www.ithome.com/1/037/798.htm",
         "aihotUrl": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
         "storyUrl": "https://aihot.news/story/783a227a-7ddc-428b-a062-7cec63461f92",
-        "sourceCount": 2,
-        "participantCount": 14,
-        "latestAt": "2026-12-07T07:44:27.000Z",
+        "sourceCount": 3,
+        "participantCount": 18,
+        "latestAt": "2026-12-07T09:37:20.000Z",
         "expanded": true,
         "latest": "NSA 拟对可能威胁互联网加密的 AI 研究设限",
         "reports": [
@@ -341,6 +357,140 @@
       },
       {
         "rank": 3,
+        "id": "v8ll2kxqcobo35vsfut7bu42i",
+        "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
+        "sourceName": "Dario Amodei：Blog（网页）",
+        "sourceUrl": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "aihotUrl": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
+        "storyUrl": "https://aihot.news/story/03c0909d-80e6-4593-803c-f10a5af664bd",
+        "sourceCount": 3,
+        "participantCount": 14,
+        "latestAt": "2026-12-07T16:09:36.000Z",
+        "expanded": true,
+        "latest": "Anthropic CEO Amodei 称有投资人以黑手党式威胁施压反对加州 SB 1047",
+        "reports": [
+          {
+            "title": "Anthropic CEO Amodei 称有投资人以黑手党式威胁施压反对加州 SB 1047",
+            "sourceName": "The Decoder：AI News（RSS）",
+            "sourceUrl": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+            "aihotUrl": "https://aihot.news/items/cs1ery7pmrc3lnxvqnki0427q",
+            "publishedAt": "2026-12-07T16:09:36.000Z"
+          },
+          {
+            "title": "Anthropic CEO 阿莫迪：将积极推动建立严格的 AI 监管护栏",
+            "sourceName": "IT之家·人工智能",
+            "sourceUrl": "https://www.ithome.com/1/037/992.htm",
+            "aihotUrl": "https://aihot.news/items/i17ep2ohyxhpffvv9xrj3d60i",
+            "publishedAt": "2026-12-07T06:45:15.360Z"
+          },
+          {
+            "title": "Dario Amodei 回应 Anthropic 反对 AI 安全立法的批评，重申将支持五项安全措施",
+            "sourceName": "X：Dario Amodei (@DarioAmodei)",
+            "sourceUrl": "https://x.com/DarioAmodei/status/2129813875638100084",
+            "aihotUrl": "https://aihot.news/items/qmih9oyuut4e625mnevdpqs6r",
+            "publishedAt": "2026-12-07T05:42:52.000Z"
+          }
+        ],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "Anthropic",
+              "asset": "/assets/identities/anthropicai.jpg",
+              "assetSource": "https://x.com/AnthropicAI",
+              "tone": "#eddfd0"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 4,
+        "id": "ugpi6axfiauzdymdbyqemqu3g",
+        "title": "HappyWan 上线 fal 与千问创作，fal 再推 Prime 版并限时免费",
+        "sourceName": "X：fal (@fal)",
+        "sourceUrl": "https://x.com/fal/status/2129313651941421496",
+        "aihotUrl": "https://aihot.news/items/ugpi6axfiauzdymdbyqemqu3g",
+        "storyUrl": "https://aihot.news/story/7e51a462-98ec-4a76-b897-73e6d59aeef1",
+        "sourceCount": 2,
+        "participantCount": 11,
+        "latestAt": "2026-12-07T23:07:40.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "X：fal (@fal)",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 5,
+        "id": "kwznnzlh7yfhqjwc45u575o69",
+        "title": "Meta 的 Muse 智能体扩展至欧盟与瑞士",
+        "sourceName": "X：Muse（Meta 个人智能体官方号） (@Muse)",
+        "sourceUrl": "https://x.com/Muse/status/2129940740986098044",
+        "aihotUrl": "https://aihot.news/items/kwznnzlh7yfhqjwc45u575o69",
+        "storyUrl": "https://aihot.news/story/f1405ab5-c5b4-4152-ad3b-b369c7e786a4",
+        "sourceCount": 3,
+        "participantCount": 12,
+        "latestAt": "2026-12-07T19:11:09.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "X：Muse（Meta 个人智能体官方号） (@Muse)",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 6,
+        "id": "gi892ju8mfhweem34r0xw0i8g",
+        "title": "MiniMax开源MFlashKV：KV缓存卸载SSD，吞吐提升39%",
+        "sourceName": "MiniMax GitHub",
+        "sourceUrl": "https://github.com/MiniMax-AI/MFlashKV",
+        "aihotUrl": "https://aihot.news/items/gi892ju8mfhweem34r0xw0i8g",
+        "storyUrl": "https://aihot.news/story/00823491-6786-4ea8-9d3c-11d3cc4fad6a",
+        "sourceCount": 2,
+        "participantCount": 9,
+        "latestAt": "2026-12-07T16:28:30.457Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "MiniMax GitHub",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 7,
         "id": "dca5i910zydopbmuirys7ldcs",
         "title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
         "sourceName": "公众号：MiniMax（稀宇科技）",
@@ -349,46 +499,11 @@
         "storyUrl": "https://aihot.news/story/6aee7ad5-bc18-4d79-a78a-03cb81430b61",
         "sourceCount": 2,
         "participantCount": 12,
-        "latestAt": "2026-12-07T07:03:27.610Z",
-        "expanded": true,
-        "latest": "MiniMax 闫俊杰谈 M4 模型：内部自评 50 分，强化学习算力占比将提升至 50%",
-        "reports": [
-          {
-            "title": "MiniMax 闫俊杰谈 M4 模型：内部自评 50 分，强化学习算力占比将提升至 50%",
-            "sourceName": "IT之家·人工智能",
-            "sourceUrl": "https://www.ithome.com/1/038/002.htm",
-            "aihotUrl": "https://aihot.news/items/hjcgu3h2mgwdsh2kw354a2do3",
-            "publishedAt": "2026-12-07T07:03:27.610Z"
-          },
-          {
-            "title": "MiniMax CEO IO 演讲全文：从 MiniMax-M3 的挫败到 M4 重回开源前沿",
-            "sourceName": "MiniMax：Blog（网页）",
-            "sourceUrl": "https://www.minimax.io/blog/dare-to-dream",
-            "aihotUrl": "https://aihot.news/items/fj5mtxya5qcpuyfkw5nxe85ib",
-            "publishedAt": "2026-12-06T16:00:00.000Z"
-          },
-          {
-            "title": "DeepSeek 撤回安全报告、MiniMax 发布 M4，中国企业转向国产芯片",
-            "sourceName": "Recode China AI（RSS）",
-            "sourceUrl": "https://www.recodechinaai.com/p/deepseek-draws-safety-red-lines-minimaxs",
-            "aihotUrl": "https://aihot.news/items/jv1v1qbaezsp0pwply2oafj1x",
-            "publishedAt": "2026-12-06T13:46:26.000Z"
-          }
-        ],
-        "related": [
-          {
-            "title": "MiniMax-M4 上线 Command Code GOAT，规格与开源说法待确认",
-            "storyUrl": "https://aihot.news/story/41007f5e-7f4d-429c-8c88-8005da4a625e"
-          },
-          {
-            "title": "MiniMax发布M4：智能指数追平Kimi K3.1 Pro",
-            "storyUrl": "https://aihot.news/story/80b05e6b-91df-4e59-9242-f968a6dbc5b1"
-          },
-          {
-            "title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
-            "storyUrl": "https://aihot.news/story/62b82e67-c663-4fe3-9b0c-ea3ba9098a51"
-          }
-        ],
+        "latestAt": "2026-12-07T21:56:20.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
         "visual": {
           "entities": [
             {
@@ -403,106 +518,16 @@
         }
       },
       {
-        "rank": 4,
-        "id": "v8ll2kxqcobo35vsfut7bu42i",
-        "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
-        "sourceName": "Dario Amodei：Blog（网页）",
-        "sourceUrl": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "aihotUrl": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
-        "storyUrl": "https://aihot.news/story/03c0909d-80e6-4593-803c-f10a5af664bd",
-        "sourceCount": 2,
-        "participantCount": 8,
-        "latestAt": "2026-12-07T06:45:15.360Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "Anthropic",
-              "asset": "/assets/identities/anthropicai.jpg",
-              "assetSource": "https://x.com/AnthropicAI",
-              "tone": "#eddfd0"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 5,
-        "id": "bu8jma3ghjjq0xdgfav3492ez",
-        "title": "谷歌Antigravity周活破500万，将重置Gemini额度",
-        "sourceName": "X：Sundar Pichai (@sundarpichai)",
-        "sourceUrl": "https://x.com/sundarpichai/status/2129340863381942277",
-        "aihotUrl": "https://aihot.news/items/bu8jma3ghjjq0xdgfav3492ez",
-        "storyUrl": "https://aihot.news/story/b2cfd94e-3e8f-4658-8040-eb4250e02ef2",
-        "sourceCount": 2,
-        "participantCount": 14,
-        "latestAt": "2026-12-06T06:52:46.347Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "Google DeepMind",
-              "asset": "/assets/identities/googledeepmind.jpg",
-              "assetSource": "https://x.com/GoogleDeepMind",
-              "tone": "#e4eaf4"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 6,
-        "id": "yyd2gojnyx854l0x6zjzmgrq4",
-        "title": "OpenAI 与 Anthropic 就超级智能限速指标交锋",
-        "sourceName": "OpenAI 官网动态",
-        "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-        "aihotUrl": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
-        "storyUrl": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322",
-        "sourceCount": 3,
-        "participantCount": 13,
-        "latestAt": "2026-12-06T19:58:37.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "OpenAI",
-              "asset": "/assets/identities/openai.jpg",
-              "assetSource": "https://x.com/OpenAI",
-              "tone": "#e6eeea"
-            },
-            {
-              "name": "Anthropic",
-              "asset": "/assets/identities/anthropicai.jpg",
-              "assetSource": "https://x.com/AnthropicAI",
-              "tone": "#eddfd0"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 7,
-        "id": "mo8p5a9tsxyvnrg1sfk1n6cw1",
-        "title": "FBI警告AI代理自动化攻击政府网络",
-        "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-        "sourceUrl": "https://x.com/rohanpaul_ai/status/2129347254423306708",
-        "aihotUrl": "https://aihot.news/items/mo8p5a9tsxyvnrg1sfk1n6cw1",
-        "storyUrl": "https://aihot.news/story/25f73205-303f-4cab-8f7c-41eae35496fb",
-        "sourceCount": 2,
+        "rank": 8,
+        "id": "vngoiem3jeudfxtpyqyng1s5i",
+        "title": "Cohere开源发布Transcribe 2及Nano转录模型",
+        "sourceName": "TechCrunch：AI（RSS）",
+        "sourceUrl": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+        "aihotUrl": "https://aihot.news/items/vngoiem3jeudfxtpyqyng1s5i",
+        "storyUrl": "https://aihot.news/story/f6a01761-3ed9-4ece-9505-2d2b2f708cf4",
+        "sourceCount": 4,
         "participantCount": 7,
-        "latestAt": "2026-12-07T02:28:08.707Z",
+        "latestAt": "2026-12-07T21:46:56.000Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -510,7 +535,7 @@
         "visual": {
           "entities": [
             {
-              "name": "X：Rohan Paul (@rohanpaul_ai)",
+              "name": "TechCrunch：AI（RSS）",
               "asset": null,
               "assetSource": null,
               "tone": "#e9e4dc"
@@ -521,44 +546,16 @@
         }
       },
       {
-        "rank": 8,
-        "id": "kzadvh8yedabodqa4qn1t7euq",
-        "title": "OpenAI下周在韩开首家快闪店推广Dots",
-        "sourceName": "IT之家·人工智能",
-        "sourceUrl": "https://www.ithome.com/1/037/929.htm",
-        "aihotUrl": "https://aihot.news/items/kzadvh8yedabodqa4qn1t7euq",
-        "storyUrl": "https://aihot.news/story/82007638-6f71-4aa6-b74a-58d452cf2957",
-        "sourceCount": 1,
-        "participantCount": 5,
-        "latestAt": "2026-12-07T04:23:08.137Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "OpenAI",
-              "asset": "/assets/identities/openai.jpg",
-              "assetSource": "https://x.com/OpenAI",
-              "tone": "#e6eeea"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
         "rank": 9,
-        "id": "kidb5bdkw1516h4efq5mu3n0u",
-        "title": "摩尔线程交付2万卡GPU智算集群并点亮",
+        "id": "e2thtch0btvlratblddpqwey5",
+        "title": "纳德拉撰文提出智能的两条前沿",
         "sourceName": "IT之家·人工智能",
-        "sourceUrl": "https://www.ithome.com/1/037/721.htm",
-        "aihotUrl": "https://aihot.news/items/kidb5bdkw1516h4efq5mu3n0u",
-        "storyUrl": "https://aihot.news/story/376e8c42-9b9c-471b-9a0a-a971c6524dd3",
-        "sourceCount": 1,
-        "participantCount": 6,
-        "latestAt": "2026-12-06T09:48:22.053Z",
+        "sourceUrl": "https://www.ithome.com/1/038/280.htm",
+        "aihotUrl": "https://aihot.news/items/e2thtch0btvlratblddpqwey5",
+        "storyUrl": "https://aihot.news/story/4ea7046d-7b08-4431-b2b1-1dea9ea0e2ec",
+        "sourceCount": 2,
+        "participantCount": 10,
+        "latestAt": "2026-12-07T12:46:45.900Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -578,15 +575,15 @@
       },
       {
         "rank": 10,
-        "id": "dc1hnvve5qwfme72tu6bjuwdh",
-        "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
-        "sourceName": "TechCrunch：AI（RSS）",
-        "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-        "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
-        "storyUrl": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e",
+        "id": "mcm7qewp2b14pnvajpi3duesb",
+        "title": "OpenAI、Nvidia、Microsoft、Notion 发起智能体互通计划",
+        "sourceName": "The Verge：AI（RSS）",
+        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "aihotUrl": "https://aihot.news/items/mcm7qewp2b14pnvajpi3duesb",
+        "storyUrl": "https://aihot.news/story/8ea1273a-b8a6-4849-9f0a-f83f19882ece",
         "sourceCount": 2,
         "participantCount": 6,
-        "latestAt": "2026-12-06T21:20:47.000Z",
+        "latestAt": "2026-12-07T21:25:44.000Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -594,10 +591,16 @@
         "visual": {
           "entities": [
             {
-              "name": "TechCrunch：AI（RSS）",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
+              "name": "OpenAI",
+              "asset": "/assets/identities/openai.jpg",
+              "assetSource": "https://x.com/OpenAI",
+              "tone": "#e6eeea"
+            },
+            {
+              "name": "NVIDIA",
+              "asset": "/assets/identities/nvidia.jpg",
+              "assetSource": "https://x.com/nvidia",
+              "tone": "#e7edda"
             }
           ],
           "caption": "热点",
@@ -608,8 +611,8 @@
   },
   "live": {
     "status": "ok",
-    "checkedAt": "2026-12-07T09:54:04.454Z",
-    "nextCheckAt": 1796637544454,
+    "checkedAt": "2026-12-07T23:44:20.701Z",
+    "nextCheckAt": 1796687360701,
     "intervalSeconds": 300,
     "message": ""
   }
