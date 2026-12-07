@@ -1,18 +1,18 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-06T19:10:25.051Z",
+  "checkedAt": "2026-12-07T01:15:36.775Z",
   "message": "",
   "report": {
-    "date": "2026-12-06",
-    "dateLabel": "2026年12月6日",
-    "weekday": "周日",
-    "issue": 84,
-    "generatedAt": "2026-12-06T00:00:39.640Z",
-    "aihotUrl": "https://aihot.news/daily/2026-12-06",
+    "date": "2026-12-07",
+    "dateLabel": "2026年12月7日",
+    "weekday": "周一",
+    "issue": 85,
+    "generatedAt": "2026-12-07T00:00:11.985Z",
+    "aihotUrl": "https://aihot.news/daily/2026-12-07",
     "lead": {
-      "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
-      "summary": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
-      "aihotUrl": "https://aihot.news/daily/2026-12-06",
+      "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+      "summary": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
+      "aihotUrl": "https://aihot.news/daily/2026-12-07",
       "visual": {
         "entities": [
           {
@@ -20,12 +20,6 @@
             "asset": "/assets/identities/anthropicai.jpg",
             "assetSource": "https://x.com/AnthropicAI",
             "tone": "#eddfd0"
-          },
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
           }
         ],
         "caption": "今日导读",
@@ -37,31 +31,78 @@
         "label": "行业动态",
         "items": [
           {
-            "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
-            "summary": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
-            "sourceName": "Anthropic：Newsroom（网页）",
-            "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
-            "aihotUrl": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb"
+            "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+            "summary": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
+            "sourceName": "The Decoder：AI News（RSS）",
+            "sourceUrl": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+            "aihotUrl": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
           },
           {
-            "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-            "summary": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。",
-            "sourceName": "TechCrunch：AI（RSS）",
-            "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-            "aihotUrl": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+            "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+            "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
+            "sourceName": "IT之家·人工智能",
+            "sourceUrl": "https://www.ithome.com/1/037/798.htm",
+            "aihotUrl": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
           },
           {
-            "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-            "summary": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。",
-            "sourceName": "Replit：Blog（RSS）",
-            "sourceUrl": "https://replit.com/blog/encryption-y2k-moment",
-            "aihotUrl": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+            "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+            "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。",
+            "sourceName": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
+            "sourceUrl": "https://x.com/ClementDelangue/status/2129624519023469036",
+            "aihotUrl": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
+          },
+          {
+            "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+            "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。",
+            "sourceName": "X：Francois Chollet (@fchollet)",
+            "sourceUrl": "https://x.com/fchollet/status/2129285542634570186",
+            "aihotUrl": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
+          },
+          {
+            "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
+            "summary": "Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。",
+            "sourceName": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+            "sourceUrl": "https://x.com/mustafasuleyman/status/2129628585657094295",
+            "aihotUrl": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"
+          }
+        ]
+      },
+      {
+        "label": "技巧与观点",
+        "items": [
+          {
+            "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+            "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
+            "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+            "sourceUrl": "https://x.com/adocomplete/status/2129653467438624817",
+            "aihotUrl": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp"
+          },
+          {
+            "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+            "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。",
+            "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+            "sourceUrl": "https://x.com/adocomplete/status/2129365260142551501",
+            "aihotUrl": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"
           }
         ]
       }
     ],
-    "flashes": [],
+    "flashes": [
+      {
+        "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+        "summary": "",
+        "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceUrl": "https://x.com/adocomplete/status/2129687810810724826",
+        "aihotUrl": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
+        "publishedAt": "2026-12-06T21:21:56.000Z"
+      }
+    ],
     "archive": [
+      {
+        "date": "2026-12-07",
+        "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+        "aihotUrl": "https://aihot.news/daily/2026-12-07"
+      },
       {
         "date": "2026-12-06",
         "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
@@ -161,13 +202,8 @@
         "date": "2026-11-17",
         "title": "Qwen 发布 Qwen4-Max：2.4T 参数骨干、百万 token 上下文与长程智能体能力",
         "aihotUrl": "https://aihot.news/daily/2026-11-17"
-      },
-      {
-        "date": "2026-11-16",
-        "title": "今日安静，无大事发生",
-        "aihotUrl": "https://aihot.news/daily/2026-11-16"
       }
     ],
-    "shapedAt": "2026-12-06T19:10:25.051Z"
+    "shapedAt": "2026-12-07T01:15:36.775Z"
   }
 }
