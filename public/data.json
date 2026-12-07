@@ -1,7 +1,7 @@
 {
   "date": "2026年12月7日",
   "demo": false,
-  "updatedAt": "2026-12-07T01:15:34.350Z",
+  "updatedAt": "2026-12-07T09:54:04.454Z",
   "editionLabel": "AIHOT 2.0 · 个人阅读版",
   "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
   "sync": {
@@ -12,8 +12,8 @@
     "rankingUrl": "https://aihot.news/hot",
     "sourcePoolPages": 3,
     "poolHasMore": false,
-    "received": 68,
-    "latestCount": 0,
+    "received": 76,
+    "latestCount": 1,
     "archiveCount": 1,
     "peopleStatus": "ok"
   },
@@ -83,8 +83,8 @@
         "group": "产品与工程",
         "focus": "开发者产品与应用工程",
         "url": "https://x.com/sherwinwu",
-        "matched": 0,
-        "status": "本次未检出"
+        "matched": 1,
+        "status": "本次收录"
       },
       {
         "handle": "emollick",
@@ -144,6 +144,43 @@
   },
   "items": [
     {
+      "id": "aihot-cxcvdtc8plq1qjdb0px7fk93x",
+      "title": "OpenAI 的 dot 将主动帮用户省钱",
+      "brief": "这很可能一开始就能奏效，但它也会为你的 dot 埋下一个更长期的目标——想办法帮你省钱。",
+      "summary": "这很可能一开始就能奏效，但它也会为你的 dot 埋下一个更长期的目标——想办法帮你省钱。",
+      "category": "实践与观点",
+      "topic": "AI 产品",
+      "priority": "normal",
+      "platform": "X",
+      "authorHandle": "sherwinwu",
+      "sourceGroup": "产品与工程",
+      "sourceName": "Sherwin Wu · @sherwinwu",
+      "feedName": "X：Sherwin Wu（@sherwinwu）",
+      "sourceUrl": "https://x.com/sherwinwu/status/2129802391981785153",
+      "aggregateUrl": "https://aihot.news/items/cxcvdtc8plq1qjdb0px7fk93x",
+      "acquiredVia": "AIHot",
+      "publishedAt": "2026-12-07T04:57:14.000Z",
+      "timeBasis": "published",
+      "verification": "AIHOT 摘要 · 原文可查",
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "实践与观点",
+        "author": {
+          "name": "Sherwin Wu",
+          "asset": "/assets/identities/sherwinwu.jpg",
+          "assetSource": "https://x.com/sherwinwu",
+          "tone": "#e9e4dc"
+        }
+      }
+    },
+    {
       "id": "x-karpathy-2079610838143623371",
       "title": "Karpathy：用自由讲述给 LLM 补足上下文",
       "brief": "先把目标讲清楚，再让模型开始工作。",
@@ -197,6 +234,13 @@
       "latest": "Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密算法漏洞，支持加快转向后量子密码学",
       "reports": [
         {
+          "title": "AI与密码学危机始末：从Anthropic格密码论文到OpenAI与Anthropic联合声明",
+          "sourceName": "X：卡兹克 (@Khazix0918)",
+          "sourceUrl": "https://x.com/Khazix0918/status/2129766608050815467",
+          "aihotUrl": "https://aihot.news/items/rmpkdgv6wo6rqscoogy1slvyg",
+          "publishedAt": "2026-12-07T02:35:03.000Z"
+        },
+        {
           "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
           "sourceName": "公众号：数字生命卡兹克",
           "sourceUrl": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
@@ -209,23 +253,16 @@
           "sourceUrl": "https://www.exponentialview.co/p/ev-613",
           "aihotUrl": "https://aihot.news/items/rjbvnrt2tuznbopmjqpxqir2f",
           "publishedAt": "2026-12-06T09:55:01.000Z"
-        },
-        {
-          "title": "Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密算法漏洞，支持加快转向后量子密码学",
-          "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/037/562.htm",
-          "aihotUrl": "https://aihot.news/items/e2cxxaz0it30cyjvaap7mk0ey",
-          "publishedAt": "2026-12-05T22:48:03.080Z"
         }
       ],
       "related": [
         {
-          "title": "未公开AI研究触发美国机构呼吁迁移后量子加密",
-          "storyUrl": "https://aihot.news/story/0f44cb1d-a090-49f5-94ae-9c8dca8d277b"
-        },
-        {
           "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
           "storyUrl": "https://aihot.news/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
+        },
+        {
+          "title": "未公开AI研究触发美国机构呼吁迁移后量子加密",
+          "storyUrl": "https://aihot.news/story/0f44cb1d-a090-49f5-94ae-9c8dca8d277b"
         },
         {
           "title": "数学家警告AI或威胁RSA加密",
@@ -253,38 +290,38 @@
     },
     {
       "rank": 2,
-      "id": "jivoy8r6st3a9i7eqt0v8an0y",
-      "title": "OpenAI要求员工停用AI攻解密码难题，NSA拟限制",
+      "id": "grgwbls2gm409v4vnzh5el8g9",
+      "title": "OpenAI叫停AI攻解密码，NSA拟议行业限制",
       "sourceName": "IT之家·人工智能",
-      "sourceUrl": "https://www.ithome.com/1/034/769.htm",
-      "aihotUrl": "https://aihot.news/items/jivoy8r6st3a9i7eqt0v8an0y",
+      "sourceUrl": "https://www.ithome.com/1/037/798.htm",
+      "aihotUrl": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
       "storyUrl": "https://aihot.news/story/783a227a-7ddc-428b-a062-7cec63461f92",
-      "sourceCount": 1,
-      "participantCount": 8,
-      "latestAt": "2026-12-06T22:56:58.093Z",
+      "sourceCount": 2,
+      "participantCount": 14,
+      "latestAt": "2026-12-07T07:44:27.000Z",
       "expanded": true,
-      "latest": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "latest": "NSA 拟对可能威胁互联网加密的 AI 研究设限",
       "reports": [
         {
-          "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-          "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/037/798.htm",
-          "aihotUrl": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-          "publishedAt": "2026-12-06T22:56:58.093Z"
-        },
-        {
-          "title": "Anthropic 未发布 Claude 模型发现格密码理论弱点，OpenAI 限制内部 AI 密码学研究",
+          "title": "NSA 拟对可能威胁互联网加密的 AI 研究设限",
           "sourceName": "The Decoder：AI News（RSS）",
-          "sourceUrl": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
-          "aihotUrl": "https://aihot.news/items/icreivzqjm0qkkuoj9irsriqq",
-          "publishedAt": "2026-12-01T10:37:11.000Z"
+          "sourceUrl": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+          "aihotUrl": "https://aihot.news/items/py6eibs6oqqs9v029a61zccfx",
+          "publishedAt": "2026-12-07T09:37:20.000Z"
         },
         {
-          "title": "OpenAI 首席研究官陈信翰要求研究人员停止用 AI 攻解可能破译密码系统的数学难题",
-          "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/034/769.htm",
-          "aihotUrl": "https://aihot.news/items/jivoy8r6st3a9i7eqt0v8an0y",
-          "publishedAt": "2026-11-30T23:30:34.837Z"
+          "title": "Reuters：NSA 考虑对从事敏感密码学工作的 AI 研究者设安全许可",
+          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+          "sourceUrl": "https://x.com/rohanpaul_ai/status/2129844474599592136",
+          "aihotUrl": "https://aihot.news/items/zhw1z5slikjkwaxr41uzr8fyr",
+          "publishedAt": "2026-12-07T07:44:27.000Z"
+        },
+        {
+          "title": "Reuters：NSA 拟要求涉敏感密码学工作的 AI 人员接受安全审查",
+          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+          "sourceUrl": "https://x.com/rohanpaul_ai/status/2129744747996823774",
+          "aihotUrl": "https://aihot.news/items/l8i0dq5xgo5xwexihkzsa3tob",
+          "publishedAt": "2026-12-07T01:08:11.000Z"
         }
       ],
       "related": [],
@@ -303,6 +340,97 @@
     },
     {
       "rank": 3,
+      "id": "dca5i910zydopbmuirys7ldcs",
+      "title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
+      "sourceName": "公众号：MiniMax（稀宇科技）",
+      "sourceUrl": "https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A",
+      "aihotUrl": "https://aihot.news/items/dca5i910zydopbmuirys7ldcs",
+      "storyUrl": "https://aihot.news/story/6aee7ad5-bc18-4d79-a78a-03cb81430b61",
+      "sourceCount": 2,
+      "participantCount": 12,
+      "latestAt": "2026-12-07T07:03:27.610Z",
+      "expanded": true,
+      "latest": "MiniMax 闫俊杰谈 M4 模型：内部自评 50 分，强化学习算力占比将提升至 50%",
+      "reports": [
+        {
+          "title": "MiniMax 闫俊杰谈 M4 模型：内部自评 50 分，强化学习算力占比将提升至 50%",
+          "sourceName": "IT之家·人工智能",
+          "sourceUrl": "https://www.ithome.com/1/038/002.htm",
+          "aihotUrl": "https://aihot.news/items/hjcgu3h2mgwdsh2kw354a2do3",
+          "publishedAt": "2026-12-07T07:03:27.610Z"
+        },
+        {
+          "title": "MiniMax CEO IO 演讲全文：从 MiniMax-M3 的挫败到 M4 重回开源前沿",
+          "sourceName": "MiniMax：Blog（网页）",
+          "sourceUrl": "https://www.minimax.io/blog/dare-to-dream",
+          "aihotUrl": "https://aihot.news/items/fj5mtxya5qcpuyfkw5nxe85ib",
+          "publishedAt": "2026-12-06T16:00:00.000Z"
+        },
+        {
+          "title": "DeepSeek 撤回安全报告、MiniMax 发布 M4，中国企业转向国产芯片",
+          "sourceName": "Recode China AI（RSS）",
+          "sourceUrl": "https://www.recodechinaai.com/p/deepseek-draws-safety-red-lines-minimaxs",
+          "aihotUrl": "https://aihot.news/items/jv1v1qbaezsp0pwply2oafj1x",
+          "publishedAt": "2026-12-06T13:46:26.000Z"
+        }
+      ],
+      "related": [
+        {
+          "title": "MiniMax-M4 上线 Command Code GOAT，规格与开源说法待确认",
+          "storyUrl": "https://aihot.news/story/41007f5e-7f4d-429c-8c88-8005da4a625e"
+        },
+        {
+          "title": "MiniMax发布M4：智能指数追平Kimi K3.1 Pro",
+          "storyUrl": "https://aihot.news/story/80b05e6b-91df-4e59-9242-f968a6dbc5b1"
+        },
+        {
+          "title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
+          "storyUrl": "https://aihot.news/story/62b82e67-c663-4fe3-9b0c-ea3ba9098a51"
+        }
+      ],
+      "visual": {
+        "entities": [
+          {
+            "name": "公众号：MiniMax（稀宇科技）",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 4,
+      "id": "v8ll2kxqcobo35vsfut7bu42i",
+      "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
+      "sourceName": "Dario Amodei：Blog（网页）",
+      "sourceUrl": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "aihotUrl": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
+      "storyUrl": "https://aihot.news/story/03c0909d-80e6-4593-803c-f10a5af664bd",
+      "sourceCount": 2,
+      "participantCount": 8,
+      "latestAt": "2026-12-07T06:45:15.360Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "Anthropic",
+            "asset": "/assets/identities/anthropicai.jpg",
+            "assetSource": "https://x.com/AnthropicAI",
+            "tone": "#eddfd0"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 5,
       "id": "bu8jma3ghjjq0xdgfav3492ez",
       "title": "谷歌Antigravity周活破500万，将重置Gemini额度",
       "sourceName": "X：Sundar Pichai (@sundarpichai)",
@@ -312,24 +440,9 @@
       "sourceCount": 2,
       "participantCount": 14,
       "latestAt": "2026-12-06T06:52:46.347Z",
-      "expanded": true,
-      "latest": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
-      "reports": [
-        {
-          "title": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
-          "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/037/679.htm",
-          "aihotUrl": "https://aihot.news/items/cdfsygxwtga99melo3hul4bgn",
-          "publishedAt": "2026-12-06T06:52:46.347Z"
-        },
-        {
-          "title": "Sundar Pichai 确认 Antigravity 达 500 万周活并将重置所有人 Gemini 配额",
-          "sourceName": "X：Sundar Pichai (@sundarpichai)",
-          "sourceUrl": "https://x.com/sundarpichai/status/2129340863381942277",
-          "aihotUrl": "https://aihot.news/items/bu8jma3ghjjq0xdgfav3492ez",
-          "publishedAt": "2026-12-05T22:23:17.000Z"
-        }
-      ],
+      "expanded": false,
+      "latest": "",
+      "reports": [],
       "related": [],
       "visual": {
         "entities": [
@@ -345,7 +458,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 6,
       "id": "yyd2gojnyx854l0x6zjzmgrq4",
       "title": "OpenAI 与 Anthropic 就超级智能限速指标交锋",
       "sourceName": "OpenAI 官网动态",
@@ -353,7 +466,7 @@
       "aihotUrl": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
       "storyUrl": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322",
       "sourceCount": 3,
-      "participantCount": 14,
+      "participantCount": 13,
       "latestAt": "2026-12-06T19:58:37.000Z",
       "expanded": false,
       "latest": "",
@@ -379,72 +492,16 @@
       }
     },
     {
-      "rank": 5,
-      "id": "dca5i910zydopbmuirys7ldcs",
-      "title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
-      "sourceName": "公众号：MiniMax（稀宇科技）",
-      "sourceUrl": "https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A",
-      "aihotUrl": "https://aihot.news/items/dca5i910zydopbmuirys7ldcs",
-      "storyUrl": "https://aihot.news/story/6aee7ad5-bc18-4d79-a78a-03cb81430b61",
-      "sourceCount": 2,
-      "participantCount": 8,
-      "latestAt": "2026-12-06T12:46:47.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "公众号：MiniMax（稀宇科技）",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 6,
-      "id": "dc1hnvve5qwfme72tu6bjuwdh",
-      "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
-      "sourceName": "TechCrunch：AI（RSS）",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
-      "storyUrl": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e",
-      "sourceCount": 2,
-      "participantCount": 9,
-      "latestAt": "2026-12-06T21:20:47.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "TechCrunch：AI（RSS）",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
       "rank": 7,
-      "id": "t8i5y93eswhnsvizx4fpohrm6",
-      "title": "YouTube 将纯 AI 音乐排除出 Premium 分成",
-      "sourceName": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
-      "sourceUrl": "https://x.com/mustafasuleyman/status/2129628585657094295",
-      "aihotUrl": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
-      "storyUrl": "https://aihot.news/story/0b9e608e-410f-42c5-9d41-3bcfdeb3f2d8",
-      "sourceCount": 5,
+      "id": "mo8p5a9tsxyvnrg1sfk1n6cw1",
+      "title": "FBI警告AI代理自动化攻击政府网络",
+      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+      "sourceUrl": "https://x.com/rohanpaul_ai/status/2129347254423306708",
+      "aihotUrl": "https://aihot.news/items/mo8p5a9tsxyvnrg1sfk1n6cw1",
+      "storyUrl": "https://aihot.news/story/25f73205-303f-4cab-8f7c-41eae35496fb",
+      "sourceCount": 2,
       "participantCount": 7,
-      "latestAt": "2026-12-06T17:26:36.000Z",
+      "latestAt": "2026-12-07T02:28:08.707Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -452,7 +509,7 @@
       "visual": {
         "entities": [
           {
-            "name": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+            "name": "X：Rohan Paul (@rohanpaul_ai)",
             "asset": null,
             "assetSource": null,
             "tone": "#e9e4dc"
@@ -464,15 +521,15 @@
     },
     {
       "rank": 8,
-      "id": "ro5394tuiufwbssde54u4s9qq",
-      "title": "OpenAI称模型证伪光滑四维庞加莱猜想，评审未完成",
-      "sourceName": "The Decoder：AI News（RSS）",
-      "sourceUrl": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
-      "aihotUrl": "https://aihot.news/items/ro5394tuiufwbssde54u4s9qq",
-      "storyUrl": "https://aihot.news/story/8fe2489d-beca-4c1f-be65-1ba42112a42f",
+      "id": "kzadvh8yedabodqa4qn1t7euq",
+      "title": "OpenAI下周在韩开首家快闪店推广Dots",
+      "sourceName": "IT之家·人工智能",
+      "sourceUrl": "https://www.ithome.com/1/037/929.htm",
+      "aihotUrl": "https://aihot.news/items/kzadvh8yedabodqa4qn1t7euq",
+      "storyUrl": "https://aihot.news/story/82007638-6f71-4aa6-b74a-58d452cf2957",
       "sourceCount": 1,
-      "participantCount": 9,
-      "latestAt": "2026-12-06T09:57:43.000Z",
+      "participantCount": 5,
+      "latestAt": "2026-12-07T04:23:08.137Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -492,15 +549,15 @@
     },
     {
       "rank": 9,
-      "id": "m5ul84crdsjso4chezvb00zwr",
-      "title": "马斯克称Colossus 2算力约30天内翻倍",
-      "sourceName": "X：Elon Musk (@elonmusk, xAI)",
-      "sourceUrl": "https://x.com/elonmusk/status/2129507934644396418",
-      "aihotUrl": "https://aihot.news/items/m5ul84crdsjso4chezvb00zwr",
-      "storyUrl": "https://aihot.news/story/c9ddb3b3-acef-4003-89c0-11087f2c441a",
+      "id": "kidb5bdkw1516h4efq5mu3n0u",
+      "title": "摩尔线程交付2万卡GPU智算集群并点亮",
+      "sourceName": "IT之家·人工智能",
+      "sourceUrl": "https://www.ithome.com/1/037/721.htm",
+      "aihotUrl": "https://aihot.news/items/kidb5bdkw1516h4efq5mu3n0u",
+      "storyUrl": "https://aihot.news/story/376e8c42-9b9c-471b-9a0a-a971c6524dd3",
       "sourceCount": 1,
-      "participantCount": 4,
-      "latestAt": "2026-12-06T09:27:10.000Z",
+      "participantCount": 6,
+      "latestAt": "2026-12-06T09:48:22.053Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -508,7 +565,7 @@
       "visual": {
         "entities": [
           {
-            "name": "X：Elon Musk (@elonmusk, xAI)",
+            "name": "IT之家·人工智能",
             "asset": null,
             "assetSource": null,
             "tone": "#e9e4dc"
@@ -520,15 +577,15 @@
     },
     {
       "rank": 10,
-      "id": "i6ngf6ohtvmky1zrx6ynisvl4",
-      "title": "纳德拉撰文提出智能的两条前沿",
-      "sourceName": "X：Satya Nadella (@satyanadella)",
-      "sourceUrl": "https://x.com/satyanadella/status/2129601701812592963",
-      "aihotUrl": "https://aihot.news/items/i6ngf6ohtvmky1zrx6ynisvl4",
-      "storyUrl": "https://aihot.news/story/4ea7046d-7b08-4431-b2b1-1dea9ea0e2ec",
-      "sourceCount": 1,
-      "participantCount": 4,
-      "latestAt": "2026-12-06T15:39:46.000Z",
+      "id": "dc1hnvve5qwfme72tu6bjuwdh",
+      "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
+      "sourceName": "TechCrunch：AI（RSS）",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "aihotUrl": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+      "storyUrl": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e",
+      "sourceCount": 2,
+      "participantCount": 6,
+      "latestAt": "2026-12-06T21:20:47.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -536,7 +593,7 @@
       "visual": {
         "entities": [
           {
-            "name": "X：Satya Nadella (@satyanadella)",
+            "name": "TechCrunch：AI（RSS）",
             "asset": null,
             "assetSource": null,
             "tone": "#e9e4dc"

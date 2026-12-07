@@ -294,9 +294,9 @@
           }
         }
       ],
-      "checkedAt": "2026-12-07T01:15:25.427Z",
-      "lastSuccessAt": "2026-12-07T01:15:25.427Z",
-      "nextCheckAt": 1796607025427,
+      "checkedAt": "2026-12-07T09:53:55.140Z",
+      "lastSuccessAt": "2026-12-07T09:53:55.140Z",
+      "nextCheckAt": 1796638135140,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -609,9 +609,9 @@
           }
         }
       ],
-      "checkedAt": "2026-12-07T01:15:25.468Z",
-      "lastSuccessAt": "2026-12-07T01:15:25.468Z",
-      "nextCheckAt": 1796607025468,
+      "checkedAt": "2026-12-07T09:53:55.187Z",
+      "lastSuccessAt": "2026-12-07T09:53:55.187Z",
+      "nextCheckAt": 1796638135187,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -924,9 +924,9 @@
           }
         }
       ],
-      "checkedAt": "2026-12-07T01:15:25.469Z",
-      "lastSuccessAt": "2026-12-07T01:15:25.469Z",
-      "nextCheckAt": 1796607025469,
+      "checkedAt": "2026-12-07T09:53:55.189Z",
+      "lastSuccessAt": "2026-12-07T09:53:55.189Z",
+      "nextCheckAt": 1796638135189,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -1238,9 +1238,9 @@
           }
         }
       ],
-      "checkedAt": "2026-12-07T01:15:25.704Z",
-      "lastSuccessAt": "2026-12-07T01:15:25.704Z",
-      "nextCheckAt": 1796607025704,
+      "checkedAt": "2026-12-07T09:53:55.374Z",
+      "lastSuccessAt": "2026-12-07T09:53:55.374Z",
+      "nextCheckAt": 1796638135374,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -1260,6 +1260,35 @@
     {
       "id": "khazix",
       "items": [
+        {
+          "id": "khazix:https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689148&idx=1&sn=968ba874e82b26fd3f11246bf44a3031",
+          "creatorId": "khazix",
+          "title": "AI与密码学危机始末。",
+          "summary": "黑暗森林已至",
+          "publishedAt": "2026-12-06T23:56:00.000Z",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689148&idx=1&sn=968ba874e82b26fd3f11246bf44a3031",
+          "linkKind": "original",
+          "opportunity": {
+            "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+            "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
+            "basis": "基于标题与摘要的选题建议 · 待实测"
+          },
+          "visual": {
+            "entities": [
+              {
+                "name": "数字生命卡兹克",
+                "asset": "/assets/identities/creator_khazix.jpg",
+                "tone": "#e7e6ec"
+              }
+            ],
+            "caption": "产品与热点",
+            "author": {
+              "name": "数字生命卡兹克",
+              "asset": "/assets/identities/creator_khazix.jpg",
+              "tone": "#e7e6ec"
+            }
+          }
+        },
         {
           "id": "khazix:https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689122&idx=1&sn=3df786924343f7ec844aee01e3731838",
           "creatorId": "khazix",
@@ -1521,47 +1550,11 @@
               "tone": "#e7e6ec"
             }
           }
-        },
-        {
-          "id": "khazix:https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688652&idx=1&sn=1c25da651ea5f1d34782ace0e20744e8",
-          "creatorId": "khazix",
-          "title": "毫无保留地分享一下，我是如何让Claude、GPT和Gemini完美协同的。",
-          "summary": "赛博管理学",
-          "publishedAt": "2026-11-22T23:56:00.000Z",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688652&idx=1&sn=1c25da651ea5f1d34782ace0e20744e8",
-          "linkKind": "original",
-          "opportunity": {
-            "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-            "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
-            "basis": "基于标题与摘要的选题建议 · 待实测"
-          },
-          "visual": {
-            "entities": [
-              {
-                "name": "Anthropic",
-                "asset": "/assets/identities/anthropicai.jpg",
-                "assetSource": "https://x.com/AnthropicAI",
-                "tone": "#eddfd0"
-              },
-              {
-                "name": "Google DeepMind",
-                "asset": "/assets/identities/googledeepmind.jpg",
-                "assetSource": "https://x.com/GoogleDeepMind",
-                "tone": "#e4eaf4"
-              }
-            ],
-            "caption": "产品与热点",
-            "author": {
-              "name": "数字生命卡兹克",
-              "asset": "/assets/identities/creator_khazix.jpg",
-              "tone": "#e7e6ec"
-            }
-          }
         }
       ],
-      "checkedAt": "2026-12-07T01:15:25.747Z",
-      "lastSuccessAt": "2026-12-07T01:15:25.747Z",
-      "nextCheckAt": 1796607025747,
+      "checkedAt": "2026-12-07T09:53:55.478Z",
+      "lastSuccessAt": "2026-12-07T09:53:55.478Z",
+      "nextCheckAt": 1796638135478,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -1872,9 +1865,9 @@
           }
         }
       ],
-      "checkedAt": "2026-12-07T01:15:25.778Z",
-      "lastSuccessAt": "2026-12-07T01:15:25.778Z",
-      "nextCheckAt": 1796607025778,
+      "checkedAt": "2026-12-07T09:53:55.485Z",
+      "lastSuccessAt": "2026-12-07T09:53:55.485Z",
+      "nextCheckAt": 1796638135485,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -1893,6 +1886,6 @@
     }
   ],
   "intervalSeconds": 900,
-  "nextCheckAt": 1796607025427,
+  "nextCheckAt": 1796638135140,
   "refreshing": false
 }
