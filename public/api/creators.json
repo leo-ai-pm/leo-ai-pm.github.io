@@ -294,9 +294,9 @@
           }
         }
       ],
-      "checkedAt": "2026-12-08T08:38:24.664Z",
-      "lastSuccessAt": "2026-12-08T08:38:24.664Z",
-      "nextCheckAt": 1796720004664,
+      "checkedAt": "2026-12-08T20:55:43.026Z",
+      "lastSuccessAt": "2026-12-08T20:55:43.026Z",
+      "nextCheckAt": 1796764243026,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -609,9 +609,9 @@
           }
         }
       ],
-      "checkedAt": "2026-12-08T08:38:24.691Z",
-      "lastSuccessAt": "2026-12-08T08:38:24.691Z",
-      "nextCheckAt": 1796720004691,
+      "checkedAt": "2026-12-08T20:55:43.129Z",
+      "lastSuccessAt": "2026-12-08T20:55:43.129Z",
+      "nextCheckAt": 1796764243129,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -631,6 +631,36 @@
     {
       "id": "huashu",
       "items": [
+        {
+          "id": "huashu:https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA%3D%3D&mid=2247493052&idx=1&sn=54683af5bb7b2ece8571ab6268da572a",
+          "creatorId": "huashu",
+          "title": "企业AI转型之殇：为什么给员工白送Claude Code会员一点用没有？",
+          "summary": "今年很多公司都在做同一件事：给员工配最好的AI编程工具，要求大家用起来，然后看谁用得多。 Meta有员工在内",
+          "publishedAt": "2026-12-08T00:02:00.000Z",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA%3D%3D&mid=2247493052&idx=1&sn=54683af5bb7b2ece8571ab6268da572a",
+          "linkKind": "original",
+          "opportunity": {
+            "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
+            "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
+            "basis": "基于标题与摘要的选题建议 · 待实测"
+          },
+          "visual": {
+            "entities": [
+              {
+                "name": "Anthropic",
+                "asset": "/assets/identities/anthropicai.jpg",
+                "assetSource": "https://x.com/AnthropicAI",
+                "tone": "#eddfd0"
+              }
+            ],
+            "caption": "Claude Code",
+            "author": {
+              "name": "花叔",
+              "asset": "/assets/identities/creator_huashu.jpg",
+              "tone": "#e7e4dd"
+            }
+          }
+        },
         {
           "id": "huashu:https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA%3D%3D&mid=2247493046&idx=1&sn=ab82a4cb123252fd35467e07a8302033",
           "creatorId": "huashu",
@@ -892,41 +922,11 @@
               "tone": "#e7e4dd"
             }
           }
-        },
-        {
-          "id": "huashu:https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA%3D%3D&mid=2247492912&idx=1&sn=93a07c5b021e4c12db4de2be2b40421e",
-          "creatorId": "huashu",
-          "title": "不会写代码也能做桌面App？Claude又出一技杀招！",
-          "summary": "今天凌晨，Claude做了个不大不小的更新：他们把做桌面版app的门槛也打下来了！！ 更具体点来说的是，这",
-          "publishedAt": "2026-11-25T04:46:00.000Z",
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA%3D%3D&mid=2247492912&idx=1&sn=93a07c5b021e4c12db4de2be2b40421e",
-          "linkKind": "original",
-          "opportunity": {
-            "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
-            "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
-            "basis": "基于标题与摘要的选题建议 · 待实测"
-          },
-          "visual": {
-            "entities": [
-              {
-                "name": "Anthropic",
-                "asset": "/assets/identities/anthropicai.jpg",
-                "assetSource": "https://x.com/AnthropicAI",
-                "tone": "#eddfd0"
-              }
-            ],
-            "caption": "实践与生产力",
-            "author": {
-              "name": "花叔",
-              "asset": "/assets/identities/creator_huashu.jpg",
-              "tone": "#e7e4dd"
-            }
-          }
         }
       ],
-      "checkedAt": "2026-12-08T08:38:24.692Z",
-      "lastSuccessAt": "2026-12-08T08:38:24.692Z",
-      "nextCheckAt": 1796720004692,
+      "checkedAt": "2026-12-08T20:55:43.130Z",
+      "lastSuccessAt": "2026-12-08T20:55:43.130Z",
+      "nextCheckAt": 1796764243130,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -946,6 +946,35 @@
     {
       "id": "cyber",
       "items": [
+        {
+          "id": "cyber:https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ%3D%3D&mid=2247523462&idx=1&sn=8fb93da31cf0266b9abf7a365f20099a",
+          "creatorId": "cyber",
+          "title": "看懂 MiniMax 开源的 MFlashKV：用国产 SSD 跑出 99.3% HBM 显存吞吐",
+          "summary": "壮举！成本从 1475 元/GB 降到 8 块！",
+          "publishedAt": "2026-12-07T16:47:00.000Z",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ%3D%3D&mid=2247523462&idx=1&sn=8fb93da31cf0266b9abf7a365f20099a",
+          "linkKind": "original",
+          "opportunity": {
+            "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
+            "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
+            "basis": "基于标题与摘要的选题建议 · 待实测"
+          },
+          "visual": {
+            "entities": [
+              {
+                "name": "赛博禅心",
+                "asset": "/assets/identities/creator_cyber.jpg",
+                "tone": "#dcebea"
+              }
+            ],
+            "caption": "技术与行业",
+            "author": {
+              "name": "赛博禅心",
+              "asset": "/assets/identities/creator_cyber.jpg",
+              "tone": "#dcebea"
+            }
+          }
+        },
         {
           "id": "cyber:https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ%3D%3D&mid=2247523441&idx=1&sn=f817effdd6aaae186845650929a30d5d",
           "creatorId": "cyber",
@@ -1207,40 +1236,11 @@
               "tone": "#dcebea"
             }
           }
-        },
-        {
-          "id": "cyber:https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ%3D%3D&mid=2247523169&idx=1&sn=8b2ccbfdbcc170e72fdb87a480e0a602",
-          "creatorId": "cyber",
-          "title": "MiniMax 的密码研究，推翻多项加密算法",
-          "summary": "报告和代码，都已公开",
-          "publishedAt": "2026-11-25T04:51:00.000Z",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ%3D%3D&mid=2247523169&idx=1&sn=8b2ccbfdbcc170e72fdb87a480e0a602",
-          "linkKind": "original",
-          "opportunity": {
-            "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
-            "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
-            "basis": "基于标题与摘要的选题建议 · 待实测"
-          },
-          "visual": {
-            "entities": [
-              {
-                "name": "赛博禅心",
-                "asset": "/assets/identities/creator_cyber.jpg",
-                "tone": "#dcebea"
-              }
-            ],
-            "caption": "技术与行业",
-            "author": {
-              "name": "赛博禅心",
-              "asset": "/assets/identities/creator_cyber.jpg",
-              "tone": "#dcebea"
-            }
-          }
         }
       ],
-      "checkedAt": "2026-12-08T08:38:25.005Z",
-      "lastSuccessAt": "2026-12-08T08:38:25.005Z",
-      "nextCheckAt": 1796720005005,
+      "checkedAt": "2026-12-08T20:55:43.362Z",
+      "lastSuccessAt": "2026-12-08T20:55:43.362Z",
+      "nextCheckAt": 1796764243362,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -1260,6 +1260,35 @@
     {
       "id": "khazix",
       "items": [
+        {
+          "id": "khazix:https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689196&idx=1&sn=e8fbd2230b52bf25f58bc31cf15623f7",
+          "creatorId": "khazix",
+          "title": "分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍。",
+          "summary": "大优化时代",
+          "publishedAt": "2026-12-07T23:56:00.000Z",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689196&idx=1&sn=e8fbd2230b52bf25f58bc31cf15623f7",
+          "linkKind": "original",
+          "opportunity": {
+            "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+            "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
+            "basis": "基于标题与摘要的选题建议 · 待实测"
+          },
+          "visual": {
+            "entities": [
+              {
+                "name": "数字生命卡兹克",
+                "asset": "/assets/identities/creator_khazix.jpg",
+                "tone": "#e7e6ec"
+              }
+            ],
+            "caption": "产品与热点",
+            "author": {
+              "name": "数字生命卡兹克",
+              "asset": "/assets/identities/creator_khazix.jpg",
+              "tone": "#e7e6ec"
+            }
+          }
+        },
         {
           "id": "khazix:https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689148&idx=1&sn=968ba874e82b26fd3f11246bf44a3031",
           "creatorId": "khazix",
@@ -1520,41 +1549,11 @@
               "tone": "#e7e6ec"
             }
           }
-        },
-        {
-          "id": "khazix:https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688674&idx=1&sn=b5cc0499864895f8e7adf39c7d7112bb",
-          "creatorId": "khazix",
-          "title": "黄仁勋归来，英伟达也活了。",
-          "summary": "11天的旅程",
-          "publishedAt": "2026-11-23T16:00:00.000Z",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688674&idx=1&sn=b5cc0499864895f8e7adf39c7d7112bb",
-          "linkKind": "original",
-          "opportunity": {
-            "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-            "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-            "basis": "基于标题与摘要的选题建议 · 待实测"
-          },
-          "visual": {
-            "entities": [
-              {
-                "name": "NVIDIA",
-                "asset": "/assets/identities/nvidia.jpg",
-                "assetSource": "https://x.com/nvidia",
-                "tone": "#e7edda"
-              }
-            ],
-            "caption": "产品与热点",
-            "author": {
-              "name": "数字生命卡兹克",
-              "asset": "/assets/identities/creator_khazix.jpg",
-              "tone": "#e7e6ec"
-            }
-          }
         }
       ],
-      "checkedAt": "2026-12-08T08:38:25.011Z",
-      "lastSuccessAt": "2026-12-08T08:38:25.011Z",
-      "nextCheckAt": 1796720005011,
+      "checkedAt": "2026-12-08T20:55:43.643Z",
+      "lastSuccessAt": "2026-12-08T20:55:43.643Z",
+      "nextCheckAt": 1796764243643,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -1574,6 +1573,35 @@
     {
       "id": "founder",
       "items": [
+        {
+          "id": "founder:https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA%3D%3D&mid=2247518010&idx=1&sn=9126e09674959201aa66ed181a1937b5",
+          "creatorId": "founder",
+          "title": "半个月内两大顶级模型首发 LibTV，怎么现在视频模型都往应用跑了？",
+          "summary": "模型和应用，开始更需要彼此了",
+          "publishedAt": "2026-12-08T07:25:00.000Z",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA%3D%3D&mid=2247518010&idx=1&sn=9126e09674959201aa66ed181a1937b5",
+          "linkKind": "original",
+          "opportunity": {
+            "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
+            "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
+            "basis": "基于标题与摘要的选题建议 · 待实测"
+          },
+          "visual": {
+            "entities": [
+              {
+                "name": "Founder Park",
+                "asset": "/assets/identities/creator_founder.jpg",
+                "tone": "#dfe9f3"
+              }
+            ],
+            "caption": "创业与商业",
+            "author": {
+              "name": "Founder Park",
+              "asset": "/assets/identities/creator_founder.jpg",
+              "tone": "#dfe9f3"
+            }
+          }
+        },
         {
           "id": "founder:https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA%3D%3D&mid=2247517988&idx=1&sn=28c5e4bcdb7a745bfc063514fd9ebbaa",
           "creatorId": "founder",
@@ -1834,40 +1862,11 @@
               "tone": "#dfe9f3"
             }
           }
-        },
-        {
-          "id": "founder:https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA%3D%3D&mid=2247517792&idx=1&sn=9f6aabc5cad2e273de75c87c45d83905",
-          "creatorId": "founder",
-          "title": "对话汝原科技王铭钰：离开大疆七年，吹风机成功后，我们选择重做 UV 打印机",
-          "summary": "今天的 UV 打印机，很像 15 年前的无人机",
-          "publishedAt": "2026-11-24T08:30:00.000Z",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA%3D%3D&mid=2247517792&idx=1&sn=9f6aabc5cad2e273de75c87c45d83905",
-          "linkKind": "original",
-          "opportunity": {
-            "question": "文中的经验适合什么规模和阶段的团队？",
-            "method": "从原文选出一条明确做法，用你的一项工作验证前提和代价，再找一个不适用的场景。",
-            "basis": "基于标题与摘要的选题建议 · 待实测"
-          },
-          "visual": {
-            "entities": [
-              {
-                "name": "Founder Park",
-                "asset": "/assets/identities/creator_founder.jpg",
-                "tone": "#dfe9f3"
-              }
-            ],
-            "caption": "创业与商业",
-            "author": {
-              "name": "Founder Park",
-              "asset": "/assets/identities/creator_founder.jpg",
-              "tone": "#dfe9f3"
-            }
-          }
         }
       ],
-      "checkedAt": "2026-12-08T08:38:25.089Z",
-      "lastSuccessAt": "2026-12-08T08:38:25.089Z",
-      "nextCheckAt": 1796720005089,
+      "checkedAt": "2026-12-08T20:55:43.745Z",
+      "lastSuccessAt": "2026-12-08T20:55:43.745Z",
+      "nextCheckAt": 1796764243745,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -1886,6 +1885,6 @@
     }
   ],
   "intervalSeconds": 900,
-  "nextCheckAt": 1796720004664,
+  "nextCheckAt": 1796764243026,
   "refreshing": false
 }

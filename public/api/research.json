@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-08T08:38:24.692Z",
-      "lastSuccessAt": "2026-12-08T08:38:24.692Z",
-      "nextCheckAt": 1796722704692,
+      "checkedAt": "2026-12-08T20:55:43.131Z",
+      "lastSuccessAt": "2026-12-08T20:55:43.131Z",
+      "nextCheckAt": 1796766943131,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-08T08:38:24.693Z",
-      "lastSuccessAt": "2026-12-08T08:38:24.693Z",
-      "nextCheckAt": 1796722704693,
+      "checkedAt": "2026-12-08T20:55:43.132Z",
+      "lastSuccessAt": "2026-12-08T20:55:43.132Z",
+      "nextCheckAt": 1796766943132,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-08T08:38:24.694Z",
-      "lastSuccessAt": "2026-12-08T08:38:24.694Z",
-      "nextCheckAt": 1796722704694,
+      "checkedAt": "2026-12-08T20:55:43.133Z",
+      "lastSuccessAt": "2026-12-08T20:55:43.133Z",
+      "nextCheckAt": 1796766943133,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,9 +68,9 @@
     },
     {
       "id": "n8n",
-      "checkedAt": "2026-12-08T08:38:24.858Z",
-      "lastSuccessAt": "2026-12-08T08:38:24.858Z",
-      "nextCheckAt": 1796722704858,
+      "checkedAt": "2026-12-08T20:55:43.243Z",
+      "lastSuccessAt": "2026-12-08T20:55:43.243Z",
+      "nextCheckAt": 1796766943243,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -90,9 +90,49 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1796722704692,
+  "nextCheckAt": 1796766943131,
   "refreshing": false,
   "items": [
+    {
+      "id": "n8n:https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/",
+      "title": "10 Essential Nodes for Automating the Physical World",
+      "summary": "Sensors, smart plugs, lights, and screens can all be part of an n8n workflow. Here are the 10 nodes that connect your automations to the physical world, plus three projects to try.",
+      "publishedAt": "2026-12-08T16:30:00.000Z",
+      "url": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "n8n Blog",
+            "asset": "/assets/identities/n8n.png",
+            "tone": "#f2e0df"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "n8n Blog",
+          "asset": "/assets/identities/n8n.png",
+          "tone": "#f2e0df"
+        }
+      },
+      "researchId": "n8n",
+      "sourceName": "n8n Blog",
+      "sourceUrl": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "英文官方博客",
+      "brief": "Sensors, smart plugs, lights, and screens can all be part of an n8n workflow. Here are the 10 nodes that connect your automations to the physical world, plus three projects to try.",
+      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://blog.n8n.io/rss/",
+      "priority": "lead"
+    },
     {
       "id": "n8n:https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
       "title": "What 1.7million builders taught us about automation at work in 2026",
@@ -131,7 +171,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "lead"
+      "priority": "important"
     },
     {
       "id": "woshipm:https://www.woshipm.com/ai/6506967.html",
@@ -211,7 +251,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
+      "priority": "normal"
     },
     {
       "id": "woshipm:https://www.woshipm.com/ai/6506971.html",
@@ -334,15 +374,15 @@
       "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/magicpatterns",
-      "title": "MagicOS by Magic Patterns",
-      "summary": "Claude Design alternative",
-      "publishedAt": "2026-12-07T21:22:37.000Z",
-      "url": "https://www.producthunt.com/products/magicpatterns",
+      "id": "ph:https://www.producthunt.com/products/loopback-inbox",
+      "title": "Loopback Inbox",
+      "summary": "One inbox for every agent you run",
+      "publishedAt": "2026-12-07T23:51:14.000Z",
+      "url": "https://www.producthunt.com/products/loopback-inbox",
       "linkKind": "original",
       "opportunity": {
-        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
-        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
@@ -362,11 +402,11 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/magicpatterns",
+      "sourceUrl": "https://www.producthunt.com/products/loopback-inbox",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "Claude Design alternative",
+      "brief": "One inbox for every agent you run",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -407,46 +447,6 @@
       "category": "工作流与实践",
       "platform": "英文官方博客",
       "brief": "Repeatable, reliable processes require a different approach.",
-      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/skill-sync-in-n8n/",
-      "title": "Skill Sync in n8n",
-      "summary": "If your team keeps its agent skills in GitHub, you'll know the routine well. Someone improves a skill, opens a PR, it gets merged… and then someone has to remember to copy it into your AI client. Miss that step and your",
-      "publishedAt": "2026-12-07T18:30:00.000Z",
-      "url": "https://blog.n8n.io/skill-sync-in-n8n/",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "n8n Blog",
-          "asset": "/assets/identities/n8n.png",
-          "tone": "#f2e0df"
-        }
-      },
-      "researchId": "n8n",
-      "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/skill-sync-in-n8n/",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "英文官方博客",
-      "brief": "If your team keeps its agent skills in GitHub, you'll know the routine well. Someone improves a skill, opens a PR, it gets merged… and then someone has to remember to copy it into your AI client. Miss that step and your",
       "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
