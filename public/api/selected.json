@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-07T23:44:33.757Z",
+  "checkedAt": "2026-12-08T08:39:00.285Z",
   "message": "",
   "categories": [
     {
@@ -25,6 +25,48 @@
     }
   ],
   "today": [
+    {
+      "id": "o47fy1f979e5r1er7htud17m1",
+      "title": "Addy Osmani 谈有或没有智能体的好写作",
+      "reason": "作者结合自己用 AI 协作写作和成书对比的经验，给出可迁移的写作准则与去 AI 味的具体检查方法。",
+      "summary": "Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。",
+      "sourceName": "X：Addy Osmani (@addyosmani)",
+      "sourceUrl": "https://x.com/addyosmani/status/2130198795678015606",
+      "aihotUrl": "https://aihot.news/items/o47fy1f979e5r1er7htud17m1",
+      "publishedAt": "2026-12-08T07:12:24.000Z",
+      "timeBasis": "published",
+      "category": "tip",
+      "categoryLabel": "技巧",
+      "unselected": false
+    },
+    {
+      "id": "hknqa4a6he7eogo0c6113vbmf",
+      "title": "Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下",
+      "reason": "官方给出了具体定价、免费额度与53语言支持范围，开发者可据此评估用 API 替代自建翻译环境的成本。",
+      "summary": "Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。",
+      "sourceName": "Preferred Networks：AI 研究与产品",
+      "sourceUrl": "https://www.preferred.jp/ja/news/pr2026208",
+      "aihotUrl": "https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "timeBasis": "published",
+      "category": "ai-products",
+      "categoryLabel": "产品",
+      "unselected": false
+    },
+    {
+      "id": "dmhlwljx5oikwp2p46y9l0618",
+      "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
+      "reason": "原文给出可直接复用的100倍优化Prompt模板，并附带Gemini探索、Claude验证、Codex实现的多模型协作工作流经验。",
+      "summary": "作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。",
+      "sourceName": "公众号：数字生命卡兹克",
+      "sourceUrl": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ",
+      "aihotUrl": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
+      "publishedAt": "2026-12-07T23:56:00.000Z",
+      "timeBasis": "published",
+      "category": "tip",
+      "categoryLabel": "技巧",
+      "unselected": false
+    },
     {
       "id": "t5l043l0vfow119a7gmgd4dcs",
       "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
@@ -178,34 +220,6 @@
       "category": "tip",
       "categoryLabel": "技巧",
       "unselected": false
-    },
-    {
-      "id": "xia13y0ms9jadbm3mq2zyy0rp",
-      "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
-      "reason": "原文用真实会话成本、基准分数和同一任务实测对比 DeepSeek 与 Claude，并给出按任务难度选型的具体建议。",
-      "summary": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。",
-      "sourceName": "OpenRouter：Announcements（RSS）",
-      "sourceUrl": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
-      "aihotUrl": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "timeBasis": "published",
-      "category": "tip",
-      "categoryLabel": "技巧",
-      "unselected": false
-    },
-    {
-      "id": "wovuxsvxusao5jzlb1zsfb4r5",
-      "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-      "reason": "文章把一周内分散的公告和声明梳理成完整时间线，读者可以借此理解AI对现代密码学安全的长期影响。",
-      "summary": "作者梳理了近期AI与密码学危机的完整时间线。",
-      "sourceName": "公众号：数字生命卡兹克",
-      "sourceUrl": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
-      "aihotUrl": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
-      "publishedAt": "2026-12-06T23:56:00.000Z",
-      "timeBasis": "published",
-      "category": "industry",
-      "categoryLabel": "行业",
-      "unselected": false
     }
   ],
   "week": [
@@ -322,6 +336,20 @@
       "unselected": false
     },
     {
+      "id": "hknqa4a6he7eogo0c6113vbmf",
+      "title": "Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下",
+      "reason": "官方给出了具体定价、免费额度与53语言支持范围，开发者可据此评估用 API 替代自建翻译环境的成本。",
+      "summary": "Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。",
+      "sourceName": "Preferred Networks：AI 研究与产品",
+      "sourceUrl": "https://www.preferred.jp/ja/news/pr2026208",
+      "aihotUrl": "https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "timeBasis": "published",
+      "category": "ai-products",
+      "categoryLabel": "产品",
+      "unselected": false
+    },
+    {
       "id": "akb92r29d71pr0h6pi4b90j6w",
       "title": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统",
       "reason": "Goodfire 用激活探针为 Kimi K3.1 Pro 提供接近闭源前沿模型水平的安全监控，并给出红队数据与级联架构等可落地的部署细节。",
@@ -344,6 +372,20 @@
       "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "aihotUrl": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
       "publishedAt": "2026-12-07T16:54:29.000Z",
+      "timeBasis": "published",
+      "category": "ai-products",
+      "categoryLabel": "产品",
+      "unselected": false
+    },
+    {
+      "id": "mrvwt8ycoc0wxatbxq7uzmq1u",
+      "title": "MiniMax 开源 MFlashKV：SSD 承载 KV cache，每 GB 成本较 HBM 降低约 99.4%",
+      "reason": "原文给出 SSD 承载 KV cache 的成本对比和实测数据，读者可以评估这种模型与存储协同设计对长上下文推理部署的参考价值。",
+      "summary": "MiniMax 开源 MFlashKV，这是一个支撑 MiniMax M4 的高性能基础设施模块，让加速器直接对远程 NVMe SSD 上的 KV cache 块发起异步读写，在 decode 侧动态加载 KV 块以扩大缓存容量并降低 HBM 占用。",
+      "sourceName": "MiniMax：Blog（网页）",
+      "sourceUrl": "https://www.minimax.io/blog/mflashkv-open",
+      "aihotUrl": "https://aihot.news/items/mrvwt8ycoc0wxatbxq7uzmq1u",
+      "publishedAt": "2026-12-06T16:00:00.000Z",
       "timeBasis": "published",
       "category": "ai-products",
       "categoryLabel": "产品",
@@ -406,34 +448,6 @@
       "unselected": false
     },
     {
-      "id": "bqy7fgy3szg6ibqtwh6df2eap",
-      "title": "Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
-      "reason": "vLLM 官方详解了部署该模型的架构细节与单卡 1M 上下文的优化手段，附带可直接复用的 Docker 命令。",
-      "summary": "Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。",
-      "sourceName": "vLLM 官方博客（RSS）",
-      "sourceUrl": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
-      "aihotUrl": "https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "timeBasis": "published",
-      "category": "ai-products",
-      "categoryLabel": "产品",
-      "unselected": false
-    },
-    {
-      "id": "umsqqc2wuh2pgsuzsb9xurilm",
-      "title": "Linear 推出 Documents 文档功能",
-      "reason": "作者以一手使用体验说明 Linear Documents 的定位、速度与组织方式，并介绍基于 Markdown 和 MCP 的 Agent 读写能力，读者可据此评估迁移价值。",
-      "summary": "Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司知识提供独立于项目的存放处，已有约 8000 份文档从 Google Docs 和 Notion 迁入，包括公司手册。",
-      "sourceName": "Linear：Now（RSS）",
-      "sourceUrl": "https://linear.app/now/documents",
-      "aihotUrl": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
-      "publishedAt": "2026-12-03T16:50:29.000Z",
-      "timeBasis": "published",
-      "category": "ai-products",
-      "categoryLabel": "产品",
-      "unselected": false
-    },
-    {
       "id": "t5l043l0vfow119a7gmgd4dcs",
       "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
       "reason": "报道梳理了 Nvidia 与中国监管的条款细节和 DeepSeek 论文证据，读者可借此理解出口限制在网络层面为何被绕开。",
@@ -463,9 +477,9 @@
     },
     {
       "id": "wovuxsvxusao5jzlb1zsfb4r5",
-      "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-      "reason": "文章把一周内分散的公告和声明梳理成完整时间线，读者可以借此理解AI对现代密码学安全的长期影响。",
-      "summary": "作者梳理了近期AI与密码学危机的完整时间线。",
+      "title": "AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点",
+      "reason": "原文按时间线梳理了AI发现格密码学弱点后各方的连锁反应，有助于读者理解为何政府和科技巨头纷纷提前向后量子密码迁移。",
+      "summary": "卡兹克用近万字梳理近期AI与密码学危机时间线。",
       "sourceName": "公众号：数字生命卡兹克",
       "sourceUrl": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
       "aihotUrl": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
@@ -658,6 +672,34 @@
       "unselected": false
     },
     {
+      "id": "o47fy1f979e5r1er7htud17m1",
+      "title": "Addy Osmani 谈有或没有智能体的好写作",
+      "reason": "作者结合自己用 AI 协作写作和成书对比的经验，给出可迁移的写作准则与去 AI 味的具体检查方法。",
+      "summary": "Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。",
+      "sourceName": "X：Addy Osmani (@addyosmani)",
+      "sourceUrl": "https://x.com/addyosmani/status/2130198795678015606",
+      "aihotUrl": "https://aihot.news/items/o47fy1f979e5r1er7htud17m1",
+      "publishedAt": "2026-12-08T07:12:24.000Z",
+      "timeBasis": "published",
+      "category": "tip",
+      "categoryLabel": "技巧",
+      "unselected": false
+    },
+    {
+      "id": "dmhlwljx5oikwp2p46y9l0618",
+      "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
+      "reason": "原文给出可直接复用的100倍优化Prompt模板，并附带Gemini探索、Claude验证、Codex实现的多模型协作工作流经验。",
+      "summary": "作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。",
+      "sourceName": "公众号：数字生命卡兹克",
+      "sourceUrl": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ",
+      "aihotUrl": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
+      "publishedAt": "2026-12-07T23:56:00.000Z",
+      "timeBasis": "published",
+      "category": "tip",
+      "categoryLabel": "技巧",
+      "unselected": false
+    },
+    {
       "id": "vvv37dul17gqokz1zmxrrymkl",
       "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
       "reason": "作者整理了自己 AIE 演讲提炼的七大类具体技术清单，帮助工程师不依赖厂商专有产品、自主提升 Agent 编码效果。",
@@ -740,34 +782,6 @@
       "category": "tip",
       "categoryLabel": "技巧",
       "unselected": false
-    },
-    {
-      "id": "ld81vvm5nmclj5b1cr9tebahi",
-      "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
-      "reason": "Anthropic 员工演示 Artifacts 可直接调用 Claude，无需 API key 也无需部署，展示了交互页面的新玩法。",
-      "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。",
-      "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "sourceUrl": "https://x.com/adocomplete/status/2129365260142551501",
-      "aihotUrl": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
-      "publishedAt": "2026-12-06T00:00:14.000Z",
-      "timeBasis": "published",
-      "category": "tip",
-      "categoryLabel": "技巧",
-      "unselected": false
-    },
-    {
-      "id": "ylb7j6indgsy8gdhk42eb28qu",
-      "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-      "reason": "原文给出两行配置的具体做法和 token 节省数字，读者可直接迁移到自己的多 server MCP 场景。",
-      "summary": "Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。",
-      "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "sourceUrl": "https://x.com/adocomplete/status/2128985231051120656",
-      "aihotUrl": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-      "publishedAt": "2026-12-04T22:50:08.000Z",
-      "timeBasis": "published",
-      "category": "tip",
-      "categoryLabel": "技巧",
-      "unselected": false
     }
   ],
   "watch": [
@@ -777,6 +791,34 @@
       "query": "Agent",
       "unselected": false,
       "items": [
+        {
+          "id": "o47fy1f979e5r1er7htud17m1",
+          "title": "Addy Osmani 谈有或没有智能体的好写作",
+          "reason": "作者结合自己用 AI 协作写作和成书对比的经验，给出可迁移的写作准则与去 AI 味的具体检查方法。",
+          "summary": "Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。",
+          "sourceName": "X：Addy Osmani (@addyosmani)",
+          "sourceUrl": "https://x.com/addyosmani/status/2130198795678015606",
+          "aihotUrl": "https://aihot.news/items/o47fy1f979e5r1er7htud17m1",
+          "publishedAt": "2026-12-08T07:12:24.000Z",
+          "timeBasis": "published",
+          "category": "tip",
+          "categoryLabel": "技巧",
+          "unselected": false
+        },
+        {
+          "id": "dmhlwljx5oikwp2p46y9l0618",
+          "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
+          "reason": "原文给出可直接复用的100倍优化Prompt模板，并附带Gemini探索、Claude验证、Codex实现的多模型协作工作流经验。",
+          "summary": "作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。",
+          "sourceName": "公众号：数字生命卡兹克",
+          "sourceUrl": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ",
+          "aihotUrl": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
+          "publishedAt": "2026-12-07T23:56:00.000Z",
+          "timeBasis": "published",
+          "category": "tip",
+          "categoryLabel": "技巧",
+          "unselected": false
+        },
         {
           "id": "vvv37dul17gqokz1zmxrrymkl",
           "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
@@ -832,34 +874,6 @@
           "category": "ai-products",
           "categoryLabel": "产品",
           "unselected": false
-        },
-        {
-          "id": "txllhzwnsay4lsbmta5mk1f3t",
-          "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
-          "reason": "Anthropic 前向部署团队基于真实客户交付经验，给出从想法到生产的五阶段 13 步智能体构建流程，可直接迁移到企业内部。",
-          "summary": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。",
-          "sourceName": "Claude：Blog（网页）",
-          "sourceUrl": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
-          "aihotUrl": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t",
-          "publishedAt": "2026-12-07T00:00:00.000Z",
-          "timeBasis": "published",
-          "category": "tip",
-          "categoryLabel": "技巧",
-          "unselected": false
-        },
-        {
-          "id": "xia13y0ms9jadbm3mq2zyy0rp",
-          "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
-          "reason": "原文用真实会话成本、基准分数和同一任务实测对比 DeepSeek 与 Claude，并给出按任务难度选型的具体建议。",
-          "summary": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。",
-          "sourceName": "OpenRouter：Announcements（RSS）",
-          "sourceUrl": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
-          "aihotUrl": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
-          "publishedAt": "2026-12-07T00:00:00.000Z",
-          "timeBasis": "published",
-          "category": "tip",
-          "categoryLabel": "技巧",
-          "unselected": false
         }
       ]
     },
@@ -869,6 +883,20 @@
       "query": "AI 编码",
       "unselected": false,
       "items": [
+        {
+          "id": "dmhlwljx5oikwp2p46y9l0618",
+          "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
+          "reason": "原文给出可直接复用的100倍优化Prompt模板，并附带Gemini探索、Claude验证、Codex实现的多模型协作工作流经验。",
+          "summary": "作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。",
+          "sourceName": "公众号：数字生命卡兹克",
+          "sourceUrl": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ",
+          "aihotUrl": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
+          "publishedAt": "2026-12-07T23:56:00.000Z",
+          "timeBasis": "published",
+          "category": "tip",
+          "categoryLabel": "技巧",
+          "unselected": false
+        },
         {
           "id": "vvv37dul17gqokz1zmxrrymkl",
           "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
@@ -937,20 +965,6 @@
           "timeBasis": "published",
           "category": "tip",
           "categoryLabel": "技巧",
-          "unselected": false
-        },
-        {
-          "id": "ih2qaor2jm39ytx1whcloy0cc",
-          "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
-          "reason": "OpenRouter 用 30 天真实 token 用量和同模型会话成本给 CLI 编码智能体排序，数据显示换模型对成本的影响远大于换智能体。",
-          "summary": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
-          "sourceName": "OpenRouter：Announcements（RSS）",
-          "sourceUrl": "https://openrouter.ai/blog/insights/ai-coding-agents/",
-          "aihotUrl": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
-          "publishedAt": "2026-12-04T00:00:00.000Z",
-          "timeBasis": "published",
-          "category": "paper",
-          "categoryLabel": "论文",
           "unselected": false
         }
       ]
@@ -1055,9 +1069,9 @@
         },
         {
           "id": "wovuxsvxusao5jzlb1zsfb4r5",
-          "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-          "reason": "文章把一周内分散的公告和声明梳理成完整时间线，读者可以借此理解AI对现代密码学安全的长期影响。",
-          "summary": "作者梳理了近期AI与密码学危机的完整时间线。",
+          "title": "AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点",
+          "reason": "原文按时间线梳理了AI发现格密码学弱点后各方的连锁反应，有助于读者理解为何政府和科技巨头纷纷提前向后量子密码迁移。",
+          "summary": "卡兹克用近万字梳理近期AI与密码学危机时间线。",
           "sourceName": "公众号：数字生命卡兹克",
           "sourceUrl": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
           "aihotUrl": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",

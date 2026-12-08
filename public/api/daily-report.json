@@ -1,18 +1,18 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-07T23:44:22.370Z",
+  "checkedAt": "2026-12-08T08:38:41.550Z",
   "message": "",
   "report": {
-    "date": "2026-12-07",
-    "dateLabel": "2026年12月7日",
-    "weekday": "周一",
-    "issue": 85,
-    "generatedAt": "2026-12-07T00:00:11.985Z",
-    "aihotUrl": "https://aihot.news/daily/2026-12-07",
+    "date": "2026-12-08",
+    "dateLabel": "2026年12月8日",
+    "weekday": "周二",
+    "issue": 86,
+    "generatedAt": "2026-12-08T05:28:23.994Z",
+    "aihotUrl": "https://aihot.news/daily/2026-12-08",
     "lead": {
-      "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
-      "summary": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
-      "aihotUrl": "https://aihot.news/daily/2026-12-07",
+      "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+      "summary": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
+      "aihotUrl": "https://aihot.news/daily/2026-12-08",
       "visual": {
         "entities": [
           {
@@ -22,48 +22,84 @@
             "tone": "#eddfd0"
           }
         ],
-        "caption": "今日导读",
+        "caption": "Claude Code",
         "author": null
       }
     },
     "sections": [
       {
+        "label": "模型发布/更新",
+        "items": [
+          {
+            "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+            "summary": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。",
+            "sourceName": "X：蚂蚁百灵 (@AntLingAGI)",
+            "sourceUrl": "https://x.com/AntLingAGI/status/2129983905034100982",
+            "aihotUrl": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p"
+          }
+        ]
+      },
+      {
+        "label": "产品发布/更新",
+        "items": [
+          {
+            "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+            "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
+            "sourceName": "GitHub Blog",
+            "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+            "aihotUrl": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh"
+          },
+          {
+            "title": "千问创作首发上线阿里视频生成大模型 HappyWan",
+            "summary": "千问创作12月8日首发上线阿里新一代视频生成大模型 HappyWan，即将在千问创作 PC 端和千问 APP 开启首次生成免会员。",
+            "sourceName": "公众号：千问APP（阿里）",
+            "sourceUrl": "https://mp.weixin.qq.com/s/d-JfICK7SPuEhXt7XyaciQ",
+            "aihotUrl": "https://aihot.news/items/exp4qrc72ifc6w7ugzvi5gdud"
+          }
+        ]
+      },
+      {
         "label": "行业动态",
         "items": [
           {
-            "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
-            "summary": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
-            "sourceName": "The Decoder：AI News（RSS）",
-            "sourceUrl": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-            "aihotUrl": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
+            "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+            "summary": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。",
+            "sourceName": "TechCrunch：AI（RSS）",
+            "sourceUrl": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+            "aihotUrl": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs"
           },
           {
-            "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-            "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
-            "sourceName": "IT之家·人工智能",
-            "sourceUrl": "https://www.ithome.com/1/037/798.htm",
-            "aihotUrl": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
+            "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
+            "summary": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。",
+            "sourceName": "TechCrunch：AI（RSS）",
+            "sourceUrl": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+            "aihotUrl": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13"
           },
           {
-            "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
-            "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。",
-            "sourceName": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
-            "sourceUrl": "https://x.com/ClementDelangue/status/2129624519023469036",
-            "aihotUrl": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
+            "title": "Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章",
+            "summary": "Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。",
+            "sourceName": "Suno：Blog（网页）",
+            "sourceUrl": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+            "aihotUrl": "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5"
+          }
+        ]
+      },
+      {
+        "label": "论文研究",
+        "items": [
+          {
+            "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+            "summary": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
+            "sourceName": "Anthropic：Research（发表成果 · 网页）",
+            "sourceUrl": "https://www.anthropic.com/research/social-science-rct",
+            "aihotUrl": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi"
           },
           {
-            "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
-            "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。",
-            "sourceName": "X：Francois Chollet (@fchollet)",
-            "sourceUrl": "https://x.com/fchollet/status/2129285542634570186",
-            "aihotUrl": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
-          },
-          {
-            "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
-            "summary": "Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。",
-            "sourceName": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
-            "sourceUrl": "https://x.com/mustafasuleyman/status/2129628585657094295",
-            "aihotUrl": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"
+            "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+            "summary": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
+            "sourceName": "英国 AI Security Institute：Blog（网页）",
+            "sourceUrl": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+            "aihotUrl": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih"
           }
         ]
       },
@@ -71,33 +107,76 @@
         "label": "技巧与观点",
         "items": [
           {
-            "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
-            "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
-            "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-            "sourceUrl": "https://x.com/adocomplete/status/2129653467438624817",
-            "aihotUrl": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp"
+            "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+            "summary": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。",
+            "sourceName": "OpenRouter：Announcements（RSS）",
+            "sourceUrl": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+            "aihotUrl": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp"
           },
           {
-            "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
-            "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。",
-            "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-            "sourceUrl": "https://x.com/adocomplete/status/2129365260142551501",
-            "aihotUrl": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"
+            "title": "MiniMax 闫俊杰伙伴日演讲详解 M4 与 H3 背后的技术路线",
+            "summary": "MiniMax 创始人闫俊杰在 2026 MiniMax 伙伴日发表主题分享，复盘 M3 失败到 M4 做到国内前沿的历程。",
+            "sourceName": "公众号：MiniMax（稀宇科技）",
+            "sourceUrl": "https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A",
+            "aihotUrl": "https://aihot.news/items/dca5i910zydopbmuirys7ldcs"
+          },
+          {
+            "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+            "summary": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。",
+            "sourceName": "Claude：Blog（网页）",
+            "sourceUrl": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+            "aihotUrl": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t"
+          },
+          {
+            "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
+            "summary": "Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。",
+            "sourceName": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+            "sourceUrl": "https://x.com/poteto/status/2130046873268334977",
+            "aihotUrl": "https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl"
           }
         ]
       }
     ],
     "flashes": [
       {
-        "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+        "title": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统",
+        "summary": "",
+        "sourceName": "Goodfire Research（网页）",
+        "sourceUrl": "https://www.goodfire.com/research/kimi-k3-1-monitors",
+        "aihotUrl": "https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w",
+        "publishedAt": "2026-12-06T16:00:00.000Z"
+      },
+      {
+        "title": "Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率",
+        "summary": "",
+        "sourceName": "Ai2 / Allen Institute for AI（RSS）",
+        "sourceUrl": "https://allenai.org/blog/weather-downscaling",
+        "aihotUrl": "https://aihot.news/items/eekcf18ngib653b02wbk1r3me",
+        "publishedAt": "2026-12-07T08:00:00.000Z"
+      },
+      {
+        "title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
         "summary": "",
         "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-        "sourceUrl": "https://x.com/adocomplete/status/2129687810810724826",
-        "aihotUrl": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
-        "publishedAt": "2026-12-06T21:21:56.000Z"
+        "sourceUrl": "https://x.com/adocomplete/status/2129993310014222790",
+        "aihotUrl": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh",
+        "publishedAt": "2026-12-07T17:35:53.000Z"
+      },
+      {
+        "title": "Muse 智能体上线欧盟 27 国",
+        "summary": "",
+        "sourceName": "X：Muse（Meta 个人智能体官方号） (@Muse)",
+        "sourceUrl": "https://x.com/Muse/status/2129940740986098044",
+        "aihotUrl": "https://aihot.news/items/kwznnzlh7yfhqjwc45u575o69",
+        "publishedAt": "2026-12-07T14:06:59.000Z"
       }
     ],
     "archive": [
+      {
+        "date": "2026-12-08",
+        "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+        "aihotUrl": "https://aihot.news/daily/2026-12-08"
+      },
       {
         "date": "2026-12-07",
         "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
@@ -197,13 +276,8 @@
         "date": "2026-11-18",
         "title": "OpenAI 发布 GPT-6.2 Astra 与 GPT-6.2 Sol",
         "aihotUrl": "https://aihot.news/daily/2026-11-18"
-      },
-      {
-        "date": "2026-11-17",
-        "title": "Qwen 发布 Qwen4-Max：2.4T 参数骨干、百万 token 上下文与长程智能体能力",
-        "aihotUrl": "https://aihot.news/daily/2026-11-17"
       }
     ],
-    "shapedAt": "2026-12-07T23:44:22.370Z"
+    "shapedAt": "2026-12-08T08:38:41.550Z"
   }
 }
