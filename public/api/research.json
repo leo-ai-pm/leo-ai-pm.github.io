@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-08T20:55:43.131Z",
-      "lastSuccessAt": "2026-12-08T20:55:43.131Z",
-      "nextCheckAt": 1796766943131,
+      "checkedAt": "2026-12-09T05:30:52.673Z",
+      "lastSuccessAt": "2026-12-09T05:30:52.673Z",
+      "nextCheckAt": 1796797852673,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-08T20:55:43.132Z",
-      "lastSuccessAt": "2026-12-08T20:55:43.132Z",
-      "nextCheckAt": 1796766943132,
+      "checkedAt": "2026-12-09T05:30:52.674Z",
+      "lastSuccessAt": "2026-12-09T05:30:52.674Z",
+      "nextCheckAt": 1796797852674,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-08T20:55:43.133Z",
-      "lastSuccessAt": "2026-12-08T20:55:43.133Z",
-      "nextCheckAt": 1796766943133,
+      "checkedAt": "2026-12-09T05:30:52.675Z",
+      "lastSuccessAt": "2026-12-09T05:30:52.675Z",
+      "nextCheckAt": 1796797852675,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,10 +68,10 @@
     },
     {
       "id": "n8n",
-      "checkedAt": "2026-12-08T20:55:43.243Z",
-      "lastSuccessAt": "2026-12-08T20:55:43.243Z",
-      "nextCheckAt": 1796766943243,
       "status": "ok",
+      "nextCheckAt": 1796797852777,
+      "checkedAt": "2026-12-09T05:30:52.777Z",
+      "lastSuccessAt": "2026-12-09T05:30:52.777Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,9 +90,91 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1796766943131,
+  "nextCheckAt": 1796797852673,
   "refreshing": false,
   "items": [
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6507500.html",
+      "title": "Claude Fable 5.2 + 不同模型同屏杀疯了！分享一套神仙多开玩法（附教程）",
+      "summary": "模型一月一换，工具搬一次家就得重配 API、插件、登录态，连内置浏览器的 Cookie 都要重新同步。作者把 Claude Fable 5.2 与别的模型放进同屏多开，分享一套不用反复折腾环境的玩法与配置思路。 这阵子模型厂商又双叒到了「你方唱罢我登场」的阶段。 今天 Codex 牛逼、明天 Claude Code 好用，真到生产力场景，兄弟们还得看底层模型够不够smart、订阅套餐划不划算。前阵子 GPT 唐得不行，然后就被 Gemi",
+      "publishedAt": "2026-12-09T03:56:44.000Z",
+      "url": "https://www.woshipm.com/ai/6507500.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
+        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Anthropic",
+            "asset": "/assets/identities/anthropicai.jpg",
+            "assetSource": "https://x.com/AnthropicAI",
+            "tone": "#eddfd0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6507500.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "模型一月一换，工具搬一次家就得重配 API、插件、登录态，连内置浏览器的 Cookie 都要重新同步。作者把 Claude Fable 5.2 与别的模型放进同屏多开，分享一套不用反复折腾环境的玩法与配置思路。 这阵子模型厂商又双叒到了「你方唱罢我登场」的阶段。 今天 Codex 牛逼、明天 Claude Code 好用，真到生产力场景，兄弟们还得看底层模型够不够smart、订阅套餐划不划算。前阵子 GPT 唐得不行，然后就被 Gemi",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "lead"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6507466.html",
+      "title": "Claude Code 又进化了，Agent 开始用代码调用工具",
+      "summary": "Claude Code 推出实验性 Code Mode，让 Agent 写 JavaScript 来串联工具，多个工具之间的数据传递、循环与并行都在代码里完成，Token 用量据说砍掉 98.7%。Function Calling 之外为何还要再走一步？ 最近，Claude Code 推出了一个实验性功能，叫作 Code Mode。在这种模式下，Claude 可以通过编写 JavaScript 代码来调用工具，在代码中完成多个工具之间的",
+      "publishedAt": "2026-12-09T03:50:14.000Z",
+      "url": "https://www.woshipm.com/ai/6507466.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
+        "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Anthropic",
+            "asset": "/assets/identities/anthropicai.jpg",
+            "assetSource": "https://x.com/AnthropicAI",
+            "tone": "#eddfd0"
+          }
+        ],
+        "caption": "Claude Code",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6507466.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "Claude Code 推出实验性 Code Mode，让 Agent 写 JavaScript 来串联工具，多个工具之间的数据传递、循环与并行都在代码里完成，Token 用量据说砍掉 98.7%。Function Calling 之外为何还要再走一步？ 最近，Claude Code 推出了一个实验性功能，叫作 Code Mode。在这种模式下，Claude 可以通过编写 JavaScript 代码来调用工具，在代码中完成多个工具之间的",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "important"
+    },
     {
       "id": "n8n:https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/",
       "title": "10 Essential Nodes for Automating the Physical World",
@@ -131,7 +213,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "lead"
+      "priority": "important"
     },
     {
       "id": "n8n:https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
@@ -171,126 +253,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "important"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6506967.html",
-      "title": "WorkBuddy被反超？AI办公Agent的真相在这里",
-      "summary": "QuestMobile 的报告说千问办公 10 月月活 4600 万，反超 WorkBuddy 的 3600 万，但多端未去重、口径没拉齐，和两家官方披露的日活对不上。拨开数据看，多模型接入、模型限免、送积分这三件事，三家 AI 办公 Agent 已经拉齐了。 最近的AI 办公 Agent 的市场数据很有意思。 12 月 1 日，QuestMobile 《2026中国办公AI Agent行业研究报告》中给出的数据显示。 在2026年10",
-      "publishedAt": "2026-12-08T07:32:35.000Z",
-      "url": "https://www.woshipm.com/ai/6506967.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6506967.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "QuestMobile 的报告说千问办公 10 月月活 4600 万，反超 WorkBuddy 的 3600 万，但多端未去重、口径没拉齐，和两家官方披露的日活对不上。拨开数据看，多模型接入、模型限免、送积分这三件事，三家 AI 办公 Agent 已经拉齐了。 最近的AI 办公 Agent 的市场数据很有意思。 12 月 1 日，QuestMobile 《2026中国办公AI Agent行业研究报告》中给出的数据显示。 在2026年10",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/chuangye/6506957.html",
-      "title": "2026营销Agent盘点：前两层杀成红海，第三层几乎空仓，这家公司靠出单分账四个月ARR破千万",
-      "summary": "AI 营销今年赚到钱的公司分三层，前两层卖工具、卖效率已经杀成红海，第三层按成交结果分账的座位几乎还空着。中国团队 K2 Lab 的 Moras 不收订阅费也不收算力费，帮达人见到真订单才分账，公测四个多月 ARR 做到 1000 万美元。 2026 年都快过完了，真要盘点哪些 AI 应用从客户口袋里掏到了大钱，除了写代码，跑得最快的大概就是营销。原因很直白，营销本来就是互联网生意里离预算最近、试错周期最短的地方，一条广告管不管用，今天",
-      "publishedAt": "2026-12-08T07:28:05.000Z",
-      "url": "https://www.woshipm.com/chuangye/6506957.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
-        "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/chuangye/6506957.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "AI 营销今年赚到钱的公司分三层，前两层卖工具、卖效率已经杀成红海，第三层按成交结果分账的座位几乎还空着。中国团队 K2 Lab 的 Moras 不收订阅费也不收算力费，帮达人见到真订单才分账，公测四个多月 ARR 做到 1000 万美元。 2026 年都快过完了，真要盘点哪些 AI 应用从客户口袋里掏到了大钱，除了写代码，跑得最快的大概就是营销。原因很直白，营销本来就是互联网生意里离预算最近、试错周期最短的地方，一条广告管不管用，今天",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6506971.html",
-      "title": "财务司库的产品化重构：AI驱动的端到端资金事件模型",
-      "summary": "司库项目上线后沦为报表工具，根源在于把司库理解为“管钱的系统”而非“管业务事件的系统”。本文从八条业务链切入，拆解司库如何嵌入端到端流程，并厘清AI在其中的边界：只做翻译与建议，不做资金决策。结合国资委DRP新规，给出可落地的架构约束与产品设计思路。 我见过不少司库项目，上线时演示得很漂亮，半年后却退回成一套报表工具。原因很少出在技术选型上。真正的问题是建设团队把司库理解成一个”管钱的系统”，于是忙着接银行、建资金池、做余额看板，却没有",
-      "publishedAt": "2026-12-08T07:21:50.000Z",
-      "url": "https://www.woshipm.com/ai/6506971.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
-        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6506971.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "司库项目上线后沦为报表工具，根源在于把司库理解为“管钱的系统”而非“管业务事件的系统”。本文从八条业务链切入，拆解司库如何嵌入端到端流程，并厘清AI在其中的边界：只做翻译与建议，不做资金决策。结合国资委DRP新规，给出可落地的架构约束与产品设计思路。 我见过不少司库项目，上线时演示得很漂亮，半年后却退回成一套报表工具。原因很少出在技术选型上。真正的问题是建设团队把司库理解成一个”管钱的系统”，于是忙着接银行、建资金池、做余额看板，却没有",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
       "priority": "normal"
     },
     {
