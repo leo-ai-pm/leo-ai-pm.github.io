@@ -2,7 +2,7 @@
   "data": {
     "date": "2026年12月10日",
     "demo": false,
-    "updatedAt": "2026-12-09T19:19:52.290Z",
+    "updatedAt": "2026-12-10T08:21:17.798Z",
     "editionLabel": "AIHOT 2.0 · 个人阅读版",
     "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
     "sync": {
@@ -13,8 +13,8 @@
       "rankingUrl": "https://aihot.news/hot",
       "sourcePoolPages": 3,
       "poolHasMore": false,
-      "received": 247,
-      "latestCount": 3,
+      "received": 260,
+      "latestCount": 2,
       "archiveCount": 1,
       "peopleStatus": "ok"
     },
@@ -39,8 +39,8 @@
           "group": "产品与工程",
           "focus": "Codex 与 AI 产品开发",
           "url": "https://x.com/thsottiaux",
-          "matched": 1,
-          "status": "本次收录"
+          "matched": 0,
+          "status": "本次未检出"
         },
         {
           "handle": "karpathy",
@@ -120,7 +120,7 @@
           "group": "行业与创业",
           "focus": "模型能力与产品动态",
           "url": "https://x.com/gdb",
-          "matched": 1,
+          "matched": 2,
           "status": "本次收录"
         },
         {
@@ -129,7 +129,7 @@
           "group": "行业与创业",
           "focus": "AI 搜索与产品创业",
           "url": "https://x.com/AravSrinivas",
-          "matched": 3,
+          "matched": 5,
           "status": "本次收录"
         },
         {
@@ -145,47 +145,10 @@
     },
     "items": [
       {
-        "id": "aihot-svhbaeqtfvien53emkhuk5g9l",
-        "title": "ChatGPT 推出 dotmail：dot 拥有独立邮箱可收发邮件处理任务",
-        "brief": "ChatGPT 宣布推出 dotmail，用户的 dot 现在可以拥有自己的邮箱地址。",
-        "summary": "ChatGPT 宣布推出 dotmail，用户的 dot 现在可以拥有自己的邮箱地址。",
-        "category": "产品动态",
-        "topic": "AI 产品",
-        "priority": "normal",
-        "platform": "X",
-        "authorHandle": "thsottiaux",
-        "sourceGroup": "产品与工程",
-        "sourceName": "Tibo Sottiaux · @thsottiaux",
-        "feedName": "X：Tibo (@thsottiaux)",
-        "sourceUrl": "https://x.com/thsottiaux/status/2130434334427644194",
-        "aggregateUrl": "https://aihot.news/items/svhbaeqtfvien53emkhuk5g9l",
-        "acquiredVia": "AIHot",
-        "publishedAt": "2026-12-08T22:48:21.000Z",
-        "timeBasis": "published",
-        "verification": "AIHOT 摘要 · 原文可查",
-        "visual": {
-          "entities": [
-            {
-              "name": "Tibo Sottiaux",
-              "asset": "/assets/identities/thsottiaux.jpg",
-              "assetSource": "https://x.com/thsottiaux",
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "产品动态",
-          "author": {
-            "name": "Tibo Sottiaux",
-            "asset": "/assets/identities/thsottiaux.jpg",
-            "assetSource": "https://x.com/thsottiaux",
-            "tone": "#e9e4dc"
-          }
-        }
-      },
-      {
-        "id": "aihot-rvring0zmn1tp2lqc4swlahg9",
-        "title": "OpenAI Astra 助马自达重思汽车设计",
-        "brief": "借助 Astra 帮助马自达重新思考汽车设计，结果颇为有趣——例如局部压力亏损比量产面板低 12.8%",
-        "summary": "借助 Astra 帮助马自达重新思考汽车设计，结果颇为有趣——例如局部压力亏损比量产面板低 12.8%",
+        "id": "aihot-iei8zvqjzxyrj5sag3plm5lcg",
+        "title": "Brockman 演示 GPT-6.2 Cyber 修复路由器漏洞",
+        "brief": "OpenAI 总裁 Greg Brockman 称周末用 GPT-6.2 Cyber 无线发现并修复了旅行路由器的安全漏洞，模型还自行开发、测试并安装固件补丁。",
+        "summary": "OpenAI 总裁 Greg Brockman 称周末用 GPT-6.2 Cyber 无线发现并修复了旅行路由器的安全漏洞，模型还自行开发、测试并安装固件补丁。",
         "category": "行业观察",
         "topic": "AI 产品",
         "priority": "normal",
@@ -194,10 +157,10 @@
         "sourceGroup": "行业与创业",
         "sourceName": "Greg Brockman · @gdb",
         "feedName": "X：Greg Brockman (@gdb)",
-        "sourceUrl": "https://x.com/gdb/status/2130718761158357054",
-        "aggregateUrl": "https://aihot.news/items/rvring0zmn1tp2lqc4swlahg9",
+        "sourceUrl": "https://x.com/gdb/status/2130834282784636951",
+        "aggregateUrl": "https://aihot.news/items/iei8zvqjzxyrj5sag3plm5lcg",
         "acquiredVia": "AIHot",
-        "publishedAt": "2026-12-09T17:38:34.000Z",
+        "publishedAt": "2026-12-10T01:17:36.000Z",
         "timeBasis": "published",
         "verification": "AIHOT 摘要 · 原文可查",
         "visual": {
@@ -219,11 +182,11 @@
         }
       },
       {
-        "id": "aihot-jutss28u7ycaxjyk3r2qn09wr",
-        "title": "Perplexity Multiplayer Teammates 向 Max 及企业版用户开放",
-        "brief": "Perplexity CEO Aravind Srinivas 宣布 Multiplayer Teammates 当天起面向所有 Max 订阅用户以及 Enterprise Pro 和 Max（需管理员在设置中启用 Teammates）开放，当前支持 Web 端，移动端和原生应用即将推出。",
-        "summary": "Perplexity CEO Aravind Srinivas 宣布 Multiplayer Teammates 当天起面向所有 Max 订阅用户以及 Enterprise Pro 和 Max（需管理员在设置中启用 Teammates）开放，当前支持 Web 端，移动端和原生应用即将推出。",
-        "category": "产品动态",
+        "id": "aihot-hu3n4owny7zebbpc6i2u4uq8m",
+        "title": "多人协作频道 token 用量激增",
+        "brief": "过去 14 天，1 人频道的平均工作量从 48M tokens（1.9 小时）升至 10 人以上团队的 12.6B tokens（599 小时，约 15 个全职周）和 1,127 次 Git 提交。",
+        "summary": "过去 14 天，1 人频道的平均工作量从 48M tokens（1.9 小时）升至 10 人以上团队的 12.6B tokens（599 小时，约 15 个全职周）和 1,127 次 Git 提交。",
+        "category": "行业观察",
         "topic": "AI 产品",
         "priority": "normal",
         "platform": "X",
@@ -231,22 +194,22 @@
         "sourceGroup": "行业与创业",
         "sourceName": "Aravind Srinivas · @AravSrinivas",
         "feedName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
-        "sourceUrl": "https://x.com/AravSrinivas/status/2130713258982281375",
-        "aggregateUrl": "https://aihot.news/items/jutss28u7ycaxjyk3r2qn09wr",
+        "sourceUrl": "https://x.com/AravSrinivas/status/2130807672060694590",
+        "aggregateUrl": "https://aihot.news/items/hu3n4owny7zebbpc6i2u4uq8m",
         "acquiredVia": "AIHot",
-        "publishedAt": "2026-12-09T17:16:42.000Z",
+        "publishedAt": "2026-12-09T23:31:52.000Z",
         "timeBasis": "published",
         "verification": "AIHOT 摘要 · 原文可查",
         "visual": {
           "entities": [
             {
-              "name": "Perplexity",
-              "asset": "/assets/identities/perplexity_ai.jpg",
-              "assetSource": "https://x.com/perplexity_ai",
-              "tone": "#dcebea"
+              "name": "Aravind Srinivas",
+              "asset": "/assets/identities/aravsrinivas.jpg",
+              "assetSource": "https://x.com/AravSrinivas",
+              "tone": "#e9e4dc"
             }
           ],
-          "caption": "产品动态",
+          "caption": "行业观察",
           "author": {
             "name": "Aravind Srinivas",
             "asset": "/assets/identities/aravsrinivas.jpg",
@@ -303,41 +266,41 @@
         "aihotUrl": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
         "storyUrl": "https://aihot.news/story/16dd47d6-f3a4-4a35-8b23-0b879de7295f",
         "sourceCount": 11,
-        "participantCount": 82,
-        "latestAt": "2026-12-09T18:16:50.000Z",
+        "participantCount": 84,
+        "latestAt": "2026-12-09T21:51:04.000Z",
         "expanded": true,
-        "latest": "Nano Banana 3 图像编辑功能在 Gemini 免费开放",
+        "latest": "Nano Banana 3 图像推理升至第二",
         "reports": [
           {
-            "title": "Nano Banana 3 图像编辑功能在 Gemini 免费开放",
-            "sourceName": "X：Gemini (@GeminiApp)",
-            "sourceUrl": "https://x.com/GeminiApp/status/2130728393855398019",
-            "aihotUrl": "https://aihot.news/items/r8ot5ap1i9ni1qji1gkzhvqw8",
-            "publishedAt": "2026-12-09T18:16:50.000Z"
+            "title": "Nano Banana 3 图像推理升至第二",
+            "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
+            "sourceUrl": "https://x.com/ArtificialAnlys/status/2130782308311642359",
+            "aihotUrl": "https://aihot.news/items/uszrt0l9tfd11vwdjw0tk3fjb",
+            "publishedAt": "2026-12-09T21:51:04.000Z"
           },
           {
-            "title": "Gemini API 和 Flow 中的 Nano Banana 3 支持 SVG 分层矢量输出",
-            "sourceName": "X：Google DeepMind (@GoogleDeepMind)",
-            "sourceUrl": "https://x.com/GoogleDeepMind/status/2130701692882534741",
-            "aihotUrl": "https://aihot.news/items/jjoqbi6sa9qt7l8qh227zd7pk",
-            "publishedAt": "2026-12-09T16:30:44.000Z"
+            "title": "Google 发布 Nano Banana 3 图像模型",
+            "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
+            "sourceUrl": "https://x.com/ArtificialAnlys/status/2130782301030424605",
+            "aihotUrl": "https://aihot.news/items/bsj8gwobdb6x0m9s8f517b93m",
+            "publishedAt": "2026-12-09T21:51:03.000Z"
           },
           {
-            "title": "Philipp Schmid 演示 Nano Banana 3 的可提示视觉感知能力",
-            "sourceName": "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
-            "sourceUrl": "https://x.com/_philschmid/status/2130656225666961556",
-            "aihotUrl": "https://aihot.news/items/psn52abga7vcus95wbmtwcyue",
-            "publishedAt": "2026-12-09T13:30:04.000Z"
+            "title": "Google 新图像模型定价与 Nano Banana 2.1 持平",
+            "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
+            "sourceUrl": "https://x.com/ArtificialAnlys/status/2130782303303639239",
+            "aihotUrl": "https://aihot.news/items/ttl38co0x795qe09l8540ynux",
+            "publishedAt": "2026-12-09T21:51:03.000Z"
           }
         ],
         "related": [
           {
-            "title": "NotebookLM 上线漫画生成功能",
-            "storyUrl": "https://aihot.news/story/fda6d639-9cae-41ca-a6ca-2356beab6234"
+            "title": "Arena 上线多图编辑榜，Nano Banana 3 登顶评测",
+            "storyUrl": "https://aihot.news/story/1add687b-5241-4ce0-88d9-f65586b65921"
           },
           {
-            "title": "Arena 上线多图编辑榜，收录 Nano Banana 3",
-            "storyUrl": "https://aihot.news/story/1add687b-5241-4ce0-88d9-f65586b65921"
+            "title": "NotebookLM 上线漫画生成功能",
+            "storyUrl": "https://aihot.news/story/fda6d639-9cae-41ca-a6ca-2356beab6234"
           },
           {
             "title": "Krea上线Nano Banana 3模型",
@@ -359,6 +322,99 @@
       },
       {
         "rank": 2,
+        "id": "jtlb30g27wqyt8d2ost34n8b6",
+        "title": "Google AI Ultra 试点接入 7 款第三方编码工具",
+        "sourceName": "Google Blog：AI（RSS）",
+        "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "aihotUrl": "https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6",
+        "storyUrl": "https://aihot.news/story/c4338859-82c6-4ce7-b720-1dc94bd4a83b",
+        "sourceCount": 6,
+        "participantCount": 23,
+        "latestAt": "2026-12-10T07:17:33.320Z",
+        "expanded": true,
+        "latest": "谷歌 AI Ultra 开放 OpenClaw 等第三方智能体接入试点",
+        "reports": [
+          {
+            "title": "谷歌 AI Ultra 开放 OpenClaw 等第三方智能体接入试点",
+            "sourceName": "IT之家·人工智能",
+            "sourceUrl": "https://www.ithome.com/1/039/883.htm",
+            "aihotUrl": "https://aihot.news/items/wpr6ib9bvp397zvltzd71pe1e",
+            "publishedAt": "2026-12-10T07:17:33.320Z"
+          },
+          {
+            "title": "在第三方 Agent 中使用 Gemini 的步骤",
+            "sourceName": "X：Google (@Google)",
+            "sourceUrl": "https://x.com/Google/status/2130825740744868242",
+            "aihotUrl": "https://aihot.news/items/gv9p79sdzbv7988zit569dt92",
+            "publishedAt": "2026-12-10T00:43:40.000Z"
+          },
+          {
+            "title": "Gemini 接入第三方编码智能体",
+            "sourceName": "X：Google (@Google)",
+            "sourceUrl": "https://x.com/Google/status/2130825738446078054",
+            "aihotUrl": "https://aihot.news/items/b1u9yx8i57pqlpywvynyme54t",
+            "publishedAt": "2026-12-10T00:43:39.000Z"
+          }
+        ],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "Google DeepMind",
+              "asset": "/assets/identities/googledeepmind.jpg",
+              "assetSource": "https://x.com/GoogleDeepMind",
+              "tone": "#e4eaf4"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 3,
+        "id": "wccql804om0qway3ngd09pfw7",
+        "title": "英伟达将黄仁勋基本年薪降至1美元",
+        "sourceName": "英伟达证券申报",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+        "aihotUrl": "https://aihot.news/items/wccql804om0qway3ngd09pfw7",
+        "storyUrl": "https://aihot.news/story/c9e8941e-4a86-4fce-9e02-6894c85fc3d0",
+        "sourceCount": 2,
+        "participantCount": 17,
+        "latestAt": "2026-12-09T21:48:56.000Z",
+        "expanded": true,
+        "latest": "英伟达将CEO黄仁勋年薪降至1美元",
+        "reports": [
+          {
+            "title": "英伟达将CEO黄仁勋年薪降至1美元",
+            "sourceName": "TechCrunch：AI（RSS）",
+            "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+            "aihotUrl": "https://aihot.news/items/lfpo1bhsb5gq1dgmstoy7yxft",
+            "publishedAt": "2026-12-09T21:48:56.000Z"
+          },
+          {
+            "title": "英伟达申报披露黄仁勋年度基本薪资降至1美元",
+            "sourceName": "英伟达证券申报",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+            "aihotUrl": "https://aihot.news/items/wccql804om0qway3ngd09pfw7",
+            "publishedAt": "2026-12-09T21:39:34.000Z"
+          }
+        ],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "asset": "/assets/identities/nvidia.jpg",
+              "assetSource": "https://x.com/nvidia",
+              "tone": "#e7edda"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 4,
         "id": "mdnbpchto936h3xvw6ocp92r1",
         "title": "Anthropic 禁止用 Claude 破解主流密码学",
         "sourceName": "TechCrunch：AI（RSS）",
@@ -368,31 +424,9 @@
         "sourceCount": 6,
         "participantCount": 30,
         "latestAt": "2026-12-09T01:28:15.487Z",
-        "expanded": true,
-        "latest": "Anthropic 加强 Claude 网络安全防线，防止模型被用于破解密码学系统",
-        "reports": [
-          {
-            "title": "Anthropic 加强 Claude 网络安全防线，防止模型被用于破解密码学系统",
-            "sourceName": "Hacker News：AI 热帖",
-            "sourceUrl": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-            "aihotUrl": "https://aihot.news/items/svx1mclkiezmqnlkor8k8izgt",
-            "publishedAt": "2026-12-09T01:28:15.487Z"
-          },
-          {
-            "title": "Anthropic 收紧安全策略，禁止用 Claude 研究通用加密标准漏洞",
-            "sourceName": "IT之家·人工智能",
-            "sourceUrl": "https://www.ithome.com/1/038/955.htm",
-            "aihotUrl": "https://aihot.news/items/eb8av0yxw9lbpsddp92lty4yv",
-            "publishedAt": "2026-12-08T22:47:21.450Z"
-          },
-          {
-            "title": "Anthropic 更新使用政策，禁止用 Claude 研究破解密码学的方法",
-            "sourceName": "The Verge：AI（RSS）",
-            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-            "aihotUrl": "https://aihot.news/items/wl9go7ttb2rpmw4ubm1tdef7v",
-            "publishedAt": "2026-12-08T21:31:00.000Z"
-          }
-        ],
+        "expanded": false,
+        "latest": "",
+        "reports": [],
         "related": [],
         "visual": {
           "entities": [
@@ -408,7 +442,7 @@
         }
       },
       {
-        "rank": 3,
+        "rank": 5,
         "id": "lnyv9zrzkr45ruc04y4c8043i",
         "title": "Claude 五小时发现新矮行星候选体",
         "sourceName": "Anthropic：Research（发表成果 · 网页）",
@@ -416,33 +450,11 @@
         "aihotUrl": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i",
         "storyUrl": "https://aihot.news/story/d7df498b-22be-4c46-b508-9c9abd2be5fd",
         "sourceCount": 3,
-        "participantCount": 22,
+        "participantCount": 23,
         "latestAt": "2026-12-09T02:11:00.570Z",
-        "expanded": true,
-        "latest": "博士生用 Claude 在公开天文影像中发现潜在矮行星",
-        "reports": [
-          {
-            "title": "博士生用 Claude 在公开天文影像中发现潜在矮行星",
-            "sourceName": "IT之家·人工智能",
-            "sourceUrl": "https://www.ithome.com/1/039/038.htm",
-            "aihotUrl": "https://aihot.news/items/mtflv6a0v4v4ryy8apylfv8ft",
-            "publishedAt": "2026-12-09T02:11:00.570Z"
-          },
-          {
-            "title": "Rohan Paul 引述 Anthropic：Claude 用不到 5 小时在海王星外望远镜数据中发现矮行星候选",
-            "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-            "sourceUrl": "https://x.com/rohanpaul_ai/status/2130440395989680339",
-            "aihotUrl": "https://aihot.news/items/jetv5skiiqlbs9cnszf9wzrlb",
-            "publishedAt": "2026-12-08T23:12:26.000Z"
-          },
-          {
-            "title": "Claude 五小时内找到极亮候选天体",
-            "sourceName": "X：Anthropic (@AnthropicAI)",
-            "sourceUrl": "https://x.com/AnthropicAI/status/2130380802764746820",
-            "aihotUrl": "https://aihot.news/items/w6yxly7gdgad0oy1ivp6p0xhz",
-            "publishedAt": "2026-12-08T19:15:38.000Z"
-          }
-        ],
+        "expanded": false,
+        "latest": "",
+        "reports": [],
         "related": [],
         "visual": {
           "entities": [
@@ -458,14 +470,98 @@
         }
       },
       {
-        "rank": 4,
+        "rank": 6,
+        "id": "c7mjld28rsiewm5w08u7v9nss",
+        "title": "谷歌全球上线企业版 Gemini 智能体，可调用竞品模型",
+        "sourceName": "X：Sundar Pichai (@sundarpichai)",
+        "sourceUrl": "https://x.com/sundarpichai/status/2130707563381694577",
+        "aihotUrl": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss",
+        "storyUrl": "https://aihot.news/story/c70e72b8-3e63-404c-908b-710642ed14eb",
+        "sourceCount": 5,
+        "participantCount": 17,
+        "latestAt": "2026-12-10T00:43:41.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "Google DeepMind",
+              "asset": "/assets/identities/googledeepmind.jpg",
+              "assetSource": "https://x.com/GoogleDeepMind",
+              "tone": "#e4eaf4"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 7,
+        "id": "xewg81umh2zcxcz81e6yjieky",
+        "title": "Claude 上线 Explore 测试版，可共享并改编 Artifacts",
+        "sourceName": "Claude：Blog（网页）",
+        "sourceUrl": "https://claude.com/resources/articles/explore-artifacts",
+        "aihotUrl": "https://aihot.news/items/xewg81umh2zcxcz81e6yjieky",
+        "storyUrl": "https://aihot.news/story/4e33cc8b-929c-4d27-81e8-1df00b4ac97b",
+        "sourceCount": 5,
+        "participantCount": 15,
+        "latestAt": "2026-12-10T07:19:07.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "Anthropic",
+              "asset": "/assets/identities/anthropicai.jpg",
+              "assetSource": "https://x.com/AnthropicAI",
+              "tone": "#eddfd0"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 8,
+        "id": "tjukcpsv6j7yvmdeggqszfife",
+        "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
+        "sourceName": "OpenAI 官网动态",
+        "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "aihotUrl": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
+        "storyUrl": "https://aihot.news/story/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7",
+        "sourceCount": 3,
+        "participantCount": 12,
+        "latestAt": "2026-12-09T23:01:02.140Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "OpenAI",
+              "asset": "/assets/identities/openai.jpg",
+              "assetSource": "https://x.com/OpenAI",
+              "tone": "#e6eeea"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 9,
         "id": "t4ph7ttikklrnxeku0mdrsh6q",
         "title": "Tinsel Alpha 揭晓为 Meta Muse Ember 1.1",
         "sourceName": "Meta AI：Research Blog（网页）",
         "sourceUrl": "https://research.meta.ai/blog/muse-ember-1-1",
         "aihotUrl": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
         "storyUrl": "https://aihot.news/story/0b9b12d4-a927-443a-b6d6-dba708e3bfb2",
-        "sourceCount": 6,
+        "sourceCount": 5,
         "participantCount": 23,
         "latestAt": "2026-12-09T12:11:22.000Z",
         "expanded": false,
@@ -486,162 +582,16 @@
         }
       },
       {
-        "rank": 5,
-        "id": "c7mjld28rsiewm5w08u7v9nss",
-        "title": "谷歌全球上线企业版 Gemini 智能体，可调用竞品模型",
-        "sourceName": "X：Sundar Pichai (@sundarpichai)",
-        "sourceUrl": "https://x.com/sundarpichai/status/2130707563381694577",
-        "aihotUrl": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss",
-        "storyUrl": "https://aihot.news/story/c70e72b8-3e63-404c-908b-710642ed14eb",
-        "sourceCount": 5,
-        "participantCount": 13,
-        "latestAt": "2026-12-09T17:59:47.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "Google DeepMind",
-              "asset": "/assets/identities/googledeepmind.jpg",
-              "assetSource": "https://x.com/GoogleDeepMind",
-              "tone": "#e4eaf4"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 6,
-        "id": "a5tj9xg0iw7j3or9y56gx2xv4",
-        "title": "微软发布AI安全白皮书，呼吁国会2027年上半年立法",
-        "sourceName": "Microsoft AI：官方博客（RSS）",
-        "sourceUrl": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
-        "aihotUrl": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4",
-        "storyUrl": "https://aihot.news/story/84abef63-dacc-42d0-898b-6a9b13aae268",
-        "sourceCount": 7,
-        "participantCount": 17,
-        "latestAt": "2026-12-09T06:40:05.250Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "Microsoft AI：官方博客（RSS）",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 7,
-        "id": "exp4qrc72ifc6w7ugzvi5gdud",
-        "title": "阿里 HappyWan 上线多平台，fal 推 Prime 版并限时免费",
-        "sourceName": "公众号：千问APP（阿里）",
-        "sourceUrl": "https://mp.weixin.qq.com/s/d-JfICK7SPuEhXt7XyaciQ",
-        "aihotUrl": "https://aihot.news/items/exp4qrc72ifc6w7ugzvi5gdud",
-        "storyUrl": "https://aihot.news/story/7e51a462-98ec-4a76-b897-73e6d59aeef1",
-        "sourceCount": 4,
-        "participantCount": 22,
-        "latestAt": "2026-12-08T12:04:08.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "公众号：千问APP（阿里）",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 8,
-        "id": "mcm7qewp2b14pnvajpi3duesb",
-        "title": "OpenAI、Nvidia、Microsoft、Notion 发起智能体互通计划",
-        "sourceName": "The Verge：AI（RSS）",
-        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-        "aihotUrl": "https://aihot.news/items/mcm7qewp2b14pnvajpi3duesb",
-        "storyUrl": "https://aihot.news/story/8ea1273a-b8a6-4849-9f0a-f83f19882ece",
-        "sourceCount": 2,
-        "participantCount": 17,
-        "latestAt": "2026-12-08T00:05:55.817Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "OpenAI",
-              "asset": "/assets/identities/openai.jpg",
-              "assetSource": "https://x.com/OpenAI",
-              "tone": "#e6eeea"
-            },
-            {
-              "name": "NVIDIA",
-              "asset": "/assets/identities/nvidia.jpg",
-              "assetSource": "https://x.com/nvidia",
-              "tone": "#e7edda"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
-        "rank": 9,
-        "id": "rsmqme10x4o0jd09vni9l7lvg",
-        "title": "Canva发布AI助手Cora，称运营成本降九成",
-        "sourceName": "The Verge：AI（RSS）",
-        "sourceUrl": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-        "aihotUrl": "https://aihot.news/items/rsmqme10x4o0jd09vni9l7lvg",
-        "storyUrl": "https://aihot.news/story/b5033204-2ea1-4849-ad61-b146dc700051",
-        "sourceCount": 2,
-        "participantCount": 15,
-        "latestAt": "2026-12-08T18:00:00.000Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "The Verge：AI（RSS）",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
         "rank": 10,
-        "id": "iahqfkqu72941us2es24p9b4c",
-        "title": "OpenRouter年度报告：智能体token用量达人类8.3倍",
-        "sourceName": "X：OpenRouter (@OpenRouter)",
-        "sourceUrl": "https://x.com/OpenRouter/status/2128525957765976489",
-        "aihotUrl": "https://aihot.news/items/iahqfkqu72941us2es24p9b4c",
-        "storyUrl": "https://aihot.news/story/97a9fac3-122e-4bc2-b78d-49f9f862cd7c",
-        "sourceCount": 1,
-        "participantCount": 12,
-        "latestAt": "2026-12-08T16:01:24.000Z",
+        "id": "z0o1t3hzpysd8oz1g6moybqqi",
+        "title": "Midjourney发布V9图像模型并开放老用户试用",
+        "sourceName": "X：Midjourney (@midjourney)",
+        "sourceUrl": "https://x.com/midjourney/status/2130759354194518145",
+        "aihotUrl": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi",
+        "storyUrl": "https://aihot.news/story/ad199b85-4311-4c88-829c-d306129950be",
+        "sourceCount": 2,
+        "participantCount": 10,
+        "latestAt": "2026-12-10T03:32:31.423Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -649,7 +599,7 @@
         "visual": {
           "entities": [
             {
-              "name": "X：OpenRouter (@OpenRouter)",
+              "name": "X：Midjourney (@midjourney)",
               "asset": null,
               "assetSource": null,
               "tone": "#e9e4dc"
@@ -663,8 +613,8 @@
   },
   "live": {
     "status": "ok",
-    "checkedAt": "2026-12-09T19:19:52.290Z",
-    "nextCheckAt": 1796844292290,
+    "checkedAt": "2026-12-10T08:21:17.798Z",
+    "nextCheckAt": 1796891177798,
     "intervalSeconds": 300,
     "message": ""
   }
