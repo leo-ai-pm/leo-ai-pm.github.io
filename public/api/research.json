@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-10T08:21:06.817Z",
-      "lastSuccessAt": "2026-12-10T08:21:06.817Z",
-      "nextCheckAt": 1796894466817,
+      "checkedAt": "2026-12-12T08:48:04.145Z",
+      "lastSuccessAt": "2026-12-12T08:48:04.145Z",
+      "nextCheckAt": 1797068884145,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-10T08:21:06.818Z",
-      "lastSuccessAt": "2026-12-10T08:21:06.818Z",
-      "nextCheckAt": 1796894466818,
+      "checkedAt": "2026-12-12T08:48:04.146Z",
+      "lastSuccessAt": "2026-12-12T08:48:04.146Z",
+      "nextCheckAt": 1797068884146,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-10T08:21:06.819Z",
-      "lastSuccessAt": "2026-12-10T08:21:06.819Z",
-      "nextCheckAt": 1796894466819,
+      "checkedAt": "2026-12-12T08:48:04.147Z",
+      "lastSuccessAt": "2026-12-12T08:48:04.147Z",
+      "nextCheckAt": 1797068884147,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,9 +68,9 @@
     },
     {
       "id": "n8n",
-      "checkedAt": "2026-12-10T08:21:06.976Z",
-      "lastSuccessAt": "2026-12-10T08:21:06.976Z",
-      "nextCheckAt": 1796894466976,
+      "checkedAt": "2026-12-12T08:48:04.437Z",
+      "lastSuccessAt": "2026-12-12T08:48:04.437Z",
+      "nextCheckAt": 1797068884437,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -90,15 +90,96 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1796894466817,
+  "nextCheckAt": 1797068884145,
   "refreshing": false,
   "items": [
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6508407.html",
-      "title": "0.075 元/秒！我在 OiiOii 实测 HappyWan，3 块钱跑出 45 秒大片（附全部提示词）",
-      "summary": "HappyWan 空降盲测榜第一之后，作者把它塞进 OiiOii 跑了几轮实测：15 秒机甲重特效、45 秒长叙事短片，3 块钱出片。附全流程提示词，含长镜头坏两秒怎么救。 这几天，整个 AI 视频圈都被一个模型（HappyWan）刷屏了，我也第一时间带着大家深度体验了一把。 它到底是怎么火起来的呢？ 起初是一个代号为 Black Falcon 的匿名模型（中文圈叫它「黑隼」）以第一名的身份空降 Higgsfield Arena 的盲测",
-      "publishedAt": "2026-12-10T07:57:49.000Z",
-      "url": "https://www.woshipm.com/ai/6508407.html",
+      "id": "woshipm:https://www.woshipm.com/ai/6509439.html",
+      "title": "实测 Hyper3D 智能绑骨和低模生成，普通人手搓3D世界的门槛又被砸低了一截",
+      "summary": "AI 生成 3D 的老问题从来不是好不好看，而是塞进项目就卡成 PPT、角色迈腿还是块实心石头。作者拿长外套人物、无毛猫、六足生物和一辆概念跑车，实测 Hyper3D 的智能绑骨与低模生成，把面数和布线逐个扒了出来。 事情是酱的。 到了今天这个时间点，跟人聊「AI能生成3D模型了」，估计大伙连眼皮都懒得抬一下。 确实，随便找个AI 3D工具，喂张图进去，几十秒就能给你吐一个看着挺唬人的模型，这事早就烂大街了。 老粉应该记得，前阵子我拿A",
+      "publishedAt": "2026-12-12T08:12:01.000Z",
+      "url": "https://www.woshipm.com/ai/6509439.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
+        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6509439.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "AI 生成 3D 的老问题从来不是好不好看，而是塞进项目就卡成 PPT、角色迈腿还是块实心石头。作者拿长外套人物、无毛猫、六足生物和一辆概念跑车，实测 Hyper3D 的智能绑骨与低模生成，把面数和布线逐个扒了出来。 事情是酱的。 到了今天这个时间点，跟人聊「AI能生成3D模型了」，估计大伙连眼皮都懒得抬一下。 确实，随便找个AI 3D工具，喂张图进去，几十秒就能给你吐一个看着挺唬人的模型，这事早就烂大街了。 老粉应该记得，前阵子我拿A",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "lead"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6509546.html",
+      "title": "实测 GPT-6.3 Astra，到底还有多少事儿可以靠写代码解决？",
+      "summary": "GPT-6.3 Astra 上线当天，作者用它把一段网球视频复原成三维球路，做出能切换机位、还能单独给第 7 拍上色的播放器。模型支持原生音视频理解，ChatGPT 桌面端开了持续模式能连干几小时，API 每百万 token 输入 8 美元、输出 40 美元。 今天一觉起来，看到 OpenAI 发布了 GPT-6.3 Astra，效果相当炸裂 比如这个，给它放一段网球的视频，它就能给你复原出整个的球路图 在这个过程中，GPT-6.3 利",
+      "publishedAt": "2026-12-12T08:10:59.000Z",
+      "url": "https://www.woshipm.com/ai/6509546.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
+        "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6509546.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "GPT-6.3 Astra 上线当天，作者用它把一段网球视频复原成三维球路，做出能切换机位、还能单独给第 7 拍上色的播放器。模型支持原生音视频理解，ChatGPT 桌面端开了持续模式能连干几小时，API 每百万 token 输入 8 美元、输出 40 美元。 今天一觉起来，看到 OpenAI 发布了 GPT-6.3 Astra，效果相当炸裂 比如这个，给它放一段网球的视频，它就能给你复原出整个的球路图 在这个过程中，GPT-6.3 利",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "important"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6509419.html",
+      "title": "花了6000块，实测热门AI视频模型，到底哪家强？（附提示词）",
+      "summary": "同样的提示词、同一批参考图，作者在 LibTV 烧掉 15 万积分、花了差不多 6000 块，把 Seedance 2.5、HappyWan、MAGI-2 与可灵 4.0 拉到同一套场景里单轮直出，结论是选型要看预算和镜头类型，不是看榜单。 12月份，AI视频圈是真的「众神降临」，感觉跟过年了一样，新秀 MAGI-2 、黑马 HappyWan先后发布，整个生态真的是繁荣（juan）！ MAGI-2 之后还会开源，喜提好评如潮的口碑，而",
+      "publishedAt": "2026-12-12T07:52:00.000Z",
+      "url": "https://www.woshipm.com/ai/6509419.html",
       "linkKind": "original",
       "opportunity": {
         "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
@@ -122,51 +203,11 @@
       },
       "researchId": "woshipm",
       "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6508407.html",
+      "sourceUrl": "https://www.woshipm.com/ai/6509419.html",
       "sourceGroup": "产品拆解",
       "category": "产品拆解",
       "platform": "中文产品社区",
-      "brief": "HappyWan 空降盲测榜第一之后，作者把它塞进 OiiOii 跑了几轮实测：15 秒机甲重特效、45 秒长叙事短片，3 块钱出片。附全流程提示词，含长镜头坏两秒怎么救。 这几天，整个 AI 视频圈都被一个模型（HappyWan）刷屏了，我也第一时间带着大家深度体验了一把。 它到底是怎么火起来的呢？ 起初是一个代号为 Black Falcon 的匿名模型（中文圈叫它「黑隼」）以第一名的身份空降 Higgsfield Arena 的盲测",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "lead"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6508211.html",
-      "title": "Vercel 年度 AI 报告：大模型赢家通吃的时代结束了",
-      "summary": "Vercel AI Gateway 一年生产数据：token 需求涨了 30 倍，闭源三巨头守前沿，中国开源吃下六成流量却把 96 美分送进美国推理商口袋，头号买家已不是人类。 过去一年里，真正在线上烧掉最多 token 的，到底是谁？很多人聊起 AI 行业，脑子里还是那幅熟悉的画面：OpenAI、Anthropic 和 Google 轮流刷榜，普通人和程序员每天打开对话框，一句一句地问问题。 如果你只看发布会和跑分榜单，确实很容易得出",
-      "publishedAt": "2026-12-10T07:45:31.000Z",
-      "url": "https://www.woshipm.com/ai/6508211.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6508211.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "Vercel AI Gateway 一年生产数据：token 需求涨了 30 倍，闭源三巨头守前沿，中国开源吃下六成流量却把 96 美分送进美国推理商口袋，头号买家已不是人类。 过去一年里，真正在线上烧掉最多 token 的，到底是谁？很多人聊起 AI 行业，脑子里还是那幅熟悉的画面：OpenAI、Anthropic 和 Google 轮流刷榜，普通人和程序员每天打开对话框，一句一句地问问题。 如果你只看发布会和跑分榜单，确实很容易得出",
+      "brief": "同样的提示词、同一批参考图，作者在 LibTV 烧掉 15 万积分、花了差不多 6000 块，把 Seedance 2.5、HappyWan、MAGI-2 与可灵 4.0 拉到同一套场景里单轮直出，结论是选型要看预算和镜头类型，不是看榜单。 12月份，AI视频圈是真的「众神降临」，感觉跟过年了一样，新秀 MAGI-2 、黑马 HappyWan先后发布，整个生态真的是繁荣（juan）！ MAGI-2 之后还会开源，喜提好评如潮的口碑，而",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -174,63 +215,64 @@
       "priority": "important"
     },
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6508205.html",
-      "title": "2026年的末尾，我想认真聊聊AI商业化",
-      "summary": "2026 年末回看 AI 商业化：从卖工具走向参与利益分配。作者拆解 K2 Lab 的 Moras 靠佣金分成四个多月做到 1000 万美元年化，并给出 2027 年 AI 应用的三个趋势判断。 2026年马上就要过去了。 相比去年年底，我现在对AI行业最感兴趣的一个问题，已经不是谁家的模型最强、谁家的产品最炫，变成了： 这一年下来，到底谁真正靠AI赚到了钱？什么样的公司，不止值钱，而且赚钱？ 年初，我有过一个比较激进的判断： AI应用",
-      "publishedAt": "2026-12-10T07:02:58.000Z",
-      "url": "https://www.woshipm.com/ai/6508205.html",
+      "id": "sspai:https://sspai.com/post/120297",
+      "title": "2026 全球主流 AI 大模型实测盘点",
+      "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？",
+      "publishedAt": "2026-12-12T06:40:34.000Z",
+      "url": "https://sspai.com/post/120297",
       "linkKind": "original",
       "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
+        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
+        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
         "entities": [
           {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6508205.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "2026 年末回看 AI 商业化：从卖工具走向参与利益分配。作者拆解 K2 Lab 的 Moras 靠佣金分成四个多月做到 1000 万美元年化，并给出 2027 年 AI 应用的三个趋势判断。 2026年马上就要过去了。 相比去年年底，我现在对AI行业最感兴趣的一个问题，已经不是谁家的模型最强、谁家的产品最炫，变成了： 这一年下来，到底谁真正靠AI赚到了钱？什么样的公司，不止值钱，而且赚钱？ 年初，我有过一个比较激进的判断： AI应用",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/writesonic-2",
-      "title": "AI Search Console by Writesonic",
-      "summary": "Search Console for ChatGPT: from mention to conversion",
-      "publishedAt": "2026-12-10T06:01:27.000Z",
-      "url": "https://www.producthunt.com/products/writesonic-2",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
+            "name": "少数派",
             "asset": null,
-            "tone": "#f0e1d9"
+            "tone": "#eee3dc"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "少数派",
+          "asset": null,
+          "tone": "#eee3dc"
+        }
+      },
+      "researchId": "sspai",
+      "sourceName": "少数派",
+      "sourceUrl": "https://sspai.com/post/120297",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "中文媒体",
+      "brief": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？",
+      "question": "实践问题：放进你自己的工作流程后，节省了哪一步，增加了什么成本？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://sspai.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/openai",
+      "title": "GPT-6.3 Astra",
+      "summary": "OpenAI's new flagship that sees, hears and works for hours",
+      "publishedAt": "2026-12-11T21:25:35.000Z",
+      "url": "https://www.producthunt.com/products/openai",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
+        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
           }
         ],
         "caption": "新品与竞品",
@@ -242,11 +284,11 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/writesonic-2",
+      "sourceUrl": "https://www.producthunt.com/products/openai",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "Search Console for ChatGPT: from mention to conversion",
+      "brief": "OpenAI's new flagship that sees, hears and works for hours",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -254,11 +296,51 @@
       "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/camelai",
-      "title": "camelRun by camelAI",
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "publishedAt": "2026-12-09T21:47:37.000Z",
-      "url": "https://www.producthunt.com/products/camelai",
+      "id": "n8n:https://blog.n8n.io/personal-ai-agents/",
+      "title": "13 Personal AI Agents Compared: Which One Works Best for You?",
+      "summary": "Compare 13 personal AI agents by how far they act on their own, where your data lives, and how transparent they are about every step they take.",
+      "publishedAt": "2026-12-11T18:59:03.000Z",
+      "url": "https://blog.n8n.io/personal-ai-agents/",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "n8n Blog",
+            "asset": "/assets/identities/n8n.png",
+            "tone": "#f2e0df"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "n8n Blog",
+          "asset": "/assets/identities/n8n.png",
+          "tone": "#f2e0df"
+        }
+      },
+      "researchId": "n8n",
+      "sourceName": "n8n Blog",
+      "sourceUrl": "https://blog.n8n.io/personal-ai-agents/",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "英文官方博客",
+      "brief": "Compare 13 personal AI agents by how far they act on their own, where your data lives, and how transparent they are about every step they take.",
+      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://blog.n8n.io/rss/",
+      "priority": "normal"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/roma-2",
+      "title": "Roma",
+      "summary": "The to-do list for your AI agents",
+      "publishedAt": "2026-12-11T15:47:27.000Z",
+      "url": "https://www.producthunt.com/products/roma-2",
       "linkKind": "original",
       "opportunity": {
         "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
@@ -282,15 +364,135 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/camelai",
+      "sourceUrl": "https://www.producthunt.com/products/roma-2",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "brief": "The to-do list for your AI agents",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/proton-2",
+      "title": "Lumo Code",
+      "summary": "Private AI coding for your terminal",
+      "publishedAt": "2026-12-11T07:10:11.000Z",
+      "url": "https://www.producthunt.com/products/proton-2",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
+        "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/proton-2",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "Private AI coding for your terminal",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "sspai:https://sspai.com/post/118462",
+      "title": "AI 时代，孩子还需要培养阅读能力吗？",
+      "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。",
+      "publishedAt": "2026-12-11T02:45:51.000Z",
+      "url": "https://sspai.com/post/118462",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "少数派",
+            "asset": null,
+            "tone": "#eee3dc"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "少数派",
+          "asset": null,
+          "tone": "#eee3dc"
+        }
+      },
+      "researchId": "sspai",
+      "sourceName": "少数派",
+      "sourceUrl": "https://sspai.com/post/118462",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "中文媒体",
+      "brief": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。",
+      "question": "实践问题：放进你自己的工作流程后，节省了哪一步，增加了什么成本？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://sspai.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "n8n:https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/",
+      "title": "Build vs. Buy: An AI Agent Infrastructure Decision Guide",
+      "summary": "Building versus buying AI agent infrastructure is rarely an all-or-nothing choice. See where a platform helps and where custom code earns its keep.",
+      "publishedAt": "2026-12-10T16:42:08.000Z",
+      "url": "https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "n8n Blog",
+            "asset": "/assets/identities/n8n.png",
+            "tone": "#f2e0df"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "n8n Blog",
+          "asset": "/assets/identities/n8n.png",
+          "tone": "#f2e0df"
+        }
+      },
+      "researchId": "n8n",
+      "sourceName": "n8n Blog",
+      "sourceUrl": "https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "英文官方博客",
+      "brief": "Building versus buying AI agent infrastructure is rarely an all-or-nothing choice. See where a platform helps and where custom code earns its keep.",
+      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://blog.n8n.io/rss/",
       "priority": "normal"
     },
     {
@@ -327,126 +529,6 @@
       "category": "工作流与实践",
       "platform": "英文官方博客",
       "brief": "External secrets let you keep credentials in a vault and have n8n pull them in when a workflow runs, instead of storing the values inside n8n. This post starts with one leaked key, then adds three fixes, one layer at a t",
-      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/tavus",
-      "title": "Tavus PAL Portal",
-      "summary": "In-person AI kiosk that talks, listens and takes orders",
-      "publishedAt": "2026-12-09T17:58:32.000Z",
-      "url": "https://www.producthunt.com/products/tavus",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/tavus",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "In-person AI kiosk that talks, listens and takes orders",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/",
-      "title": "10 Essential Nodes for Automating the Physical World",
-      "summary": "Sensors, smart plugs, lights, and screens can all be part of an n8n workflow. Here are the 10 nodes that connect your automations to the physical world, plus three projects to try.",
-      "publishedAt": "2026-12-08T16:30:00.000Z",
-      "url": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "n8n Blog",
-          "asset": "/assets/identities/n8n.png",
-          "tone": "#f2e0df"
-        }
-      },
-      "researchId": "n8n",
-      "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "英文官方博客",
-      "brief": "Sensors, smart plugs, lights, and screens can all be part of an n8n workflow. Here are the 10 nodes that connect your automations to the physical world, plus three projects to try.",
-      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
-      "title": "What 1.7million builders taught us about automation at work in 2026",
-      "summary": "n8n 2026 year in review: AI, agents and community at work",
-      "publishedAt": "2026-12-08T08:24:50.000Z",
-      "url": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "n8n Blog",
-          "asset": "/assets/identities/n8n.png",
-          "tone": "#f2e0df"
-        }
-      },
-      "researchId": "n8n",
-      "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "英文官方博客",
-      "brief": "n8n 2026 year in review: AI, agents and community at work",
       "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",

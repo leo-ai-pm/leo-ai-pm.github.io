@@ -1,8 +1,8 @@
 {
   "data": {
-    "date": "2026年12月10日",
+    "date": "2026年12月12日",
     "demo": false,
-    "updatedAt": "2026-12-10T08:21:17.798Z",
+    "updatedAt": "2026-12-12T08:48:18.491Z",
     "editionLabel": "AIHOT 2.0 · 个人阅读版",
     "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
     "sync": {
@@ -13,8 +13,8 @@
       "rankingUrl": "https://aihot.news/hot",
       "sourcePoolPages": 3,
       "poolHasMore": false,
-      "received": 260,
-      "latestCount": 2,
+      "received": 212,
+      "latestCount": 5,
       "archiveCount": 1,
       "peopleStatus": "ok"
     },
@@ -39,8 +39,8 @@
           "group": "产品与工程",
           "focus": "Codex 与 AI 产品开发",
           "url": "https://x.com/thsottiaux",
-          "matched": 0,
-          "status": "本次未检出"
+          "matched": 3,
+          "status": "本次收录"
         },
         {
           "handle": "karpathy",
@@ -84,8 +84,8 @@
           "group": "产品与工程",
           "focus": "开发者产品与应用工程",
           "url": "https://x.com/sherwinwu",
-          "matched": 0,
-          "status": "本次未检出"
+          "matched": 2,
+          "status": "本次收录"
         },
         {
           "handle": "emollick",
@@ -111,8 +111,8 @@
           "group": "行业与创业",
           "focus": "模型发布与行业方向",
           "url": "https://x.com/sama",
-          "matched": 0,
-          "status": "本次未检出"
+          "matched": 4,
+          "status": "本次收录"
         },
         {
           "handle": "gdb",
@@ -120,7 +120,7 @@
           "group": "行业与创业",
           "focus": "模型能力与产品动态",
           "url": "https://x.com/gdb",
-          "matched": 2,
+          "matched": 3,
           "status": "本次收录"
         },
         {
@@ -129,7 +129,7 @@
           "group": "行业与创业",
           "focus": "AI 搜索与产品创业",
           "url": "https://x.com/AravSrinivas",
-          "matched": 5,
+          "matched": 4,
           "status": "本次收录"
         },
         {
@@ -145,22 +145,22 @@
     },
     "items": [
       {
-        "id": "aihot-iei8zvqjzxyrj5sag3plm5lcg",
-        "title": "Brockman 演示 GPT-6.2 Cyber 修复路由器漏洞",
-        "brief": "OpenAI 总裁 Greg Brockman 称周末用 GPT-6.2 Cyber 无线发现并修复了旅行路由器的安全漏洞，模型还自行开发、测试并安装固件补丁。",
-        "summary": "OpenAI 总裁 Greg Brockman 称周末用 GPT-6.2 Cyber 无线发现并修复了旅行路由器的安全漏洞，模型还自行开发、测试并安装固件补丁。",
-        "category": "行业观察",
+        "id": "aihot-vu0s63axq6ibsvzlgcahh2fby",
+        "title": "GPT-6.3 Astra 用量重置与 OpenAI 生日",
+        "brief": "趣味事实：GPT-6.3 Astra 的 3 倍用量意味着重置力度也大 3 倍 👀 另一个趣味事实：今天是 OpenAI 的 11 岁生日。",
+        "summary": "趣味事实：GPT-6.3 Astra 的 3 倍用量意味着重置力度也大 3 倍 👀 另一个趣味事实：今天是 OpenAI 的 11 岁生日。",
+        "category": "模型进展",
         "topic": "AI 产品",
         "priority": "normal",
         "platform": "X",
-        "authorHandle": "gdb",
-        "sourceGroup": "行业与创业",
-        "sourceName": "Greg Brockman · @gdb",
-        "feedName": "X：Greg Brockman (@gdb)",
-        "sourceUrl": "https://x.com/gdb/status/2130834282784636951",
-        "aggregateUrl": "https://aihot.news/items/iei8zvqjzxyrj5sag3plm5lcg",
+        "authorHandle": "thsottiaux",
+        "sourceGroup": "产品与工程",
+        "sourceName": "Tibo Sottiaux · @thsottiaux",
+        "feedName": "X：Tibo (@thsottiaux)",
+        "sourceUrl": "https://x.com/thsottiaux/status/2131494304573215049",
+        "aggregateUrl": "https://aihot.news/items/vu0s63axq6ibsvzlgcahh2fby",
         "acquiredVia": "AIHot",
-        "publishedAt": "2026-12-10T01:17:36.000Z",
+        "publishedAt": "2026-12-11T21:00:18.000Z",
         "timeBasis": "published",
         "verification": "AIHOT 摘要 · 原文可查",
         "visual": {
@@ -172,7 +172,124 @@
               "tone": "#e6eeea"
             }
           ],
-          "caption": "行业观察",
+          "caption": "模型进展",
+          "author": {
+            "name": "Tibo Sottiaux",
+            "asset": "/assets/identities/thsottiaux.jpg",
+            "assetSource": "https://x.com/thsottiaux",
+            "tone": "#e9e4dc"
+          }
+        }
+      },
+      {
+        "id": "aihot-nvm05s3thn4wgmxldn41f59o6",
+        "title": "Epic COO 谈 Astra 6.3 对游戏业影响",
+        "brief": "Epic Games 的 COO 认为，Astra 6.3 的发布是 3D 内容制作方式的转折点：创作正从手动建模、贴图转向先用草图、绘画或文字表达创意，再由 AI 生成资产，并通过涂改、标注或继续对话来迭代。",
+        "summary": "Epic Games 的 COO 认为，Astra 6.3 的发布是 3D 内容制作方式的转折点：创作正从手动建模、贴图转向先用草图、绘画或文字表达创意，再由 AI 生成资产，并通过涂改、标注或继续对话来迭代。",
+        "category": "AI 动态",
+        "topic": "AI 产品",
+        "priority": "normal",
+        "platform": "X",
+        "authorHandle": "sherwinwu",
+        "sourceGroup": "产品与工程",
+        "sourceName": "Sherwin Wu · @sherwinwu",
+        "feedName": "X：Sherwin Wu（@sherwinwu）",
+        "sourceUrl": "https://x.com/sherwinwu/status/2131500520938549285",
+        "aggregateUrl": "https://aihot.news/items/nvm05s3thn4wgmxldn41f59o6",
+        "acquiredVia": "AIHot",
+        "publishedAt": "2026-12-11T21:25:00.000Z",
+        "timeBasis": "published",
+        "verification": "AIHOT 摘要 · 原文可查",
+        "visual": {
+          "entities": [
+            {
+              "name": "OpenAI",
+              "asset": "/assets/identities/openai.jpg",
+              "assetSource": "https://x.com/OpenAI",
+              "tone": "#e6eeea"
+            }
+          ],
+          "caption": "AI 动态",
+          "author": {
+            "name": "Sherwin Wu",
+            "asset": "/assets/identities/sherwinwu.jpg",
+            "assetSource": "https://x.com/sherwinwu",
+            "tone": "#e9e4dc"
+          }
+        }
+      },
+      {
+        "id": "aihot-ongnwepl5tzyjlsry6y9n60h7",
+        "title": "Sam Altman 分享 GPT-5.2 波浪模拟演示并附官方发布链接",
+        "brief": "Sam Altman 发推请大家看 GPT-5.2 的波浪模拟演示，并附上 OpenAI 官方发布页面链接 https://openai.com/index/introducing-gpt-5-2/。",
+        "summary": "Sam Altman 发推请大家看 GPT-5.2 的波浪模拟演示，并附上 OpenAI 官方发布页面链接 https://openai.com/index/introducing-gpt-5-2/。",
+        "category": "模型进展",
+        "topic": "AI 产品",
+        "priority": "normal",
+        "platform": "X",
+        "authorHandle": "sama",
+        "sourceGroup": "行业与创业",
+        "sourceName": "Sam Altman · @sama",
+        "feedName": "X：Sam Altman (@sama)",
+        "sourceUrl": "https://x.com/sama/status/2131570395572842785",
+        "aggregateUrl": "https://aihot.news/items/ongnwepl5tzyjlsry6y9n60h7",
+        "acquiredVia": "AIHot",
+        "publishedAt": "2026-12-12T02:02:39.000Z",
+        "timeBasis": "published",
+        "verification": "AIHOT 摘要 · 原文可查",
+        "visual": {
+          "entities": [
+            {
+              "name": "Sam Altman",
+              "asset": "/assets/identities/sama.jpg",
+              "assetSource": "https://x.com/sama",
+              "tone": "#e9e4dc"
+            },
+            {
+              "name": "OpenAI",
+              "asset": "/assets/identities/openai.jpg",
+              "assetSource": "https://x.com/OpenAI",
+              "tone": "#e6eeea"
+            }
+          ],
+          "caption": "模型进展",
+          "author": {
+            "name": "Sam Altman",
+            "asset": "/assets/identities/sama.jpg",
+            "assetSource": "https://x.com/sama",
+            "tone": "#e9e4dc"
+          }
+        }
+      },
+      {
+        "id": "aihot-f8v826s9eiuw1ixf75j3giadg",
+        "title": "OpenAI 发布 GPT-6.3 Astra",
+        "brief": "12 月 11 日 11:11，OpenAI 发布 GPT-6.3 Astra，当天恰逢 OpenAI 成立 11 周年。",
+        "summary": "12 月 11 日 11:11，OpenAI 发布 GPT-6.3 Astra，当天恰逢 OpenAI 成立 11 周年。",
+        "category": "模型进展",
+        "topic": "AI 产品",
+        "priority": "normal",
+        "platform": "X",
+        "authorHandle": "gdb",
+        "sourceGroup": "行业与创业",
+        "sourceName": "Greg Brockman · @gdb",
+        "feedName": "X：Greg Brockman (@gdb)",
+        "sourceUrl": "https://x.com/gdb/status/2131577438459383833",
+        "aggregateUrl": "https://aihot.news/items/f8v826s9eiuw1ixf75j3giadg",
+        "acquiredVia": "AIHot",
+        "publishedAt": "2026-12-12T02:30:38.000Z",
+        "timeBasis": "published",
+        "verification": "AIHOT 摘要 · 原文可查",
+        "visual": {
+          "entities": [
+            {
+              "name": "OpenAI",
+              "asset": "/assets/identities/openai.jpg",
+              "assetSource": "https://x.com/OpenAI",
+              "tone": "#e6eeea"
+            }
+          ],
+          "caption": "模型进展",
           "author": {
             "name": "Greg Brockman",
             "asset": "/assets/identities/gdb.jpg",
@@ -182,11 +299,11 @@
         }
       },
       {
-        "id": "aihot-hu3n4owny7zebbpc6i2u4uq8m",
-        "title": "多人协作频道 token 用量激增",
-        "brief": "过去 14 天，1 人频道的平均工作量从 48M tokens（1.9 小时）升至 10 人以上团队的 12.6B tokens（599 小时，约 15 个全职周）和 1,127 次 Git 提交。",
-        "summary": "过去 14 天，1 人频道的平均工作量从 48M tokens（1.9 小时）升至 10 人以上团队的 12.6B tokens（599 小时，约 15 个全职周）和 1,127 次 Git 提交。",
-        "category": "行业观察",
+        "id": "aihot-h07ookcf8q9psv4d89jrhihpp",
+        "title": "Perplexity Decider 登陆 NVIDIA NIM",
+        "brief": "Perplexity 首个登陆 NVIDIA NIM 的模型来了！",
+        "summary": "Perplexity 首个登陆 NVIDIA NIM 的模型来了！",
+        "category": "产品动态",
         "topic": "AI 产品",
         "priority": "normal",
         "platform": "X",
@@ -194,22 +311,28 @@
         "sourceGroup": "行业与创业",
         "sourceName": "Aravind Srinivas · @AravSrinivas",
         "feedName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
-        "sourceUrl": "https://x.com/AravSrinivas/status/2130807672060694590",
-        "aggregateUrl": "https://aihot.news/items/hu3n4owny7zebbpc6i2u4uq8m",
+        "sourceUrl": "https://x.com/AravSrinivas/status/2131565293550092600",
+        "aggregateUrl": "https://aihot.news/items/h07ookcf8q9psv4d89jrhihpp",
         "acquiredVia": "AIHot",
-        "publishedAt": "2026-12-09T23:31:52.000Z",
+        "publishedAt": "2026-12-12T01:42:23.000Z",
         "timeBasis": "published",
         "verification": "AIHOT 摘要 · 原文可查",
         "visual": {
           "entities": [
             {
-              "name": "Aravind Srinivas",
-              "asset": "/assets/identities/aravsrinivas.jpg",
-              "assetSource": "https://x.com/AravSrinivas",
-              "tone": "#e9e4dc"
+              "name": "Perplexity",
+              "asset": "/assets/identities/perplexity_ai.jpg",
+              "assetSource": "https://x.com/perplexity_ai",
+              "tone": "#dcebea"
+            },
+            {
+              "name": "NVIDIA",
+              "asset": "/assets/identities/nvidia.jpg",
+              "assetSource": "https://x.com/nvidia",
+              "tone": "#e7edda"
             }
           ],
-          "caption": "行业观察",
+          "caption": "产品动态",
           "author": {
             "name": "Aravind Srinivas",
             "asset": "/assets/identities/aravsrinivas.jpg",
@@ -259,61 +382,61 @@
     "ranking": [
       {
         "rank": 1,
-        "id": "ird94foverpioc7i9ypcc8lop",
-        "title": "Google 发布 Nano Banana 3，主打分层精准编辑",
-        "sourceName": "Google DeepMind：Blog（RSS）",
-        "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-        "aihotUrl": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
-        "storyUrl": "https://aihot.news/story/16dd47d6-f3a4-4a35-8b23-0b879de7295f",
-        "sourceCount": 11,
-        "participantCount": 84,
-        "latestAt": "2026-12-09T21:51:04.000Z",
+        "id": "mz54uur4c8h4i2f5qi6j6zn5d",
+        "title": "OpenAI发布GPT-6.3 Astra，付费套餐用量提升3倍",
+        "sourceName": "OpenAI 官网动态",
+        "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "aihotUrl": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+        "storyUrl": "https://aihot.news/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2",
+        "sourceCount": 13,
+        "participantCount": 78,
+        "latestAt": "2026-12-12T08:32:33.190Z",
         "expanded": true,
-        "latest": "Nano Banana 3 图像推理升至第二",
+        "latest": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
         "reports": [
           {
-            "title": "Nano Banana 3 图像推理升至第二",
-            "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
-            "sourceUrl": "https://x.com/ArtificialAnlys/status/2130782308311642359",
-            "aihotUrl": "https://aihot.news/items/uszrt0l9tfd11vwdjw0tk3fjb",
-            "publishedAt": "2026-12-09T21:51:04.000Z"
+            "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+            "sourceName": "IT之家·人工智能",
+            "sourceUrl": "https://www.ithome.com/1/040/972.htm",
+            "aihotUrl": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
+            "publishedAt": "2026-12-12T08:32:33.190Z"
           },
           {
-            "title": "Google 发布 Nano Banana 3 图像模型",
-            "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
-            "sourceUrl": "https://x.com/ArtificialAnlys/status/2130782301030424605",
-            "aihotUrl": "https://aihot.news/items/bsj8gwobdb6x0m9s8f517b93m",
-            "publishedAt": "2026-12-09T21:51:03.000Z"
+            "title": "OpenAI 发布 GPT-6.3 Astra，Plus 等套餐额度提升至 3 倍",
+            "sourceName": "IT之家·人工智能",
+            "sourceUrl": "https://www.ithome.com/1/040/897.htm",
+            "aihotUrl": "https://aihot.news/items/w4rwx3anvjyvvy8wf88isveco",
+            "publishedAt": "2026-12-12T05:30:51.410Z"
           },
           {
-            "title": "Google 新图像模型定价与 Nano Banana 2.1 持平",
-            "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
-            "sourceUrl": "https://x.com/ArtificialAnlys/status/2130782303303639239",
-            "aihotUrl": "https://aihot.news/items/ttl38co0x795qe09l8540ynux",
-            "publishedAt": "2026-12-09T21:51:03.000Z"
+            "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
+            "sourceName": "Latent Space（RSS）",
+            "sourceUrl": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+            "aihotUrl": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
+            "publishedAt": "2026-12-12T04:30:34.000Z"
           }
         ],
         "related": [
           {
-            "title": "Arena 上线多图编辑榜，Nano Banana 3 登顶评测",
-            "storyUrl": "https://aihot.news/story/1add687b-5241-4ce0-88d9-f65586b65921"
+            "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+            "storyUrl": "https://aihot.news/story/3137e9e9-d273-43bc-989d-504a03c7abb7"
           },
           {
-            "title": "NotebookLM 上线漫画生成功能",
-            "storyUrl": "https://aihot.news/story/fda6d639-9cae-41ca-a6ca-2356beab6234"
+            "title": "OpenAI 推出 GPT-6.3 Astra 并接入 Grok Build",
+            "storyUrl": "https://aihot.news/story/5ceb4299-7448-4969-ba3e-fd08b45cd0c5"
           },
           {
-            "title": "Krea上线Nano Banana 3模型",
-            "storyUrl": "https://aihot.news/story/ede62ef1-76ca-4c9f-bff0-a47518dc3e5a"
+            "title": "Artificial Analysis 评测：GPT-6.3 Astra 智能指数第二、单任务成本约低 4 倍",
+            "storyUrl": "https://aihot.news/story/c470a895-3944-485c-b1f6-54a7b9f85728"
           }
         ],
         "visual": {
           "entities": [
             {
-              "name": "Google DeepMind",
-              "asset": "/assets/identities/googledeepmind.jpg",
-              "assetSource": "https://x.com/GoogleDeepMind",
-              "tone": "#e4eaf4"
+              "name": "OpenAI",
+              "asset": "/assets/identities/openai.jpg",
+              "assetSource": "https://x.com/OpenAI",
+              "tone": "#e6eeea"
             }
           ],
           "caption": "热点",
@@ -322,38 +445,38 @@
       },
       {
         "rank": 2,
-        "id": "jtlb30g27wqyt8d2ost34n8b6",
-        "title": "Google AI Ultra 试点接入 7 款第三方编码工具",
+        "id": "nzxyrbu2dkgzh74kwba92j9f6",
+        "title": "Google 发布两款 Gemini 语音转写模型",
         "sourceName": "Google Blog：AI（RSS）",
-        "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-        "aihotUrl": "https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6",
-        "storyUrl": "https://aihot.news/story/c4338859-82c6-4ce7-b720-1dc94bd4a83b",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "aihotUrl": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
+        "storyUrl": "https://aihot.news/story/65e078da-5023-43fb-816c-a8dd94c15c05",
         "sourceCount": 6,
-        "participantCount": 23,
-        "latestAt": "2026-12-10T07:17:33.320Z",
+        "participantCount": 25,
+        "latestAt": "2026-12-11T10:53:13.000Z",
         "expanded": true,
-        "latest": "谷歌 AI Ultra 开放 OpenClaw 等第三方智能体接入试点",
+        "latest": "Gemini Transcribe 1 与 Live 1 发布：支持 93 种语言",
         "reports": [
           {
-            "title": "谷歌 AI Ultra 开放 OpenClaw 等第三方智能体接入试点",
+            "title": "Gemini Transcribe 1 与 Live 1 发布：支持 93 种语言",
+            "sourceName": "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
+            "sourceUrl": "https://x.com/_philschmid/status/2131341530501877865",
+            "aihotUrl": "https://aihot.news/items/hqmanxudq8cgd1gcr4ftbbgsf",
+            "publishedAt": "2026-12-11T10:53:13.000Z"
+          },
+          {
+            "title": "谷歌发布 Gemini Transcribe Live 1 与 Transcribe 1 两款转录模型",
             "sourceName": "IT之家·人工智能",
-            "sourceUrl": "https://www.ithome.com/1/039/883.htm",
-            "aihotUrl": "https://aihot.news/items/wpr6ib9bvp397zvltzd71pe1e",
-            "publishedAt": "2026-12-10T07:17:33.320Z"
+            "sourceUrl": "https://www.ithome.com/1/040/207.htm",
+            "aihotUrl": "https://aihot.news/items/o5i1uo1plyqk7jz6o2e0ssfur",
+            "publishedAt": "2026-12-10T22:59:03.637Z"
           },
           {
-            "title": "在第三方 Agent 中使用 Gemini 的步骤",
-            "sourceName": "X：Google (@Google)",
-            "sourceUrl": "https://x.com/Google/status/2130825740744868242",
-            "aihotUrl": "https://aihot.news/items/gv9p79sdzbv7988zit569dt92",
-            "publishedAt": "2026-12-10T00:43:40.000Z"
-          },
-          {
-            "title": "Gemini 接入第三方编码智能体",
-            "sourceName": "X：Google (@Google)",
-            "sourceUrl": "https://x.com/Google/status/2130825738446078054",
-            "aihotUrl": "https://aihot.news/items/b1u9yx8i57pqlpywvynyme54t",
-            "publishedAt": "2026-12-10T00:43:39.000Z"
+            "title": "Google 发布 Gemini Transcribe 1 与 Gemini Transcribe Live 1，价格更低、错误更少",
+            "sourceName": "The Decoder：AI News（RSS）",
+            "sourceUrl": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+            "aihotUrl": "https://aihot.news/items/bbhu9et0uv5a9eil71skgby7a",
+            "publishedAt": "2026-12-10T20:55:33.000Z"
           }
         ],
         "related": [],
@@ -372,41 +495,53 @@
       },
       {
         "rank": 3,
-        "id": "wccql804om0qway3ngd09pfw7",
-        "title": "英伟达将黄仁勋基本年薪降至1美元",
-        "sourceName": "英伟达证券申报",
-        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-        "aihotUrl": "https://aihot.news/items/wccql804om0qway3ngd09pfw7",
-        "storyUrl": "https://aihot.news/story/c9e8941e-4a86-4fce-9e02-6894c85fc3d0",
-        "sourceCount": 2,
-        "participantCount": 17,
-        "latestAt": "2026-12-09T21:48:56.000Z",
+        "id": "qyyrsr3luxlp9j6tgunrqtpph",
+        "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+        "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
+        "sourceUrl": "https://x.com/OpenAIDevs/status/2131467777986945381",
+        "aihotUrl": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
+        "storyUrl": "https://aihot.news/story/3137e9e9-d273-43bc-989d-504a03c7abb7",
+        "sourceCount": 3,
+        "participantCount": 11,
+        "latestAt": "2026-12-11T23:50:05.000Z",
         "expanded": true,
-        "latest": "英伟达将CEO黄仁勋年薪降至1美元",
+        "latest": "GPT-6.3 Astra 自制发布视频",
         "reports": [
           {
-            "title": "英伟达将CEO黄仁勋年薪降至1美元",
-            "sourceName": "TechCrunch：AI（RSS）",
-            "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-            "aihotUrl": "https://aihot.news/items/lfpo1bhsb5gq1dgmstoy7yxft",
-            "publishedAt": "2026-12-09T21:48:56.000Z"
+            "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
+            "sourceName": "Latent Space（RSS）",
+            "sourceUrl": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+            "aihotUrl": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
+            "publishedAt": "2026-12-12T04:30:34.000Z"
           },
           {
-            "title": "英伟达申报披露黄仁勋年度基本薪资降至1美元",
-            "sourceName": "英伟达证券申报",
-            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-            "aihotUrl": "https://aihot.news/items/wccql804om0qway3ngd09pfw7",
-            "publishedAt": "2026-12-09T21:39:34.000Z"
+            "title": "GPT-6.3 Astra 自制发布视频",
+            "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
+            "sourceUrl": "https://x.com/OpenAIDevs/status/2131537032006762719",
+            "aihotUrl": "https://aihot.news/items/aa7m7i64ktx9gde0jc292mnl7",
+            "publishedAt": "2026-12-11T23:50:05.000Z"
+          },
+          {
+            "title": "GPT-6.3 Astra 生成沙盒游戏 Aftershock 上线 Spawn",
+            "sourceName": "X：indigo (@indigox)",
+            "sourceUrl": "https://x.com/indigox/status/2131501771940069657",
+            "aihotUrl": "https://aihot.news/items/ksstx15r15t8tnq4jp3owe8ob",
+            "publishedAt": "2026-12-11T21:29:58.000Z"
           }
         ],
-        "related": [],
+        "related": [
+          {
+            "title": "OpenAI发布GPT-6.3 Astra，付费套餐用量提升3倍",
+            "storyUrl": "https://aihot.news/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2"
+          }
+        ],
         "visual": {
           "entities": [
             {
-              "name": "NVIDIA",
-              "asset": "/assets/identities/nvidia.jpg",
-              "assetSource": "https://x.com/nvidia",
-              "tone": "#e7edda"
+              "name": "OpenAI",
+              "asset": "/assets/identities/openai.jpg",
+              "assetSource": "https://x.com/OpenAI",
+              "tone": "#e6eeea"
             }
           ],
           "caption": "热点",
@@ -415,15 +550,15 @@
       },
       {
         "rank": 4,
-        "id": "mdnbpchto936h3xvw6ocp92r1",
-        "title": "Anthropic 禁止用 Claude 破解主流密码学",
-        "sourceName": "TechCrunch：AI（RSS）",
-        "sourceUrl": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-        "aihotUrl": "https://aihot.news/items/mdnbpchto936h3xvw6ocp92r1",
-        "storyUrl": "https://aihot.news/story/d4c61ac4-1a2b-4e9f-99dd-57cd09340b6e",
-        "sourceCount": 6,
-        "participantCount": 30,
-        "latestAt": "2026-12-09T01:28:15.487Z",
+        "id": "vpopkx98s6mpp9coxhi7hhvh2",
+        "title": "METR评审后，Anthropic上调AI研发自动化风险评级",
+        "sourceName": "The Decoder：AI News（RSS）",
+        "sourceUrl": "https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/",
+        "aihotUrl": "https://aihot.news/items/vpopkx98s6mpp9coxhi7hhvh2",
+        "storyUrl": "https://aihot.news/story/3aabd081-71a3-4091-8bdb-36fef02d65b1",
+        "sourceCount": 3,
+        "participantCount": 14,
+        "latestAt": "2026-12-11T12:29:30.000Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -443,15 +578,15 @@
       },
       {
         "rank": 5,
-        "id": "lnyv9zrzkr45ruc04y4c8043i",
-        "title": "Claude 五小时发现新矮行星候选体",
-        "sourceName": "Anthropic：Research（发表成果 · 网页）",
-        "sourceUrl": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-        "aihotUrl": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i",
-        "storyUrl": "https://aihot.news/story/d7df498b-22be-4c46-b508-9c9abd2be5fd",
-        "sourceCount": 3,
-        "participantCount": 23,
-        "latestAt": "2026-12-09T02:11:00.570Z",
+        "id": "fhsy0bk5ooeglrqtr6kjv0k43",
+        "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
+        "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+        "sourceUrl": "https://x.com/rohanpaul_ai/status/2131446683146047812",
+        "aihotUrl": "https://aihot.news/items/fhsy0bk5ooeglrqtr6kjv0k43",
+        "storyUrl": "https://aihot.news/story/290719e6-e4be-43b9-a355-fff1e957bf5b",
+        "sourceCount": 2,
+        "participantCount": 9,
+        "latestAt": "2026-12-12T01:30:06.157Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -471,15 +606,15 @@
       },
       {
         "rank": 6,
-        "id": "c7mjld28rsiewm5w08u7v9nss",
-        "title": "谷歌全球上线企业版 Gemini 智能体，可调用竞品模型",
-        "sourceName": "X：Sundar Pichai (@sundarpichai)",
-        "sourceUrl": "https://x.com/sundarpichai/status/2130707563381694577",
-        "aihotUrl": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss",
-        "storyUrl": "https://aihot.news/story/c70e72b8-3e63-404c-908b-710642ed14eb",
-        "sourceCount": 5,
-        "participantCount": 17,
-        "latestAt": "2026-12-10T00:43:41.000Z",
+        "id": "y7nk77dxae51qwi826gpmvbho",
+        "title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
+        "sourceName": "Thinking Machines Lab：News（网页）",
+        "sourceUrl": "https://thinkingmachines.ai/news/inkling-2-mini/",
+        "aihotUrl": "https://aihot.news/items/y7nk77dxae51qwi826gpmvbho",
+        "storyUrl": "https://aihot.news/story/0cf0f02a-0464-43db-b253-ed1878937b74",
+        "sourceCount": 2,
+        "participantCount": 7,
+        "latestAt": "2026-12-12T00:56:45.000Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -487,10 +622,10 @@
         "visual": {
           "entities": [
             {
-              "name": "Google DeepMind",
-              "asset": "/assets/identities/googledeepmind.jpg",
-              "assetSource": "https://x.com/GoogleDeepMind",
-              "tone": "#e4eaf4"
+              "name": "Thinking Machines Lab：News（网页）",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
             }
           ],
           "caption": "热点",
@@ -499,15 +634,15 @@
       },
       {
         "rank": 7,
-        "id": "xewg81umh2zcxcz81e6yjieky",
-        "title": "Claude 上线 Explore 测试版，可共享并改编 Artifacts",
-        "sourceName": "Claude：Blog（网页）",
-        "sourceUrl": "https://claude.com/resources/articles/explore-artifacts",
-        "aihotUrl": "https://aihot.news/items/xewg81umh2zcxcz81e6yjieky",
-        "storyUrl": "https://aihot.news/story/4e33cc8b-929c-4d27-81e8-1df00b4ac97b",
-        "sourceCount": 5,
-        "participantCount": 15,
-        "latestAt": "2026-12-10T07:19:07.000Z",
+        "id": "re03nlhbtsufdsbsxm12854u8",
+        "title": "Anthropic推演AI能力加速：219组情景指向2028年",
+        "sourceName": "Anthropic：Research（发表成果 · 网页）",
+        "sourceUrl": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+        "aihotUrl": "https://aihot.news/items/re03nlhbtsufdsbsxm12854u8",
+        "storyUrl": "https://aihot.news/story/69e59faa-4e24-440e-aaa8-7af2e49a2906",
+        "sourceCount": 2,
+        "participantCount": 7,
+        "latestAt": "2026-12-12T07:09:56.247Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -527,15 +662,15 @@
       },
       {
         "rank": 8,
-        "id": "tjukcpsv6j7yvmdeggqszfife",
-        "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
-        "sourceName": "OpenAI 官网动态",
-        "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-        "aihotUrl": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
-        "storyUrl": "https://aihot.news/story/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7",
-        "sourceCount": 3,
-        "participantCount": 12,
-        "latestAt": "2026-12-09T23:01:02.140Z",
+        "id": "u3g3yav6gde0byfmzgm3dek7h",
+        "title": "OpenAI 推出 GPT-6.3 Astra 并接入 Grok Build",
+        "sourceName": "X：OpenAI (@OpenAI)",
+        "sourceUrl": "https://x.com/OpenAI/status/2131479599213351401",
+        "aihotUrl": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h",
+        "storyUrl": "https://aihot.news/story/5ceb4299-7448-4969-ba3e-fd08b45cd0c5",
+        "sourceCount": 2,
+        "participantCount": 6,
+        "latestAt": "2026-12-12T01:24:16.000Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -555,15 +690,15 @@
       },
       {
         "rank": 9,
-        "id": "t4ph7ttikklrnxeku0mdrsh6q",
-        "title": "Tinsel Alpha 揭晓为 Meta Muse Ember 1.1",
-        "sourceName": "Meta AI：Research Blog（网页）",
-        "sourceUrl": "https://research.meta.ai/blog/muse-ember-1-1",
-        "aihotUrl": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
-        "storyUrl": "https://aihot.news/story/0b9b12d4-a927-443a-b6d6-dba708e3bfb2",
-        "sourceCount": 5,
-        "participantCount": 23,
-        "latestAt": "2026-12-09T12:11:22.000Z",
+        "id": "xnm1wzk6fs79ltp092k6aykdn",
+        "title": "OpenAI 首款消费级硬件推迟至 2027 年",
+        "sourceName": "IT之家·人工智能",
+        "sourceUrl": "https://www.ithome.com/1/040/814.htm",
+        "aihotUrl": "https://aihot.news/items/xnm1wzk6fs79ltp092k6aykdn",
+        "storyUrl": "https://aihot.news/story/3a02418e-e2da-45d1-a321-70e4b5457bfb",
+        "sourceCount": 1,
+        "participantCount": 5,
+        "latestAt": "2026-12-12T00:55:32.753Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -571,10 +706,10 @@
         "visual": {
           "entities": [
             {
-              "name": "Meta AI：Research Blog（网页）",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
+              "name": "OpenAI",
+              "asset": "/assets/identities/openai.jpg",
+              "assetSource": "https://x.com/OpenAI",
+              "tone": "#e6eeea"
             }
           ],
           "caption": "热点",
@@ -583,15 +718,15 @@
       },
       {
         "rank": 10,
-        "id": "z0o1t3hzpysd8oz1g6moybqqi",
-        "title": "Midjourney发布V9图像模型并开放老用户试用",
-        "sourceName": "X：Midjourney (@midjourney)",
-        "sourceUrl": "https://x.com/midjourney/status/2130759354194518145",
-        "aihotUrl": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi",
-        "storyUrl": "https://aihot.news/story/ad199b85-4311-4c88-829c-d306129950be",
+        "id": "qpxu178xrildm3xpyotq3hiet",
+        "title": "DeepMind 发布 AlphaFold Kinome 激酶信号预测模型",
+        "sourceName": "Google DeepMind：Blog（RSS）",
+        "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "aihotUrl": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet",
+        "storyUrl": "https://aihot.news/story/ca5446e0-6c82-45f3-8664-b5b711ce24d7",
         "sourceCount": 2,
-        "participantCount": 10,
-        "latestAt": "2026-12-10T03:32:31.423Z",
+        "participantCount": 11,
+        "latestAt": "2026-12-11T11:54:57.900Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -599,10 +734,10 @@
         "visual": {
           "entities": [
             {
-              "name": "X：Midjourney (@midjourney)",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
+              "name": "Google DeepMind",
+              "asset": "/assets/identities/googledeepmind.jpg",
+              "assetSource": "https://x.com/GoogleDeepMind",
+              "tone": "#e4eaf4"
             }
           ],
           "caption": "热点",
@@ -613,8 +748,8 @@
   },
   "live": {
     "status": "ok",
-    "checkedAt": "2026-12-10T08:21:17.798Z",
-    "nextCheckAt": 1796891177798,
+    "checkedAt": "2026-12-12T08:48:18.491Z",
+    "nextCheckAt": 1797065598491,
     "intervalSeconds": 300,
     "message": ""
   }
