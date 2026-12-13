@@ -1,7 +1,7 @@
 {
   "date": "2026年12月13日",
   "demo": false,
-  "updatedAt": "2026-12-13T00:37:45.442Z",
+  "updatedAt": "2026-12-13T13:55:22.727Z",
   "editionLabel": "AIHOT 2.0 · 个人阅读版",
   "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
   "sync": {
@@ -12,8 +12,8 @@
     "rankingUrl": "https://aihot.news/hot",
     "sourcePoolPages": 3,
     "poolHasMore": false,
-    "received": 96,
-    "latestCount": 4,
+    "received": 88,
+    "latestCount": 2,
     "archiveCount": 1,
     "peopleStatus": "ok"
   },
@@ -110,8 +110,8 @@
         "group": "行业与创业",
         "focus": "模型发布与行业方向",
         "url": "https://x.com/sama",
-        "matched": 1,
-        "status": "本次收录"
+        "matched": 0,
+        "status": "本次未检出"
       },
       {
         "handle": "gdb",
@@ -119,8 +119,8 @@
         "group": "行业与创业",
         "focus": "模型能力与产品动态",
         "url": "https://x.com/gdb",
-        "matched": 1,
-        "status": "本次收录"
+        "matched": 0,
+        "status": "本次未检出"
       },
       {
         "handle": "AravSrinivas",
@@ -128,7 +128,7 @@
         "group": "行业与创业",
         "focus": "AI 搜索与产品创业",
         "url": "https://x.com/AravSrinivas",
-        "matched": 4,
+        "matched": 3,
         "status": "本次收录"
       },
       {
@@ -181,90 +181,10 @@
       }
     },
     {
-      "id": "aihot-ongnwepl5tzyjlsry6y9n60h7",
-      "title": "Sam Altman 分享 GPT-5.2 波浪模拟演示并附官方发布链接",
-      "brief": "Sam Altman 发推请大家看 GPT-5.2 的波浪模拟演示，并附上 OpenAI 官方发布页面链接 https://openai.com/index/introducing-gpt-5-2/。",
-      "summary": "Sam Altman 发推请大家看 GPT-5.2 的波浪模拟演示，并附上 OpenAI 官方发布页面链接 https://openai.com/index/introducing-gpt-5-2/。",
-      "category": "模型进展",
-      "topic": "AI 产品",
-      "priority": "normal",
-      "platform": "X",
-      "authorHandle": "sama",
-      "sourceGroup": "行业与创业",
-      "sourceName": "Sam Altman · @sama",
-      "feedName": "X：Sam Altman (@sama)",
-      "sourceUrl": "https://x.com/sama/status/2131570395572842785",
-      "aggregateUrl": "https://aihot.news/items/ongnwepl5tzyjlsry6y9n60h7",
-      "acquiredVia": "AIHot",
-      "publishedAt": "2026-12-12T02:02:39.000Z",
-      "timeBasis": "published",
-      "verification": "AIHOT 摘要 · 原文可查",
-      "visual": {
-        "entities": [
-          {
-            "name": "Sam Altman",
-            "asset": "/assets/identities/sama.jpg",
-            "assetSource": "https://x.com/sama",
-            "tone": "#e9e4dc"
-          },
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "模型进展",
-        "author": {
-          "name": "Sam Altman",
-          "asset": "/assets/identities/sama.jpg",
-          "assetSource": "https://x.com/sama",
-          "tone": "#e9e4dc"
-        }
-      }
-    },
-    {
-      "id": "aihot-f8v826s9eiuw1ixf75j3giadg",
-      "title": "OpenAI 发布 GPT-6.3 Astra",
-      "brief": "12 月 11 日 11:11，OpenAI 发布 GPT-6.3 Astra，当天恰逢 OpenAI 成立 11 周年。",
-      "summary": "12 月 11 日 11:11，OpenAI 发布 GPT-6.3 Astra，当天恰逢 OpenAI 成立 11 周年。",
-      "category": "模型进展",
-      "topic": "AI 产品",
-      "priority": "normal",
-      "platform": "X",
-      "authorHandle": "gdb",
-      "sourceGroup": "行业与创业",
-      "sourceName": "Greg Brockman · @gdb",
-      "feedName": "X：Greg Brockman (@gdb)",
-      "sourceUrl": "https://x.com/gdb/status/2131577438459383833",
-      "aggregateUrl": "https://aihot.news/items/f8v826s9eiuw1ixf75j3giadg",
-      "acquiredVia": "AIHot",
-      "publishedAt": "2026-12-12T02:30:38.000Z",
-      "timeBasis": "published",
-      "verification": "AIHOT 摘要 · 原文可查",
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "模型进展",
-        "author": {
-          "name": "Greg Brockman",
-          "asset": "/assets/identities/gdb.jpg",
-          "assetSource": "https://x.com/gdb",
-          "tone": "#e9e4dc"
-        }
-      }
-    },
-    {
-      "id": "aihot-kbz1gi6umjba845qpfzee1jiy",
-      "title": "Perplexity 上线 GPT-6.3 Astra",
-      "brief": "GPT-6.3 Astra 现已在 Perplexity 和 Computer 上线。",
-      "summary": "GPT-6.3 Astra 现已在 Perplexity 和 Computer 上线。",
+      "id": "aihot-bti1jxqhanfq9t38kb9e03zwy",
+      "title": "Perplexity Computer 自写技能文件再生成视频",
+      "brief": "我们让 Computer 复盘它做出多米诺视频的工作方式，写成一个技能文件，然后再做一次。",
+      "summary": "我们让 Computer 复盘它做出多米诺视频的工作方式，写成一个技能文件，然后再做一次。",
       "category": "产品动态",
       "topic": "AI 产品",
       "priority": "normal",
@@ -273,10 +193,10 @@
       "sourceGroup": "行业与创业",
       "sourceName": "Aravind Srinivas · @AravSrinivas",
       "feedName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
-      "sourceUrl": "https://x.com/AravSrinivas/status/2131847266097090683",
-      "aggregateUrl": "https://aihot.news/items/kbz1gi6umjba845qpfzee1jiy",
+      "sourceUrl": "https://x.com/AravSrinivas/status/2131920785006903591",
+      "aggregateUrl": "https://aihot.news/items/bti1jxqhanfq9t38kb9e03zwy",
       "acquiredVia": "AIHot",
-      "publishedAt": "2026-12-12T20:22:50.000Z",
+      "publishedAt": "2026-12-13T01:14:58.000Z",
       "timeBasis": "published",
       "verification": "AIHOT 摘要 · 原文可查",
       "visual": {
@@ -286,12 +206,6 @@
             "asset": "/assets/identities/perplexity_ai.jpg",
             "assetSource": "https://x.com/perplexity_ai",
             "tone": "#dcebea"
-          },
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
           }
         ],
         "caption": "产品动态",
@@ -345,37 +259,37 @@
     {
       "rank": 1,
       "id": "mz54uur4c8h4i2f5qi6j6zn5d",
-      "title": "OpenAI发布GPT-6.3 Astra，付费套餐用量提升3倍",
+      "title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
       "sourceName": "OpenAI 官网动态",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "aihotUrl": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
       "storyUrl": "https://aihot.news/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2",
-      "sourceCount": 13,
-      "participantCount": 83,
-      "latestAt": "2026-12-12T22:48:08.000Z",
+      "sourceCount": 14,
+      "participantCount": 85,
+      "latestAt": "2026-12-13T03:17:46.000Z",
       "expanded": true,
-      "latest": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
+      "latest": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
       "reports": [
+        {
+          "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+          "sourceName": "MarkTechPost（RSS）",
+          "sourceUrl": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+          "aihotUrl": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+          "publishedAt": "2026-12-13T03:17:46.000Z"
+        },
+        {
+          "title": "《黑神话：悟空》制作人冯骥评 GPT-6.3 Astra：真正的大冲击还远远没有开始",
+          "sourceName": "IT之家·人工智能",
+          "sourceUrl": "https://www.ithome.com/1/041/099.htm",
+          "aihotUrl": "https://aihot.news/items/omdd7n1xsp0qi35qgnikjyhml",
+          "publishedAt": "2026-12-13T02:03:52.253Z"
+        },
         {
           "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
           "sourceName": "X：Arena (@arena)",
           "sourceUrl": "https://x.com/arena/status/2131883829619290542",
           "aihotUrl": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
           "publishedAt": "2026-12-12T22:48:08.000Z"
-        },
-        {
-          "title": "GPT-6.3 Astra 速度已恢复",
-          "sourceName": "X：Tibo (@thsottiaux)",
-          "sourceUrl": "https://x.com/thsottiaux/status/2131869234397696476",
-          "aihotUrl": "https://aihot.news/items/j5ms8jugf5wvp3dsl76eiz7s0",
-          "publishedAt": "2026-12-12T21:50:08.000Z"
-        },
-        {
-          "title": "GPT-6.3 Astra 现已成真",
-          "sourceName": "X：Tibo (@thsottiaux)",
-          "sourceUrl": "https://x.com/thsottiaux/status/2131853249791828287",
-          "aihotUrl": "https://aihot.news/items/bgc8jxpuru5u8uov5du5rkgdm",
-          "publishedAt": "2026-12-12T20:46:37.000Z"
         }
       ],
       "related": [
@@ -407,46 +321,34 @@
     },
     {
       "rank": 2,
-      "id": "qyyrsr3luxlp9j6tgunrqtpph",
-      "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
-      "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
-      "sourceUrl": "https://x.com/OpenAIDevs/status/2131467777986945381",
-      "aihotUrl": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
-      "storyUrl": "https://aihot.news/story/3137e9e9-d273-43bc-989d-504a03c7abb7",
+      "id": "os0s391v220zpa3tcnvsdus23",
+      "title": "OpenAI称内部模型解决多个数学难题，结果待数学家验证",
+      "sourceName": "IT之家·人工智能",
+      "sourceUrl": "https://www.ithome.com/1/041/063.htm",
+      "aihotUrl": "https://aihot.news/items/os0s391v220zpa3tcnvsdus23",
+      "storyUrl": "https://aihot.news/story/306ee482-e54c-4938-b0b1-0506a87580d8",
       "sourceCount": 2,
-      "participantCount": 14,
-      "latestAt": "2026-12-11T23:50:05.000Z",
+      "participantCount": 13,
+      "latestAt": "2026-12-13T11:22:52.000Z",
       "expanded": true,
-      "latest": "GPT-6.3 Astra 自制发布视频",
+      "latest": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
       "reports": [
         {
-          "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
-          "sourceName": "Latent Space（RSS）",
-          "sourceUrl": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-          "aihotUrl": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
-          "publishedAt": "2026-12-12T04:30:34.000Z"
+          "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "sourceUrl": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "aihotUrl": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
+          "publishedAt": "2026-12-13T11:22:52.000Z"
         },
         {
-          "title": "GPT-6.3 Astra 自制发布视频",
-          "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
-          "sourceUrl": "https://x.com/OpenAIDevs/status/2131537032006762719",
-          "aihotUrl": "https://aihot.news/items/aa7m7i64ktx9gde0jc292mnl7",
-          "publishedAt": "2026-12-11T23:50:05.000Z"
-        },
-        {
-          "title": "GPT-6.3 Astra 生成沙盒游戏 Aftershock 上线 Spawn",
-          "sourceName": "X：indigo (@indigox)",
-          "sourceUrl": "https://x.com/indigox/status/2131501771940069657",
-          "aihotUrl": "https://aihot.news/items/ksstx15r15t8tnq4jp3owe8ob",
-          "publishedAt": "2026-12-11T21:29:58.000Z"
+          "title": "OpenAI 称内部模型解决多个数学难题，含黎曼猜想新证明",
+          "sourceName": "IT之家·人工智能",
+          "sourceUrl": "https://www.ithome.com/1/041/063.htm",
+          "aihotUrl": "https://aihot.news/items/os0s391v220zpa3tcnvsdus23",
+          "publishedAt": "2026-12-12T23:08:05.473Z"
         }
       ],
-      "related": [
-        {
-          "title": "OpenAI发布GPT-6.3 Astra，付费套餐用量提升3倍",
-          "storyUrl": "https://aihot.news/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2"
-        }
-      ],
+      "related": [],
       "visual": {
         "entities": [
           {
@@ -462,61 +364,40 @@
     },
     {
       "rank": 3,
-      "id": "fhsy0bk5ooeglrqtr6kjv0k43",
-      "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
-      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-      "sourceUrl": "https://x.com/rohanpaul_ai/status/2131446683146047812",
-      "aihotUrl": "https://aihot.news/items/fhsy0bk5ooeglrqtr6kjv0k43",
-      "storyUrl": "https://aihot.news/story/290719e6-e4be-43b9-a355-fff1e957bf5b",
-      "sourceCount": 2,
-      "participantCount": 10,
-      "latestAt": "2026-12-12T01:30:06.157Z",
+      "id": "ijrofyu8r934qmeocy5r371aq",
+      "title": "OpenAI 为 Codex 与 API 推出持久模式",
+      "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
+      "sourceUrl": "https://x.com/OpenAIDevs/status/2131467829304320247",
+      "aihotUrl": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
+      "storyUrl": "https://aihot.news/story/040b5471-9087-45d7-8935-02cf17058a48",
+      "sourceCount": 4,
+      "participantCount": 11,
+      "latestAt": "2026-12-13T00:22:09.130Z",
       "expanded": true,
-      "latest": "Anthropic 联合创始人向近 2000 万美国儿童赠股，价值约 24 亿美元",
+      "latest": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主推进多步骤任务",
       "reports": [
         {
-          "title": "Anthropic 联合创始人向近 2000 万美国儿童赠股，价值约 24 亿美元",
+          "title": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主推进多步骤任务",
           "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/040/821.htm",
-          "aihotUrl": "https://aihot.news/items/aevsa5eeonvyp0otea80pzokk",
-          "publishedAt": "2026-12-12T01:30:06.157Z"
+          "sourceUrl": "https://www.ithome.com/1/041/080.htm",
+          "aihotUrl": "https://aihot.news/items/yin9lofwzyflrlbgt1112k7ol",
+          "publishedAt": "2026-12-13T00:22:09.130Z"
         },
         {
-          "title": "Anthropic 联创夫妇向儿童赠股",
-          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-          "sourceUrl": "https://x.com/rohanpaul_ai/status/2131446683146047812",
-          "aihotUrl": "https://aihot.news/items/fhsy0bk5ooeglrqtr6kjv0k43",
-          "publishedAt": "2026-12-11T17:51:04.000Z"
+          "title": "OpenAI 详解 Codex Persistent Mode：让 GPT-6.3 Astra 无需反复提示持续工作",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "sourceUrl": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+          "aihotUrl": "https://aihot.news/items/zozttqegji1vmhbwoquwfu0ir",
+          "publishedAt": "2026-12-12T18:41:18.000Z"
+        },
+        {
+          "title": "GPT-6.3 Astra 推出 Persistent 模式",
+          "sourceName": "X：OpenAI (@OpenAI)",
+          "sourceUrl": "https://x.com/OpenAI/status/2131479151567843480",
+          "aihotUrl": "https://aihot.news/items/tsyd7it00da9yjojy4st5wfj2",
+          "publishedAt": "2026-12-11T20:00:05.000Z"
         }
       ],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "Anthropic",
-            "asset": "/assets/identities/anthropicai.jpg",
-            "assetSource": "https://x.com/AnthropicAI",
-            "tone": "#eddfd0"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 4,
-      "id": "xnm1wzk6fs79ltp092k6aykdn",
-      "title": "OpenAI 首款消费级硬件推迟至 2027 年",
-      "sourceName": "IT之家·人工智能",
-      "sourceUrl": "https://www.ithome.com/1/040/814.htm",
-      "aihotUrl": "https://aihot.news/items/xnm1wzk6fs79ltp092k6aykdn",
-      "storyUrl": "https://aihot.news/story/3a02418e-e2da-45d1-a321-70e4b5457bfb",
-      "sourceCount": 1,
-      "participantCount": 8,
-      "latestAt": "2026-12-12T00:55:32.753Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
       "related": [],
       "visual": {
         "entities": [
@@ -532,16 +413,44 @@
       }
     },
     {
+      "rank": 4,
+      "id": "t0i4rklhnfc5a76wn7tatqiwh",
+      "title": "MiniMax M Plan 订阅接入 DeepSeek Flash",
+      "sourceName": "公众号：MiniMax（稀宇科技）",
+      "sourceUrl": "https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw",
+      "aihotUrl": "https://aihot.news/items/t0i4rklhnfc5a76wn7tatqiwh",
+      "storyUrl": "https://aihot.news/story/3e5bd73f-696c-416f-a62a-3b81635c1b23",
+      "sourceCount": 2,
+      "participantCount": 6,
+      "latestAt": "2026-12-13T08:34:13.747Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "公众号：MiniMax（稀宇科技）",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
       "rank": 5,
-      "id": "os0s391v220zpa3tcnvsdus23",
-      "title": "OpenAI 称内部模型解决多个数学难题",
-      "sourceName": "IT之家·人工智能",
-      "sourceUrl": "https://www.ithome.com/1/041/063.htm",
-      "aihotUrl": "https://aihot.news/items/os0s391v220zpa3tcnvsdus23",
-      "storyUrl": "https://aihot.news/story/306ee482-e54c-4938-b0b1-0506a87580d8",
-      "sourceCount": 1,
-      "participantCount": 5,
-      "latestAt": "2026-12-12T23:08:05.473Z",
+      "id": "qyyrsr3luxlp9j6tgunrqtpph",
+      "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+      "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
+      "sourceUrl": "https://x.com/OpenAIDevs/status/2131467777986945381",
+      "aihotUrl": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
+      "storyUrl": "https://aihot.news/story/3137e9e9-d273-43bc-989d-504a03c7abb7",
+      "sourceCount": 2,
+      "participantCount": 14,
+      "latestAt": "2026-12-11T23:50:05.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -561,15 +470,99 @@
     },
     {
       "rank": 6,
-      "id": "vpopkx98s6mpp9coxhi7hhvh2",
-      "title": "METR评审后，Anthropic上调AI研发自动化风险评级",
-      "sourceName": "The Decoder：AI News（RSS）",
-      "sourceUrl": "https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/",
-      "aihotUrl": "https://aihot.news/items/vpopkx98s6mpp9coxhi7hhvh2",
-      "storyUrl": "https://aihot.news/story/3aabd081-71a3-4091-8bdb-36fef02d65b1",
+      "id": "b4tm38z105x2rlwewtwc04k2s",
+      "title": "OpenAI 首款消费级硬件推迟至 2027 年",
+      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+      "sourceUrl": "https://x.com/rohanpaul_ai/status/2131917024003530799",
+      "aihotUrl": "https://aihot.news/items/b4tm38z105x2rlwewtwc04k2s",
+      "storyUrl": "https://aihot.news/story/3a02418e-e2da-45d1-a321-70e4b5457bfb",
+      "sourceCount": 2,
+      "participantCount": 10,
+      "latestAt": "2026-12-13T01:00:02.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 7,
+      "id": "yxz80o5pk64168tswuvhie2uy",
+      "title": "傅盛分享用GPT-6.3做网页版王者荣耀体验",
+      "sourceName": "IT之家·人工智能",
+      "sourceUrl": "https://www.ithome.com/1/041/165.htm",
+      "aihotUrl": "https://aihot.news/items/yxz80o5pk64168tswuvhie2uy",
+      "storyUrl": "https://aihot.news/story/a37c0d97-d948-4a59-a117-8f75b3d38c7b",
+      "sourceCount": 1,
+      "participantCount": 6,
+      "latestAt": "2026-12-13T07:06:11.360Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 8,
+      "id": "tjukcpsv6j7yvmdeggqszfife",
+      "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
+      "sourceName": "OpenAI 官网动态",
+      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "aihotUrl": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
+      "storyUrl": "https://aihot.news/story/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7",
       "sourceCount": 3,
-      "participantCount": 14,
-      "latestAt": "2026-12-11T12:29:30.000Z",
+      "participantCount": 7,
+      "latestAt": "2026-12-12T17:24:57.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 9,
+      "id": "fhsy0bk5ooeglrqtr6kjv0k43",
+      "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
+      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+      "sourceUrl": "https://x.com/rohanpaul_ai/status/2131446683146047812",
+      "aihotUrl": "https://aihot.news/items/fhsy0bk5ooeglrqtr6kjv0k43",
+      "storyUrl": "https://aihot.news/story/290719e6-e4be-43b9-a355-fff1e957bf5b",
+      "sourceCount": 2,
+      "participantCount": 10,
+      "latestAt": "2026-12-12T01:30:06.157Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -588,7 +581,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 10,
       "id": "ba11d27bcgmgsm9xksm1x4zhm",
       "title": "OpenAI 第四季度营收未达内部目标",
       "sourceName": "The Decoder：AI News（RSS）",
@@ -609,90 +602,6 @@
             "asset": "/assets/identities/openai.jpg",
             "assetSource": "https://x.com/OpenAI",
             "tone": "#e6eeea"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 8,
-      "id": "y7nk77dxae51qwi826gpmvbho",
-      "title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
-      "sourceName": "Thinking Machines Lab：News（网页）",
-      "sourceUrl": "https://thinkingmachines.ai/news/inkling-2-mini/",
-      "aihotUrl": "https://aihot.news/items/y7nk77dxae51qwi826gpmvbho",
-      "storyUrl": "https://aihot.news/story/0cf0f02a-0464-43db-b253-ed1878937b74",
-      "sourceCount": 2,
-      "participantCount": 8,
-      "latestAt": "2026-12-12T00:56:45.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "Thinking Machines Lab：News（网页）",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 9,
-      "id": "ijrofyu8r934qmeocy5r371aq",
-      "title": "OpenAI 为 Codex 与 API 推出持久模式",
-      "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
-      "sourceUrl": "https://x.com/OpenAIDevs/status/2131467829304320247",
-      "aihotUrl": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
-      "storyUrl": "https://aihot.news/story/040b5471-9087-45d7-8935-02cf17058a48",
-      "sourceCount": 3,
-      "participantCount": 7,
-      "latestAt": "2026-12-12T18:41:18.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 10,
-      "id": "ht896by1l0tsgi5wc3x6xniwn",
-      "title": "软件正变得可弃，品味成护城河",
-      "sourceName": "X：Greg Brockman (@gdb)",
-      "sourceUrl": "https://x.com/gdb/status/2131686169880809662",
-      "aihotUrl": "https://aihot.news/items/ht896by1l0tsgi5wc3x6xniwn",
-      "storyUrl": "https://aihot.news/story/5f995a42-c6ff-438f-95b3-b3a92f9c7f94",
-      "sourceCount": 1,
-      "participantCount": 5,
-      "latestAt": "2026-12-12T09:42:42.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "X：Greg Brockman (@gdb)",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
           }
         ],
         "caption": "热点",

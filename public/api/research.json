@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-13T00:37:38.234Z",
-      "lastSuccessAt": "2026-12-13T00:37:38.234Z",
-      "nextCheckAt": 1797125858234,
+      "checkedAt": "2026-12-13T13:55:15.058Z",
+      "lastSuccessAt": "2026-12-13T13:55:15.058Z",
+      "nextCheckAt": 1797173715058,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-13T00:37:38.235Z",
-      "lastSuccessAt": "2026-12-13T00:37:38.235Z",
-      "nextCheckAt": 1797125858235,
+      "checkedAt": "2026-12-13T13:55:15.059Z",
+      "lastSuccessAt": "2026-12-13T13:55:15.059Z",
+      "nextCheckAt": 1797173715059,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-13T00:37:38.236Z",
-      "lastSuccessAt": "2026-12-13T00:37:38.236Z",
-      "nextCheckAt": 1797125858236,
+      "checkedAt": "2026-12-13T13:55:15.060Z",
+      "lastSuccessAt": "2026-12-13T13:55:15.060Z",
+      "nextCheckAt": 1797173715060,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,10 +68,10 @@
     },
     {
       "id": "n8n",
+      "checkedAt": "2026-12-13T13:55:15.162Z",
+      "lastSuccessAt": "2026-12-13T13:55:15.162Z",
+      "nextCheckAt": 1797173715162,
       "status": "ok",
-      "nextCheckAt": 1797125858476,
-      "checkedAt": "2026-12-13T00:37:38.476Z",
-      "lastSuccessAt": "2026-12-13T00:37:38.476Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,7 +90,7 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1797125858234,
+  "nextCheckAt": 1797173715058,
   "refreshing": false,
   "items": [
     {
@@ -215,6 +215,46 @@
       "priority": "important"
     },
     {
+      "id": "ph:https://www.producthunt.com/products/free-ai-mastering",
+      "title": "Free AI Mastering",
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "publishedAt": "2026-12-12T06:51:14.000Z",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/free-ai-mastering",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "AI mastering that runs in your browser – no upload to master",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
       "id": "sspai:https://sspai.com/post/120297",
       "title": "2026 全球主流 AI 大模型实测盘点",
       "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？",
@@ -255,24 +295,23 @@
       "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/openai",
-      "title": "GPT-6.3 Astra",
-      "summary": "OpenAI's new flagship that sees, hears and works for hours",
-      "publishedAt": "2026-12-11T21:25:35.000Z",
-      "url": "https://www.producthunt.com/products/openai",
+      "id": "ph:https://www.producthunt.com/products/docsalot-2",
+      "title": "DocsAlot Support Widget",
+      "summary": "AI support answers from your docs, right on your website",
+      "publishedAt": "2026-12-11T22:23:47.000Z",
+      "url": "https://www.producthunt.com/products/docsalot-2",
       "linkKind": "original",
       "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
+        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
         "entities": [
           {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
           }
         ],
         "caption": "新品与竞品",
@@ -284,11 +323,11 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/openai",
+      "sourceUrl": "https://www.producthunt.com/products/docsalot-2",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "OpenAI's new flagship that sees, hears and works for hours",
+      "brief": "AI support answers from your docs, right on your website",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -336,15 +375,15 @@
       "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/roma-2",
-      "title": "Roma",
-      "summary": "The to-do list for your AI agents",
-      "publishedAt": "2026-12-11T15:47:27.000Z",
-      "url": "https://www.producthunt.com/products/roma-2",
+      "id": "ph:https://www.producthunt.com/products/aucert",
+      "title": "Aucert",
+      "summary": "AI experts that test your mobile app on every build",
+      "publishedAt": "2026-12-11T17:21:37.000Z",
+      "url": "https://www.producthunt.com/products/aucert",
       "linkKind": "original",
       "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
@@ -364,51 +403,11 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/roma-2",
+      "sourceUrl": "https://www.producthunt.com/products/aucert",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "The to-do list for your AI agents",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/soloriff",
-      "title": "SoloRiff",
-      "summary": "Proactive AI sales agent finds leads, runs demos, wins deals",
-      "publishedAt": "2026-12-11T15:43:21.000Z",
-      "url": "https://www.producthunt.com/products/soloriff",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/soloriff",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "Proactive AI sales agent finds leads, runs demos, wins deals",
+      "brief": "AI experts that test your mobile app on every build",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
