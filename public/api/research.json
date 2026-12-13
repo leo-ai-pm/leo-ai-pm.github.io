@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-12T08:48:04.145Z",
-      "lastSuccessAt": "2026-12-12T08:48:04.145Z",
-      "nextCheckAt": 1797068884145,
+      "checkedAt": "2026-12-13T00:37:38.234Z",
+      "lastSuccessAt": "2026-12-13T00:37:38.234Z",
+      "nextCheckAt": 1797125858234,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-12T08:48:04.146Z",
-      "lastSuccessAt": "2026-12-12T08:48:04.146Z",
-      "nextCheckAt": 1797068884146,
+      "checkedAt": "2026-12-13T00:37:38.235Z",
+      "lastSuccessAt": "2026-12-13T00:37:38.235Z",
+      "nextCheckAt": 1797125858235,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-12T08:48:04.147Z",
-      "lastSuccessAt": "2026-12-12T08:48:04.147Z",
-      "nextCheckAt": 1797068884147,
+      "checkedAt": "2026-12-13T00:37:38.236Z",
+      "lastSuccessAt": "2026-12-13T00:37:38.236Z",
+      "nextCheckAt": 1797125858236,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,10 +68,10 @@
     },
     {
       "id": "n8n",
-      "checkedAt": "2026-12-12T08:48:04.437Z",
-      "lastSuccessAt": "2026-12-12T08:48:04.437Z",
-      "nextCheckAt": 1797068884437,
       "status": "ok",
+      "nextCheckAt": 1797125858476,
+      "checkedAt": "2026-12-13T00:37:38.476Z",
+      "lastSuccessAt": "2026-12-13T00:37:38.476Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,9 +90,49 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1797068884145,
+  "nextCheckAt": 1797125858234,
   "refreshing": false,
   "items": [
+    {
+      "id": "woshipm:https://www.woshipm.com/chuangye/6509460.html",
+      "title": "前飞书 CMO 离职创业，做了一颗定价365美元的 AI 占卜水晶球",
+      "summary": "一颗放在床头的 AI 水晶球卖 365 美元，第二年还要再付 99 美元。前飞书 CMO 孙峰与两位联合创始人做成 Ora-Orb，用它抽塔罗、解梦、聊烦恼，今年已累计完成数千万元融资。 今天分享的产品很有趣：Ora-Orb，https://www.roleneo.com/。 Ora-Orb 是一颗可以放在床头或者书桌上的 AI 水晶球，旁边坐着一个闭着眼睛的银发小精灵。 用户可以通过语音和它交流，让它抽取塔罗牌、解读梦境，也可以和它聊",
+      "publishedAt": "2026-12-12T09:35:10.000Z",
+      "url": "https://www.woshipm.com/chuangye/6509460.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "文中的经验适合什么规模和阶段的团队？",
+        "method": "从原文选出一条明确做法，用你的一项工作验证前提和代价，再找一个不适用的场景。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/chuangye/6509460.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "一颗放在床头的 AI 水晶球卖 365 美元，第二年还要再付 99 美元。前飞书 CMO 孙峰与两位联合创始人做成 Ora-Orb，用它抽塔罗、解梦、聊烦恼，今年已累计完成数千万元融资。 今天分享的产品很有趣：Ora-Orb，https://www.roleneo.com/。 Ora-Orb 是一颗可以放在床头或者书桌上的 AI 水晶球，旁边坐着一个闭着眼睛的银发小精灵。 用户可以通过语音和它交流，让它抽取塔罗牌、解读梦境，也可以和它聊",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "lead"
+    },
     {
       "id": "woshipm:https://www.woshipm.com/ai/6509439.html",
       "title": "实测 Hyper3D 智能绑骨和低模生成，普通人手搓3D世界的门槛又被砸低了一截",
@@ -131,7 +171,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "lead"
+      "priority": "important"
     },
     {
       "id": "woshipm:https://www.woshipm.com/ai/6509546.html",
@@ -168,46 +208,6 @@
       "category": "产品拆解",
       "platform": "中文产品社区",
       "brief": "GPT-6.3 Astra 上线当天，作者用它把一段网球视频复原成三维球路，做出能切换机位、还能单独给第 7 拍上色的播放器。模型支持原生音视频理解，ChatGPT 桌面端开了持续模式能连干几小时，API 每百万 token 输入 8 美元、输出 40 美元。 今天一觉起来，看到 OpenAI 发布了 GPT-6.3 Astra，效果相当炸裂 比如这个，给它放一段网球的视频，它就能给你复原出整个的球路图 在这个过程中，GPT-6.3 利",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6509419.html",
-      "title": "花了6000块，实测热门AI视频模型，到底哪家强？（附提示词）",
-      "summary": "同样的提示词、同一批参考图，作者在 LibTV 烧掉 15 万积分、花了差不多 6000 块，把 Seedance 2.5、HappyWan、MAGI-2 与可灵 4.0 拉到同一套场景里单轮直出，结论是选型要看预算和镜头类型，不是看榜单。 12月份，AI视频圈是真的「众神降临」，感觉跟过年了一样，新秀 MAGI-2 、黑马 HappyWan先后发布，整个生态真的是繁荣（juan）！ MAGI-2 之后还会开源，喜提好评如潮的口碑，而",
-      "publishedAt": "2026-12-12T07:52:00.000Z",
-      "url": "https://www.woshipm.com/ai/6509419.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
-        "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6509419.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "同样的提示词、同一批参考图，作者在 LibTV 烧掉 15 万积分、花了差不多 6000 块，把 Seedance 2.5、HappyWan、MAGI-2 与可灵 4.0 拉到同一套场景里单轮直出，结论是选型要看预算和镜头类型，不是看榜单。 12月份，AI视频圈是真的「众神降临」，感觉跟过年了一样，新秀 MAGI-2 、黑马 HappyWan先后发布，整个生态真的是繁荣（juan）！ MAGI-2 之后还会开源，喜提好评如潮的口碑，而",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -376,15 +376,15 @@
       "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/proton-2",
-      "title": "Lumo Code",
-      "summary": "Private AI coding for your terminal",
-      "publishedAt": "2026-12-11T07:10:11.000Z",
-      "url": "https://www.producthunt.com/products/proton-2",
+      "id": "ph:https://www.producthunt.com/products/soloriff",
+      "title": "SoloRiff",
+      "summary": "Proactive AI sales agent finds leads, runs demos, wins deals",
+      "publishedAt": "2026-12-11T15:43:21.000Z",
+      "url": "https://www.producthunt.com/products/soloriff",
       "linkKind": "original",
       "opportunity": {
-        "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
-        "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
@@ -404,11 +404,11 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/proton-2",
+      "sourceUrl": "https://www.producthunt.com/products/soloriff",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "Private AI coding for your terminal",
+      "brief": "Proactive AI sales agent finds leads, runs demos, wins deals",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
