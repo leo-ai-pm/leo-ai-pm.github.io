@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-14T04:56:48.709Z",
-      "lastSuccessAt": "2026-12-14T04:56:48.709Z",
-      "nextCheckAt": 1797227808709,
+      "checkedAt": "2026-12-14T22:16:25.470Z",
+      "lastSuccessAt": "2026-12-14T22:16:25.470Z",
+      "nextCheckAt": 1797290185470,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-14T04:56:48.710Z",
-      "lastSuccessAt": "2026-12-14T04:56:48.710Z",
-      "nextCheckAt": 1797227808710,
+      "checkedAt": "2026-12-14T22:16:25.471Z",
+      "lastSuccessAt": "2026-12-14T22:16:25.471Z",
+      "nextCheckAt": 1797290185471,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-14T04:56:48.711Z",
-      "lastSuccessAt": "2026-12-14T04:56:48.711Z",
-      "nextCheckAt": 1797227808711,
+      "checkedAt": "2026-12-14T22:16:25.471Z",
+      "lastSuccessAt": "2026-12-14T22:16:25.471Z",
+      "nextCheckAt": 1797290185471,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,9 +68,9 @@
     },
     {
       "id": "n8n",
-      "checkedAt": "2026-12-14T04:56:48.886Z",
-      "lastSuccessAt": "2026-12-14T04:56:48.886Z",
-      "nextCheckAt": 1797227808886,
+      "checkedAt": "2026-12-14T22:16:25.579Z",
+      "lastSuccessAt": "2026-12-14T22:16:25.579Z",
+      "nextCheckAt": 1797290185579,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -90,56 +90,55 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1797227808709,
+  "nextCheckAt": 1797290185470,
   "refreshing": false,
   "items": [
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6509902.html",
-      "title": "GPT-6.3 Astra实测：复杂任务终结效率大大增强",
-      "summary": "额度提到上一代三倍、API 响应快 25%，价格没变：输入每百万 token 8 美元。实测里它能把手绘 3D 模型转成 2D 工程图、为 LPDDR4 设计八层电路板，也能靠击球声和画面重建网球三维轨迹，但流程闭环处仍会失手。 衡量一代模型有没有进步，已经不能只看它能不能回答一个难题。更接近真实工作的标准是：任务交给它之后，它能否读懂上下文、持续推进、发现问题，再把一个可以运行或可以审阅的结果交回来。 GPT-6.3 Astra 的更",
-      "publishedAt": "2026-12-14T03:04:11.000Z",
-      "url": "https://www.woshipm.com/ai/6509902.html",
+      "id": "n8n:https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/",
+      "title": "Production AI Playbook: Extending AI Agent capabilities in workflows",
+      "summary": "An agent with no tools can reason but not act. This post covers how to connect agents to the tools, APIs, models, and services in your stack, and how to stay in control as you do, with five hands-on n8n exercises.",
+      "publishedAt": "2026-12-14T15:51:11.000Z",
+      "url": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/",
       "linkKind": "original",
       "opportunity": {
-        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
-        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
         "entities": [
           {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
+            "name": "n8n Blog",
+            "asset": "/assets/identities/n8n.png",
+            "tone": "#f2e0df"
           }
         ],
-        "caption": "产品拆解",
+        "caption": "工作流与实践",
         "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
+          "name": "n8n Blog",
+          "asset": "/assets/identities/n8n.png",
+          "tone": "#f2e0df"
         }
       },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6509902.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "额度提到上一代三倍、API 响应快 25%，价格没变：输入每百万 token 8 美元。实测里它能把手绘 3D 模型转成 2D 工程图、为 LPDDR4 设计八层电路板，也能靠击球声和画面重建网球三维轨迹，但流程闭环处仍会失手。 衡量一代模型有没有进步，已经不能只看它能不能回答一个难题。更接近真实工作的标准是：任务交给它之后，它能否读懂上下文、持续推进、发现问题，再把一个可以运行或可以审阅的结果交回来。 GPT-6.3 Astra 的更",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "researchId": "n8n",
+      "sourceName": "n8n Blog",
+      "sourceUrl": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "英文官方博客",
+      "brief": "An agent with no tools can reason but not act. This post covers how to connect agents to the tools, APIs, models, and services in your stack, and how to stay in control as you do, with five hands-on n8n exercises.",
+      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
+      "aggregateUrl": "https://blog.n8n.io/rss/",
       "priority": "lead"
     },
     {
-      "id": "woshipm:https://www.woshipm.com/evaluating/6509878.html",
-      "title": "实测GPT-6.3，3D建模、做视频和写代码强到离谱，但写作和幻觉依然拉胯",
-      "summary": "GPT-6.3 Astra 上手三天，被拿去建 3D 模型、写小游戏、剪两条视频：14.4 万个面的机器人 19 分钟出稿，写代码、渲染和测试都能自己验收，可一到写作就露怯，幻觉率还是全场最高。 周末在Codex里切模型的时候，突然发现GPT上了新模型GPT-6.3 Astra。玩了一个早上，发现提升有点大啊，大概就是下面这张图的感觉。 群里不少人催更，让我实测评价下这个模型到底怎么样。我周末连着玩了两天，拿它建了3D模型，做了个小游戏",
-      "publishedAt": "2026-12-14T02:57:12.000Z",
-      "url": "https://www.woshipm.com/evaluating/6509878.html",
+      "id": "woshipm:https://www.woshipm.com/ai/6510204.html",
+      "title": "GPT-6.3 Astra深度评测：从抽象推理到三维创作，模型开始自己检查作品",
+      "summary": "这轮 GPT-6.3 Astra 的看点不是跑分，而是它能把感知、推理和执行放进同一个任务：先理解图像和视频里的事件，再写程序做出三维场景，跑完之后自己检查效果继续改。 这一轮 GPT-6.3 Astra 最有意思的地方，不是又多了几个跑分，而是模型开始把感知、推理和执行放进同一个任务里。它可以先理解图像、声音和视频里的事件，再写程序把分析结果做成网页、三维场景或交互式回放，并根据运行后的效果继续调整。 这会改变评测模型的方式。只问它能",
+      "publishedAt": "2026-12-14T09:30:04.000Z",
+      "url": "https://www.woshipm.com/ai/6510204.html",
       "linkKind": "original",
       "opportunity": {
         "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
@@ -164,11 +163,11 @@
       },
       "researchId": "woshipm",
       "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/evaluating/6509878.html",
+      "sourceUrl": "https://www.woshipm.com/ai/6510204.html",
       "sourceGroup": "产品拆解",
       "category": "产品拆解",
       "platform": "中文产品社区",
-      "brief": "GPT-6.3 Astra 上手三天，被拿去建 3D 模型、写小游戏、剪两条视频：14.4 万个面的机器人 19 分钟出稿，写代码、渲染和测试都能自己验收，可一到写作就露怯，幻觉率还是全场最高。 周末在Codex里切模型的时候，突然发现GPT上了新模型GPT-6.3 Astra。玩了一个早上，发现提升有点大啊，大概就是下面这张图的感觉。 群里不少人催更，让我实测评价下这个模型到底怎么样。我周末连着玩了两天，拿它建了3D模型，做了个小游戏",
+      "brief": "这轮 GPT-6.3 Astra 的看点不是跑分，而是它能把感知、推理和执行放进同一个任务：先理解图像和视频里的事件，再写程序做出三维场景，跑完之后自己检查效果继续改。 这一轮 GPT-6.3 Astra 最有意思的地方，不是又多了几个跑分，而是模型开始把感知、推理和执行放进同一个任务里。它可以先理解图像、声音和视频里的事件，再写程序把分析结果做成网页、三维场景或交互式回放，并根据运行后的效果继续调整。 这会改变评测模型的方式。只问它能",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -176,15 +175,55 @@
       "priority": "important"
     },
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6509888.html",
-      "title": "Buddy学院上线，WorkBuddy唯一官方Agent学习平台",
-      "summary": "WorkBuddy 官方学院上线，323 个学习资源分成课程、实践、解决方案三层：入门第一课 16 章 120 节，实践课跟着真实岗位任务做，解决方案细到「滞销 SKU 分级诊断」，四门认证课全部免费。 近日，WorkBuddy的官方学院上线了，叫做 Buddy 学院。 这是WorkBuddy 的官方 AI 办公和 Agent 学习中心。 从系统课程到实践教程，帮你把 AI 真正用进每天的工作里。 WorkBuddy 学院全部学习资源，",
-      "publishedAt": "2026-12-14T02:44:19.000Z",
-      "url": "https://www.woshipm.com/ai/6509888.html",
+      "id": "n8n:https://blog.n8n.io/agent-channels/",
+      "title": "New channels for n8n Agents: Microsoft Teams, WhatsApp (Business Platform), and your own apps",
+      "summary": "Your n8n Agents (in preview) can now reach more of the places your colleagues and customers already are. We've added three channels: Microsoft Teams for work chat, WhatsApp for customers, and the API channel for your own",
+      "publishedAt": "2026-12-14T09:27:59.000Z",
+      "url": "https://blog.n8n.io/agent-channels/",
       "linkKind": "original",
       "opportunity": {
-        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
-        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "n8n Blog",
+            "asset": "/assets/identities/n8n.png",
+            "tone": "#f2e0df"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "n8n Blog",
+          "asset": "/assets/identities/n8n.png",
+          "tone": "#f2e0df"
+        }
+      },
+      "researchId": "n8n",
+      "sourceName": "n8n Blog",
+      "sourceUrl": "https://blog.n8n.io/agent-channels/",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "英文官方博客",
+      "brief": "Your n8n Agents (in preview) can now reach more of the places your colleagues and customers already are. We've added three channels: Microsoft Teams for work chat, WhatsApp for customers, and the API channel for your own",
+      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://blog.n8n.io/rss/",
+      "priority": "important"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6510186.html",
+      "title": "千问办公上线「应用」与开放平台：当软件边界消融，阿里想建一个企业级 Agent OS",
+      "summary": "千问办公上线「应用」功能，首批接入 20 余款第三方 SaaS，同一天开放平台放出 Skill、Connector、专家套件与 Agent SDK。阿里想解决的是通用 Agent 卡在业务上下文之外的问题。 12 月 14 日，千问办公在客户端上线了「应用」功能，首批接入 20 余款第三方 SaaS 软件，覆盖电商、设计、法律、金融和销售等领域。同一天，千问办公生态开放平台（open.qwenwork.cn）正式上线，面向企业、生态伙伴",
+      "publishedAt": "2026-12-14T08:14:13.000Z",
+      "url": "https://www.woshipm.com/ai/6510186.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
+        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
@@ -204,27 +243,67 @@
       },
       "researchId": "woshipm",
       "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6509888.html",
+      "sourceUrl": "https://www.woshipm.com/ai/6510186.html",
       "sourceGroup": "产品拆解",
       "category": "产品拆解",
       "platform": "中文产品社区",
-      "brief": "WorkBuddy 官方学院上线，323 个学习资源分成课程、实践、解决方案三层：入门第一课 16 章 120 节，实践课跟着真实岗位任务做，解决方案细到「滞销 SKU 分级诊断」，四门认证课全部免费。 近日，WorkBuddy的官方学院上线了，叫做 Buddy 学院。 这是WorkBuddy 的官方 AI 办公和 Agent 学习中心。 从系统课程到实践教程，帮你把 AI 真正用进每天的工作里。 WorkBuddy 学院全部学习资源，",
+      "brief": "千问办公上线「应用」功能，首批接入 20 余款第三方 SaaS，同一天开放平台放出 Skill、Connector、专家套件与 Agent SDK。阿里想解决的是通用 Agent 卡在业务上下文之外的问题。 12 月 14 日，千问办公在客户端上线了「应用」功能，首批接入 20 余款第三方 SaaS 软件，覆盖电商、设计、法律、金融和销售等领域。同一天，千问办公生态开放平台（open.qwenwork.cn）正式上线，面向企业、生态伙伴",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
+      "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/free-ai-mastering",
-      "title": "Free AI Mastering",
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "publishedAt": "2026-12-12T06:51:14.000Z",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "id": "woshipm:https://www.woshipm.com/ai/6510166.html",
+      "title": "刚刚，TRAE悄悄上线Agent Team，多Agent进入2.0时代！",
+      "summary": "TRAE 悄悄上线 Agent Team，把产品、设计、研发、测试拆成可配置的智能体团队，再把执行步骤串成可复用的 Agent Flow。作者用它跑了四个案例，体感是分工越清楚，返工越少。 我发现最近 ADE（Agentic Development Environment，智能体开发环境）非常火，身边挺多朋友都在聊。 简单理解，就是把 Claude Code、Codex、Antigravity 这些本地 Agent 工具丢进同一个工作台",
+      "publishedAt": "2026-12-14T08:12:15.000Z",
+      "url": "https://www.woshipm.com/ai/6510166.html",
       "linkKind": "original",
       "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
+        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
+        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6510166.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "TRAE 悄悄上线 Agent Team，把产品、设计、研发、测试拆成可配置的智能体团队，再把执行步骤串成可复用的 Agent Flow。作者用它跑了四个案例，体感是分工越清楚，返工越少。 我发现最近 ADE（Agentic Development Environment，智能体开发环境）非常火，身边挺多朋友都在聊。 简单理解，就是把 Claude Code、Codex、Antigravity 这些本地 Agent 工具丢进同一个工作台",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/enio",
+      "title": "Enio",
+      "summary": "A local AI agent that does things on your computer",
+      "publishedAt": "2026-12-14T02:34:25.000Z",
+      "url": "https://www.producthunt.com/products/enio",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
@@ -244,11 +323,92 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/free-ai-mastering",
+      "sourceUrl": "https://www.producthunt.com/products/enio",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "AI mastering that runs in your browser – no upload to master",
+      "brief": "A local AI agent that does things on your computer",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/searchlight-3",
+      "title": "Searchlight",
+      "summary": "Search Mac apps, files and your Codex and Claude threads",
+      "publishedAt": "2026-12-13T22:03:18.000Z",
+      "url": "https://www.producthunt.com/products/searchlight-3",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
+        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/searchlight-3",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "Search Mac apps, files and your Codex and Claude threads",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/google-antigravity",
+      "title": "Google Antigravity v2.39.0",
+      "summary": "Fork conversations and bring your own Gemini API key",
+      "publishedAt": "2026-12-13T16:30:02.000Z",
+      "url": "https://www.producthunt.com/products/google-antigravity",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
+        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Google DeepMind",
+            "asset": "/assets/identities/googledeepmind.jpg",
+            "assetSource": "https://x.com/GoogleDeepMind",
+            "tone": "#e4eaf4"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/google-antigravity",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "Fork conversations and bring your own Gemini API key",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -293,87 +453,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://sspai.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/docsalot-2",
-      "title": "DocsAlot Support Widget",
-      "summary": "AI support answers from your docs, right on your website",
-      "publishedAt": "2026-12-11T22:23:47.000Z",
-      "url": "https://www.producthunt.com/products/docsalot-2",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/docsalot-2",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "AI support answers from your docs, right on your website",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/openai",
-      "title": "GPT-6.3 Astra",
-      "summary": "OpenAI's new flagship that sees, hears and works for hours",
-      "publishedAt": "2026-12-11T21:25:35.000Z",
-      "url": "https://www.producthunt.com/products/openai",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/openai",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "OpenAI's new flagship that sees, hears and works for hours",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
       "priority": "normal"
     },
     {
@@ -454,86 +533,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://sspai.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/",
-      "title": "Build vs. Buy: An AI Agent Infrastructure Decision Guide",
-      "summary": "Building versus buying AI agent infrastructure is rarely an all-or-nothing choice. See where a platform helps and where custom code earns its keep.",
-      "publishedAt": "2026-12-10T16:42:08.000Z",
-      "url": "https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "n8n Blog",
-          "asset": "/assets/identities/n8n.png",
-          "tone": "#f2e0df"
-        }
-      },
-      "researchId": "n8n",
-      "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "英文官方博客",
-      "brief": "Building versus buying AI agent infrastructure is rarely an all-or-nothing choice. See where a platform helps and where custom code earns its keep.",
-      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/",
-      "title": "The key in the screenshot: one pasted credential, one very long week",
-      "summary": "External secrets let you keep credentials in a vault and have n8n pull them in when a workflow runs, instead of storing the values inside n8n. This post starts with one leaked key, then adds three fixes, one layer at a t",
-      "publishedAt": "2026-12-09T20:22:34.000Z",
-      "url": "https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "n8n Blog",
-          "asset": "/assets/identities/n8n.png",
-          "tone": "#f2e0df"
-        }
-      },
-      "researchId": "n8n",
-      "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "英文官方博客",
-      "brief": "External secrets let you keep credentials in a vault and have n8n pull them in when a workflow runs, instead of storing the values inside n8n. This post starts with one leaked key, then adds three fixes, one layer at a t",
-      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://blog.n8n.io/rss/",
       "priority": "normal"
     }
   ],
