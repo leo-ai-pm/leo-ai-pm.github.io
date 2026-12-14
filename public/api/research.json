@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-13T13:55:15.058Z",
-      "lastSuccessAt": "2026-12-13T13:55:15.058Z",
-      "nextCheckAt": 1797173715058,
+      "checkedAt": "2026-12-14T04:56:48.709Z",
+      "lastSuccessAt": "2026-12-14T04:56:48.709Z",
+      "nextCheckAt": 1797227808709,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-13T13:55:15.059Z",
-      "lastSuccessAt": "2026-12-13T13:55:15.059Z",
-      "nextCheckAt": 1797173715059,
+      "checkedAt": "2026-12-14T04:56:48.710Z",
+      "lastSuccessAt": "2026-12-14T04:56:48.710Z",
+      "nextCheckAt": 1797227808710,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-13T13:55:15.060Z",
-      "lastSuccessAt": "2026-12-13T13:55:15.060Z",
-      "nextCheckAt": 1797173715060,
+      "checkedAt": "2026-12-14T04:56:48.711Z",
+      "lastSuccessAt": "2026-12-14T04:56:48.711Z",
+      "nextCheckAt": 1797227808711,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,9 +68,9 @@
     },
     {
       "id": "n8n",
-      "checkedAt": "2026-12-13T13:55:15.162Z",
-      "lastSuccessAt": "2026-12-13T13:55:15.162Z",
-      "nextCheckAt": 1797173715162,
+      "checkedAt": "2026-12-14T04:56:48.886Z",
+      "lastSuccessAt": "2026-12-14T04:56:48.886Z",
+      "nextCheckAt": 1797227808886,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -90,27 +90,28 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1797173715058,
+  "nextCheckAt": 1797227808709,
   "refreshing": false,
   "items": [
     {
-      "id": "woshipm:https://www.woshipm.com/chuangye/6509460.html",
-      "title": "前飞书 CMO 离职创业，做了一颗定价365美元的 AI 占卜水晶球",
-      "summary": "一颗放在床头的 AI 水晶球卖 365 美元，第二年还要再付 99 美元。前飞书 CMO 孙峰与两位联合创始人做成 Ora-Orb，用它抽塔罗、解梦、聊烦恼，今年已累计完成数千万元融资。 今天分享的产品很有趣：Ora-Orb，https://www.roleneo.com/。 Ora-Orb 是一颗可以放在床头或者书桌上的 AI 水晶球，旁边坐着一个闭着眼睛的银发小精灵。 用户可以通过语音和它交流，让它抽取塔罗牌、解读梦境，也可以和它聊",
-      "publishedAt": "2026-12-12T09:35:10.000Z",
-      "url": "https://www.woshipm.com/chuangye/6509460.html",
+      "id": "woshipm:https://www.woshipm.com/ai/6509902.html",
+      "title": "GPT-6.3 Astra实测：复杂任务终结效率大大增强",
+      "summary": "额度提到上一代三倍、API 响应快 25%，价格没变：输入每百万 token 8 美元。实测里它能把手绘 3D 模型转成 2D 工程图、为 LPDDR4 设计八层电路板，也能靠击球声和画面重建网球三维轨迹，但流程闭环处仍会失手。 衡量一代模型有没有进步，已经不能只看它能不能回答一个难题。更接近真实工作的标准是：任务交给它之后，它能否读懂上下文、持续推进、发现问题，再把一个可以运行或可以审阅的结果交回来。 GPT-6.3 Astra 的更",
+      "publishedAt": "2026-12-14T03:04:11.000Z",
+      "url": "https://www.woshipm.com/ai/6509902.html",
       "linkKind": "original",
       "opportunity": {
-        "question": "文中的经验适合什么规模和阶段的团队？",
-        "method": "从原文选出一条明确做法，用你的一项工作验证前提和代价，再找一个不适用的场景。",
+        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
+        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
         "entities": [
           {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
           }
         ],
         "caption": "产品拆解",
@@ -122,11 +123,11 @@
       },
       "researchId": "woshipm",
       "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/chuangye/6509460.html",
+      "sourceUrl": "https://www.woshipm.com/ai/6509902.html",
       "sourceGroup": "产品拆解",
       "category": "产品拆解",
       "platform": "中文产品社区",
-      "brief": "一颗放在床头的 AI 水晶球卖 365 美元，第二年还要再付 99 美元。前飞书 CMO 孙峰与两位联合创始人做成 Ora-Orb，用它抽塔罗、解梦、聊烦恼，今年已累计完成数千万元融资。 今天分享的产品很有趣：Ora-Orb，https://www.roleneo.com/。 Ora-Orb 是一颗可以放在床头或者书桌上的 AI 水晶球，旁边坐着一个闭着眼睛的银发小精灵。 用户可以通过语音和它交流，让它抽取塔罗牌、解读梦境，也可以和它聊",
+      "brief": "额度提到上一代三倍、API 响应快 25%，价格没变：输入每百万 token 8 美元。实测里它能把手绘 3D 模型转成 2D 工程图、为 LPDDR4 设计八层电路板，也能靠击球声和画面重建网球三维轨迹，但流程闭环处仍会失手。 衡量一代模型有没有进步，已经不能只看它能不能回答一个难题。更接近真实工作的标准是：任务交给它之后，它能否读懂上下文、持续推进、发现问题，再把一个可以运行或可以审阅的结果交回来。 GPT-6.3 Astra 的更",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -134,51 +135,11 @@
       "priority": "lead"
     },
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6509439.html",
-      "title": "实测 Hyper3D 智能绑骨和低模生成，普通人手搓3D世界的门槛又被砸低了一截",
-      "summary": "AI 生成 3D 的老问题从来不是好不好看，而是塞进项目就卡成 PPT、角色迈腿还是块实心石头。作者拿长外套人物、无毛猫、六足生物和一辆概念跑车，实测 Hyper3D 的智能绑骨与低模生成，把面数和布线逐个扒了出来。 事情是酱的。 到了今天这个时间点，跟人聊「AI能生成3D模型了」，估计大伙连眼皮都懒得抬一下。 确实，随便找个AI 3D工具，喂张图进去，几十秒就能给你吐一个看着挺唬人的模型，这事早就烂大街了。 老粉应该记得，前阵子我拿A",
-      "publishedAt": "2026-12-12T08:12:01.000Z",
-      "url": "https://www.woshipm.com/ai/6509439.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
-        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6509439.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "AI 生成 3D 的老问题从来不是好不好看，而是塞进项目就卡成 PPT、角色迈腿还是块实心石头。作者拿长外套人物、无毛猫、六足生物和一辆概念跑车，实测 Hyper3D 的智能绑骨与低模生成，把面数和布线逐个扒了出来。 事情是酱的。 到了今天这个时间点，跟人聊「AI能生成3D模型了」，估计大伙连眼皮都懒得抬一下。 确实，随便找个AI 3D工具，喂张图进去，几十秒就能给你吐一个看着挺唬人的模型，这事早就烂大街了。 老粉应该记得，前阵子我拿A",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6509546.html",
-      "title": "实测 GPT-6.3 Astra，到底还有多少事儿可以靠写代码解决？",
-      "summary": "GPT-6.3 Astra 上线当天，作者用它把一段网球视频复原成三维球路，做出能切换机位、还能单独给第 7 拍上色的播放器。模型支持原生音视频理解，ChatGPT 桌面端开了持续模式能连干几小时，API 每百万 token 输入 8 美元、输出 40 美元。 今天一觉起来，看到 OpenAI 发布了 GPT-6.3 Astra，效果相当炸裂 比如这个，给它放一段网球的视频，它就能给你复原出整个的球路图 在这个过程中，GPT-6.3 利",
-      "publishedAt": "2026-12-12T08:10:59.000Z",
-      "url": "https://www.woshipm.com/ai/6509546.html",
+      "id": "woshipm:https://www.woshipm.com/evaluating/6509878.html",
+      "title": "实测GPT-6.3，3D建模、做视频和写代码强到离谱，但写作和幻觉依然拉胯",
+      "summary": "GPT-6.3 Astra 上手三天，被拿去建 3D 模型、写小游戏、剪两条视频：14.4 万个面的机器人 19 分钟出稿，写代码、渲染和测试都能自己验收，可一到写作就露怯，幻觉率还是全场最高。 周末在Codex里切模型的时候，突然发现GPT上了新模型GPT-6.3 Astra。玩了一个早上，发现提升有点大啊，大概就是下面这张图的感觉。 群里不少人催更，让我实测评价下这个模型到底怎么样。我周末连着玩了两天，拿它建了3D模型，做了个小游戏",
+      "publishedAt": "2026-12-14T02:57:12.000Z",
+      "url": "https://www.woshipm.com/evaluating/6509878.html",
       "linkKind": "original",
       "opportunity": {
         "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
@@ -203,11 +164,51 @@
       },
       "researchId": "woshipm",
       "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6509546.html",
+      "sourceUrl": "https://www.woshipm.com/evaluating/6509878.html",
       "sourceGroup": "产品拆解",
       "category": "产品拆解",
       "platform": "中文产品社区",
-      "brief": "GPT-6.3 Astra 上线当天，作者用它把一段网球视频复原成三维球路，做出能切换机位、还能单独给第 7 拍上色的播放器。模型支持原生音视频理解，ChatGPT 桌面端开了持续模式能连干几小时，API 每百万 token 输入 8 美元、输出 40 美元。 今天一觉起来，看到 OpenAI 发布了 GPT-6.3 Astra，效果相当炸裂 比如这个，给它放一段网球的视频，它就能给你复原出整个的球路图 在这个过程中，GPT-6.3 利",
+      "brief": "GPT-6.3 Astra 上手三天，被拿去建 3D 模型、写小游戏、剪两条视频：14.4 万个面的机器人 19 分钟出稿，写代码、渲染和测试都能自己验收，可一到写作就露怯，幻觉率还是全场最高。 周末在Codex里切模型的时候，突然发现GPT上了新模型GPT-6.3 Astra。玩了一个早上，发现提升有点大啊，大概就是下面这张图的感觉。 群里不少人催更，让我实测评价下这个模型到底怎么样。我周末连着玩了两天，拿它建了3D模型，做了个小游戏",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "important"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6509888.html",
+      "title": "Buddy学院上线，WorkBuddy唯一官方Agent学习平台",
+      "summary": "WorkBuddy 官方学院上线，323 个学习资源分成课程、实践、解决方案三层：入门第一课 16 章 120 节，实践课跟着真实岗位任务做，解决方案细到「滞销 SKU 分级诊断」，四门认证课全部免费。 近日，WorkBuddy的官方学院上线了，叫做 Buddy 学院。 这是WorkBuddy 的官方 AI 办公和 Agent 学习中心。 从系统课程到实践教程，帮你把 AI 真正用进每天的工作里。 WorkBuddy 学院全部学习资源，",
+      "publishedAt": "2026-12-14T02:44:19.000Z",
+      "url": "https://www.woshipm.com/ai/6509888.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
+        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6509888.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "WorkBuddy 官方学院上线，323 个学习资源分成课程、实践、解决方案三层：入门第一课 16 章 120 节，实践课跟着真实岗位任务做，解决方案细到「滞销 SKU 分级诊断」，四门认证课全部免费。 近日，WorkBuddy的官方学院上线了，叫做 Buddy 学院。 这是WorkBuddy 的官方 AI 办公和 Agent 学习中心。 从系统课程到实践教程，帮你把 AI 真正用进每天的工作里。 WorkBuddy 学院全部学习资源，",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
@@ -335,6 +336,47 @@
       "priority": "normal"
     },
     {
+      "id": "ph:https://www.producthunt.com/products/openai",
+      "title": "GPT-6.3 Astra",
+      "summary": "OpenAI's new flagship that sees, hears and works for hours",
+      "publishedAt": "2026-12-11T21:25:35.000Z",
+      "url": "https://www.producthunt.com/products/openai",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
+        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/openai",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "OpenAI's new flagship that sees, hears and works for hours",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
       "id": "n8n:https://blog.n8n.io/personal-ai-agents/",
       "title": "13 Personal AI Agents Compared: Which One Works Best for You?",
       "summary": "Compare 13 personal AI agents by how far they act on their own, where your data lives, and how transparent they are about every step they take.",
@@ -372,46 +414,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/aucert",
-      "title": "Aucert",
-      "summary": "AI experts that test your mobile app on every build",
-      "publishedAt": "2026-12-11T17:21:37.000Z",
-      "url": "https://www.producthunt.com/products/aucert",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/aucert",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "AI experts that test your mobile app on every build",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
       "priority": "normal"
     },
     {

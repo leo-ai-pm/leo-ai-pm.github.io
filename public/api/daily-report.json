@@ -1,18 +1,18 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-13T13:55:26.117Z",
+  "checkedAt": "2026-12-14T04:57:00.875Z",
   "message": "",
   "report": {
-    "date": "2026-12-13",
-    "dateLabel": "2026年12月13日",
-    "weekday": "周日",
-    "issue": 91,
-    "generatedAt": "2026-12-13T00:00:00.528Z",
-    "aihotUrl": "https://aihot.news/daily/2026-12-13",
+    "date": "2026-12-14",
+    "dateLabel": "2026年12月14日",
+    "weekday": "周一",
+    "issue": 92,
+    "generatedAt": "2026-12-14T00:00:00.523Z",
+    "aihotUrl": "https://aihot.news/daily/2026-12-14",
     "lead": {
-      "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
-      "summary": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。",
-      "aihotUrl": "https://aihot.news/daily/2026-12-13",
+      "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+      "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+      "aihotUrl": "https://aihot.news/daily/2026-12-14",
       "visual": {
         "entities": [
           {
@@ -28,26 +28,14 @@
     },
     "sections": [
       {
-        "label": "模型发布/更新",
-        "items": [
-          {
-            "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
-            "summary": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
-            "sourceName": "X：Arena (@arena)",
-            "sourceUrl": "https://x.com/arena/status/2131844174781845787",
-            "aihotUrl": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek"
-          }
-        ]
-      },
-      {
         "label": "产品发布/更新",
         "items": [
           {
-            "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
-            "summary": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。",
+            "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+            "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。",
             "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-            "sourceUrl": "https://x.com/adocomplete/status/2131826423690109002",
-            "aihotUrl": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s"
+            "sourceUrl": "https://x.com/adocomplete/status/2132219006992142626",
+            "aihotUrl": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
           }
         ]
       },
@@ -55,45 +43,31 @@
         "label": "行业动态",
         "items": [
           {
-            "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
-            "summary": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。",
-            "sourceName": "TechCrunch：AI（RSS）",
-            "sourceUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-            "aihotUrl": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z"
-          },
-          {
-            "title": "PostHog 披露遭链式攻击事件，329 个第三方 AI 提供商密钥泄露",
-            "summary": "PostHog 安全团队披露，12 月 6 日至 8 日攻击者利用 MCP 服务器漏洞、SQL 注入和权限校验缺陷链式入侵其内部系统，目标是 OpenAI、Anthropic、Google 等提供商的 AI 推理密钥，共窃取 329 个密钥并查看 321 名客户的姓名和邮箱，影响不足 0.5% 的使用组织。",
-            "sourceName": "Hacker News：AI 热帖",
-            "sourceUrl": "https://posthog.com/blog/posthog-attack-dec-2026",
-            "aihotUrl": "https://aihot.news/items/f3sc75a437naq0c3l7o6bdwh2"
-          }
-        ]
-      },
-      {
-        "label": "技巧与观点",
-        "items": [
-          {
-            "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
-            "summary": "作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。",
-            "sourceName": "X：卡尔的 AI 沃茨 (@aiwarts)",
-            "sourceUrl": "https://x.com/aiwarts/status/2131591452425912595",
-            "aihotUrl": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4"
+            "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+            "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+            "sourceName": "The Decoder：AI News（RSS）",
+            "sourceUrl": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+            "aihotUrl": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
           }
         ]
       }
     ],
     "flashes": [
       {
-        "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+        "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
         "summary": "",
-        "sourceName": "IT之家·人工智能",
-        "sourceUrl": "https://www.ithome.com/1/040/972.htm",
-        "aihotUrl": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
-        "publishedAt": "2026-12-12T08:32:33.190Z"
+        "sourceName": "MarkTechPost（RSS）",
+        "sourceUrl": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+        "aihotUrl": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+        "publishedAt": "2026-12-13T03:17:46.000Z"
       }
     ],
     "archive": [
+      {
+        "date": "2026-12-14",
+        "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+        "aihotUrl": "https://aihot.news/daily/2026-12-14"
+      },
       {
         "date": "2026-12-13",
         "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
@@ -193,13 +167,8 @@
         "date": "2026-11-24",
         "title": "NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会",
         "aihotUrl": "https://aihot.news/daily/2026-11-24"
-      },
-      {
-        "date": "2026-11-23",
-        "title": "OpenAI 提议以困惑度作为行业共享指标并公开内部预训练测量数据",
-        "aihotUrl": "https://aihot.news/daily/2026-11-23"
       }
     ],
-    "shapedAt": "2026-12-13T13:55:26.117Z"
+    "shapedAt": "2026-12-14T04:57:00.875Z"
   }
 }

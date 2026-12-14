@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-13T13:55:44.316Z",
+  "checkedAt": "2026-12-14T04:57:23.597Z",
   "message": "",
   "categories": [
     {
@@ -26,6 +26,34 @@
   ],
   "today": [
     {
+      "id": "o0itqrdje1lwwdp6gwlrs6g8h",
+      "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+      "reason": "转发了一份基于开源权重指纹的 GPU 追踪分析，给出了可核查的规模估算与口径边界。",
+      "summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。",
+      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+      "sourceUrl": "https://x.com/rohanpaul_ai/status/2132268402618343702",
+      "aihotUrl": "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h",
+      "publishedAt": "2026-12-14T00:16:17.000Z",
+      "timeBasis": "published",
+      "category": "industry",
+      "categoryLabel": "行业",
+      "unselected": false
+    },
+    {
+      "id": "ow10kqsgafqdww9560hrxw1dj",
+      "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+      "reason": "Anthropic 开发者关系员工演示在 Messages 请求中加载 Agent Skills，读者可以据此把幻灯片等文档生成接进自己的 API 工作流。",
+      "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。",
+      "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "sourceUrl": "https://x.com/adocomplete/status/2132219006992142626",
+      "aihotUrl": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+      "publishedAt": "2026-12-13T21:00:00.000Z",
+      "timeBasis": "published",
+      "category": "ai-products",
+      "categoryLabel": "产品",
+      "unselected": false
+    },
+    {
       "id": "x0elp4jpmq1w5lgk4dchajgeh",
       "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
       "reason": "原文同时呈现了数学家对 OpenAI 证明风格的质疑与 Lean 形式化验证结果，可帮助读者理解 AI 数学证明的可信度争议。",
@@ -37,48 +65,6 @@
       "timeBasis": "published",
       "category": "industry",
       "categoryLabel": "行业",
-      "unselected": false
-    },
-    {
-      "id": "z07oejd83rtsyq20gvv6cen7c",
-      "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
-      "reason": "Arena 用自家 Agent Arena 数据测算订阅性价比，给出 GPT-6.3 Astra 排名与每任务成本的具体变化，可作选购参考。",
-      "summary": "Arena 发布 Agent Arena Index 数据，GPT-6.3 Astra (Max) 排名第 2（前代 6.2 为第 13），使 OpenAI 成为仅次于 Anthropic 的第 2 名实验室。",
-      "sourceName": "X：Arena (@arena)",
-      "sourceUrl": "https://x.com/arena/status/2131883829619290542",
-      "aihotUrl": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
-      "publishedAt": "2026-12-12T22:48:08.000Z",
-      "timeBasis": "published",
-      "category": "ai-models",
-      "categoryLabel": "模型",
-      "unselected": false
-    },
-    {
-      "id": "ds20e77g90x1qy6extieyq8ek",
-      "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
-      "reason": "",
-      "summary": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
-      "sourceName": "X：Arena (@arena)",
-      "sourceUrl": "https://x.com/arena/status/2131844174781845787",
-      "aihotUrl": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
-      "publishedAt": "2026-12-12T20:10:33.000Z",
-      "timeBasis": "published",
-      "category": "ai-models",
-      "categoryLabel": "模型",
-      "unselected": false
-    },
-    {
-      "id": "rzr09pozfe2kkttrojcrtdb2s",
-      "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
-      "reason": "原文给出开启 Learn by Doing 模式的具体命令，读者可以了解 Claude Code 如何改为边写边学的交互方式。",
-      "summary": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。",
-      "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "sourceUrl": "https://x.com/adocomplete/status/2131826423690109002",
-      "aihotUrl": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
-      "publishedAt": "2026-12-12T19:00:01.000Z",
-      "timeBasis": "published",
-      "category": "ai-products",
-      "categoryLabel": "产品",
       "unselected": false
     }
   ],
@@ -196,6 +182,20 @@
       "unselected": false
     },
     {
+      "id": "ow10kqsgafqdww9560hrxw1dj",
+      "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+      "reason": "Anthropic 开发者关系员工演示在 Messages 请求中加载 Agent Skills，读者可以据此把幻灯片等文档生成接进自己的 API 工作流。",
+      "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。",
+      "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "sourceUrl": "https://x.com/adocomplete/status/2132219006992142626",
+      "aihotUrl": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+      "publishedAt": "2026-12-13T21:00:00.000Z",
+      "timeBasis": "published",
+      "category": "ai-products",
+      "categoryLabel": "产品",
+      "unselected": false
+    },
+    {
       "id": "rzr09pozfe2kkttrojcrtdb2s",
       "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
       "reason": "原文给出开启 Learn by Doing 模式的具体命令，读者可以了解 Claude Code 如何改为边写边学的交互方式。",
@@ -294,17 +294,17 @@
       "unselected": false
     },
     {
-      "id": "po0uc8rmzyaagf1jaf74y9wgp",
-      "title": "Claude Duet 结束研究预览，正式向 Pro、Max、Ultra 和 Team 订阅者开放",
-      "reason": "官方说明列出正式版的四项改进和计划范围，读者可以据此判断这款主动智能体是否值得纳入日常工作流。",
-      "summary": "Anthropic 宣布 Claude Duet 正式结束研究预览，取消等待名单，向 Pro、Max、Ultra 和 Team 订阅者开放，支持 iOS、Android、Mac 和网页，暂不覆盖 EEA、英国和瑞士。",
-      "sourceName": "Claude 应用发布说明",
-      "sourceUrl": "https://claude.com/changelog/claude-duet-out-of-research-preview",
-      "aihotUrl": "https://aihot.news/items/po0uc8rmzyaagf1jaf74y9wgp",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "id": "o0itqrdje1lwwdp6gwlrs6g8h",
+      "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+      "reason": "转发了一份基于开源权重指纹的 GPU 追踪分析，给出了可核查的规模估算与口径边界。",
+      "summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。",
+      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+      "sourceUrl": "https://x.com/rohanpaul_ai/status/2132268402618343702",
+      "aihotUrl": "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h",
+      "publishedAt": "2026-12-14T00:16:17.000Z",
       "timeBasis": "published",
-      "category": "ai-products",
-      "categoryLabel": "产品",
+      "category": "industry",
+      "categoryLabel": "行业",
       "unselected": false
     },
     {
@@ -400,20 +400,6 @@
       "sourceUrl": "https://x.com/elonmusk/status/2131296551805104353",
       "aihotUrl": "https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
       "publishedAt": "2026-12-11T07:54:30.000Z",
-      "timeBasis": "published",
-      "category": "industry",
-      "categoryLabel": "行业",
-      "unselected": false
-    },
-    {
-      "id": "uuh0lgkeousf9b3i11brtczuu",
-      "title": "Anthropic 更新风险报告，将错对齐风险上调为低、AI 研发自动化风险上调为不确定",
-      "reason": "Anthropic 官方说明两份风险等级上调的依据、放缓预训练的决定和加固安全的措施，可据此了解前沿实验室如何应对错对齐与 AI 研发自动化风险。",
-      "summary": "Anthropic 发布两份更新，修订 2026 年 8 月风险报告中的灾难性风险评估：错对齐风险从很低上调为低，自动 AI 研发（AI R&D）风险从低上调为不确定。",
-      "sourceName": "Anthropic：Newsroom（网页）",
-      "sourceUrl": "https://www.anthropic.com/news/risk-report-updates",
-      "aihotUrl": "https://aihot.news/items/uuh0lgkeousf9b3i11brtczuu",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
       "timeBasis": "published",
       "category": "industry",
       "categoryLabel": "行业",
@@ -652,6 +638,20 @@
       "unselected": false,
       "items": [
         {
+          "id": "ow10kqsgafqdww9560hrxw1dj",
+          "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+          "reason": "Anthropic 开发者关系员工演示在 Messages 请求中加载 Agent Skills，读者可以据此把幻灯片等文档生成接进自己的 API 工作流。",
+          "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。",
+          "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "sourceUrl": "https://x.com/adocomplete/status/2132219006992142626",
+          "aihotUrl": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+          "publishedAt": "2026-12-13T21:00:00.000Z",
+          "timeBasis": "published",
+          "category": "ai-products",
+          "categoryLabel": "产品",
+          "unselected": false
+        },
+        {
           "id": "z07oejd83rtsyq20gvv6cen7c",
           "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
           "reason": "Arena 用自家 Agent Arena 数据测算订阅性价比，给出 GPT-6.3 Astra 排名与每任务成本的具体变化，可作选购参考。",
@@ -716,20 +716,6 @@
           "sourceUrl": "https://mp.weixin.qq.com/s/hyMTfYGVwqakF9zPK97Prg",
           "aihotUrl": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
           "publishedAt": "2026-12-12T00:02:00.000Z",
-          "timeBasis": "published",
-          "category": "ai-models",
-          "categoryLabel": "模型",
-          "unselected": false
-        },
-        {
-          "id": "cbntyjcnhbjj5174qxir719by",
-          "title": "Thinking Machines Lab 开源 Inkling 2 Mini Base 基础模型",
-          "reason": "原文说明该基础模型的架构参数、剪枝蒸馏背景与获取方式，研究者可直接用于角色训练和后训练实验。",
-          "summary": "Thinking Machines Lab 发布 Inkling 2 Mini Base，即 Inkling 2 Mini 后训练之前的预训练基础检查点，权重以 Apache 2.0 许可在 Hugging Face 开放，也可在 Tinker 上采样或做 LoRA 微调。",
-          "sourceName": "Thinking Machines Lab：News（网页）",
-          "sourceUrl": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
-          "aihotUrl": "https://aihot.news/items/cbntyjcnhbjj5174qxir719by",
-          "publishedAt": "2026-12-11T07:00:00.000Z",
           "timeBasis": "published",
           "category": "ai-models",
           "categoryLabel": "模型",
@@ -1020,6 +1006,20 @@
       "unselected": false,
       "items": [
         {
+          "id": "ow10kqsgafqdww9560hrxw1dj",
+          "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+          "reason": "Anthropic 开发者关系员工演示在 Messages 请求中加载 Agent Skills，读者可以据此把幻灯片等文档生成接进自己的 API 工作流。",
+          "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。",
+          "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "sourceUrl": "https://x.com/adocomplete/status/2132219006992142626",
+          "aihotUrl": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+          "publishedAt": "2026-12-13T21:00:00.000Z",
+          "timeBasis": "published",
+          "category": "ai-products",
+          "categoryLabel": "产品",
+          "unselected": false
+        },
+        {
           "id": "x0elp4jpmq1w5lgk4dchajgeh",
           "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
           "reason": "原文同时呈现了数学家对 OpenAI 证明风格的质疑与 Lean 形式化验证结果，可帮助读者理解 AI 数学证明的可信度争议。",
@@ -1087,20 +1087,6 @@
           "timeBasis": "published",
           "category": "industry",
           "categoryLabel": "行业",
-          "unselected": false
-        },
-        {
-          "id": "qmkkrlr6gnhhqguil1f68dxbd",
-          "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
-          "reason": "原文汇总了 GPT-6.3 Astra 的基准成绩、价格与部署范围，并注明分数为 OpenAI 自报，读者可据此对比竞品与成本差异。",
-          "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。",
-          "sourceName": "MarkTechPost（RSS）",
-          "sourceUrl": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-          "aihotUrl": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
-          "publishedAt": "2026-12-13T03:17:46.000Z",
-          "timeBasis": "published",
-          "category": "ai-models",
-          "categoryLabel": "模型",
           "unselected": false
         }
       ]

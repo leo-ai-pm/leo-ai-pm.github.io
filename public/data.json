@@ -1,7 +1,7 @@
 {
-  "date": "2026年12月13日",
+  "date": "2026年12月14日",
   "demo": false,
-  "updatedAt": "2026-12-13T13:55:22.727Z",
+  "updatedAt": "2026-12-14T04:56:58.500Z",
   "editionLabel": "AIHOT 2.0 · 个人阅读版",
   "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
   "sync": {
@@ -12,7 +12,7 @@
     "rankingUrl": "https://aihot.news/hot",
     "sourcePoolPages": 3,
     "poolHasMore": false,
-    "received": 88,
+    "received": 81,
     "latestCount": 2,
     "archiveCount": 1,
     "peopleStatus": "ok"
@@ -128,7 +128,7 @@
         "group": "行业与创业",
         "focus": "AI 搜索与产品创业",
         "url": "https://x.com/AravSrinivas",
-        "matched": 3,
+        "matched": 2,
         "status": "本次收录"
       },
       {
@@ -144,22 +144,59 @@
   },
   "items": [
     {
-      "id": "aihot-jngzwzx5dcmxpf5p25dqfg991",
-      "title": "GPT-6.3 Astra 流量激增致降速",
-      "brief": "GPT-6.3 Astra 的采用速度前所未见，流量在通常的峰值点之后仍在持续增长。",
-      "summary": "GPT-6.3 Astra 的采用速度前所未见，流量在通常的峰值点之后仍在持续增长。",
-      "category": "行业观察",
-      "topic": "AI 产品",
+      "id": "aihot-ef45baus7ouum9wnjhg0z4lmx",
+      "title": "Codex 开启 128 个并行子代理的提示词",
+      "brief": "OpenAI 的 Tibo 分享了一段可在 Codex 中直接运行的提示词，用于把系统设置改为允许最多 128 个 subagents 并启用 persistent mode。",
+      "summary": "OpenAI 的 Tibo 分享了一段可在 Codex 中直接运行的提示词，用于把系统设置改为允许最多 128 个 subagents 并启用 persistent mode。",
+      "category": "实践与观点",
+      "topic": "Agent",
       "priority": "normal",
       "platform": "X",
       "authorHandle": "thsottiaux",
       "sourceGroup": "产品与工程",
       "sourceName": "Tibo Sottiaux · @thsottiaux",
       "feedName": "X：Tibo (@thsottiaux)",
-      "sourceUrl": "https://x.com/thsottiaux/status/2131814510151516209",
-      "aggregateUrl": "https://aihot.news/items/jngzwzx5dcmxpf5p25dqfg991",
+      "sourceUrl": "https://x.com/thsottiaux/status/2132327938427425201",
+      "aggregateUrl": "https://aihot.news/items/ef45baus7ouum9wnjhg0z4lmx",
       "acquiredVia": "AIHot",
-      "publishedAt": "2026-12-12T18:12:41.000Z",
+      "publishedAt": "2026-12-14T04:12:51.000Z",
+      "timeBasis": "published",
+      "verification": "AIHOT 摘要 · 原文可查",
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "实践与观点",
+        "author": {
+          "name": "Tibo Sottiaux",
+          "asset": "/assets/identities/thsottiaux.jpg",
+          "assetSource": "https://x.com/thsottiaux",
+          "tone": "#e9e4dc"
+        }
+      }
+    },
+    {
+      "id": "aihot-ojymbrg8bn5noukdpi7l3xmz7",
+      "title": "GPT 6.3 Astra 用量破 200B",
+      "brief": "现在已突破 200B。",
+      "summary": "现在已突破 200B。",
+      "category": "行业观察",
+      "topic": "AI 产品",
+      "priority": "normal",
+      "platform": "X",
+      "authorHandle": "AravSrinivas",
+      "sourceGroup": "行业与创业",
+      "sourceName": "Aravind Srinivas · @AravSrinivas",
+      "feedName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
+      "sourceUrl": "https://x.com/AravSrinivas/status/2132239372766646735",
+      "aggregateUrl": "https://aihot.news/items/ojymbrg8bn5noukdpi7l3xmz7",
+      "acquiredVia": "AIHot",
+      "publishedAt": "2026-12-13T22:20:56.000Z",
       "timeBasis": "published",
       "verification": "AIHOT 摘要 · 原文可查",
       "visual": {
@@ -172,43 +209,6 @@
           }
         ],
         "caption": "行业观察",
-        "author": {
-          "name": "Tibo Sottiaux",
-          "asset": "/assets/identities/thsottiaux.jpg",
-          "assetSource": "https://x.com/thsottiaux",
-          "tone": "#e9e4dc"
-        }
-      }
-    },
-    {
-      "id": "aihot-bti1jxqhanfq9t38kb9e03zwy",
-      "title": "Perplexity Computer 自写技能文件再生成视频",
-      "brief": "我们让 Computer 复盘它做出多米诺视频的工作方式，写成一个技能文件，然后再做一次。",
-      "summary": "我们让 Computer 复盘它做出多米诺视频的工作方式，写成一个技能文件，然后再做一次。",
-      "category": "产品动态",
-      "topic": "AI 产品",
-      "priority": "normal",
-      "platform": "X",
-      "authorHandle": "AravSrinivas",
-      "sourceGroup": "行业与创业",
-      "sourceName": "Aravind Srinivas · @AravSrinivas",
-      "feedName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
-      "sourceUrl": "https://x.com/AravSrinivas/status/2131920785006903591",
-      "aggregateUrl": "https://aihot.news/items/bti1jxqhanfq9t38kb9e03zwy",
-      "acquiredVia": "AIHot",
-      "publishedAt": "2026-12-13T01:14:58.000Z",
-      "timeBasis": "published",
-      "verification": "AIHOT 摘要 · 原文可查",
-      "visual": {
-        "entities": [
-          {
-            "name": "Perplexity",
-            "asset": "/assets/identities/perplexity_ai.jpg",
-            "assetSource": "https://x.com/perplexity_ai",
-            "tone": "#dcebea"
-          }
-        ],
-        "caption": "产品动态",
         "author": {
           "name": "Aravind Srinivas",
           "asset": "/assets/identities/aravsrinivas.jpg",
@@ -264,42 +264,42 @@
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "aihotUrl": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
       "storyUrl": "https://aihot.news/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2",
-      "sourceCount": 14,
-      "participantCount": 85,
-      "latestAt": "2026-12-13T03:17:46.000Z",
+      "sourceCount": 6,
+      "participantCount": 22,
+      "latestAt": "2026-12-13T22:16:51.000Z",
       "expanded": true,
-      "latest": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+      "latest": "Simon Willison 实测 GPT-6.3 Astra 的视频与 3D 建模能力",
       "reports": [
+        {
+          "title": "Simon Willison 实测 GPT-6.3 Astra 的视频与 3D 建模能力",
+          "sourceName": "Simon Willison 博客",
+          "sourceUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "aihotUrl": "https://aihot.news/items/sv054w3uru4b0pzbo1vdpbi5k",
+          "publishedAt": "2026-12-13T22:16:51.000Z"
+        },
+        {
+          "title": "GPT-6.3 Astra 用 20 分钟学会操作微缩胶片扫描仪",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "sourceUrl": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+          "aihotUrl": "https://aihot.news/items/xkhmf609yfu6iuftw9nggvz4q",
+          "publishedAt": "2026-12-13T14:35:39.000Z"
+        },
         {
           "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
           "sourceName": "MarkTechPost（RSS）",
           "sourceUrl": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
           "aihotUrl": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
           "publishedAt": "2026-12-13T03:17:46.000Z"
-        },
-        {
-          "title": "《黑神话：悟空》制作人冯骥评 GPT-6.3 Astra：真正的大冲击还远远没有开始",
-          "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/041/099.htm",
-          "aihotUrl": "https://aihot.news/items/omdd7n1xsp0qi35qgnikjyhml",
-          "publishedAt": "2026-12-13T02:03:52.253Z"
-        },
-        {
-          "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
-          "sourceName": "X：Arena (@arena)",
-          "sourceUrl": "https://x.com/arena/status/2131883829619290542",
-          "aihotUrl": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
-          "publishedAt": "2026-12-12T22:48:08.000Z"
         }
       ],
       "related": [
         {
-          "title": "Arena 上线 GPT-6.3 Astra 并公布 Agent Arena 排名",
-          "storyUrl": "https://aihot.news/story/0a4e215c-8761-41f3-a726-39edfd5218e4"
-        },
-        {
           "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
           "storyUrl": "https://aihot.news/story/3137e9e9-d273-43bc-989d-504a03c7abb7"
+        },
+        {
+          "title": "Arena 上线 GPT-6.3 Astra 并公布 Agent Arena 排名",
+          "storyUrl": "https://aihot.news/story/0a4e215c-8761-41f3-a726-39edfd5218e4"
         },
         {
           "title": "OpenAI 推出 GPT-6.3 Astra 并接入 Grok Build",
@@ -328,7 +328,7 @@
       "aihotUrl": "https://aihot.news/items/os0s391v220zpa3tcnvsdus23",
       "storyUrl": "https://aihot.news/story/306ee482-e54c-4938-b0b1-0506a87580d8",
       "sourceCount": 2,
-      "participantCount": 13,
+      "participantCount": 14,
       "latestAt": "2026-12-13T11:22:52.000Z",
       "expanded": true,
       "latest": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
@@ -364,38 +364,24 @@
     },
     {
       "rank": 3,
-      "id": "ijrofyu8r934qmeocy5r371aq",
-      "title": "OpenAI 为 Codex 与 API 推出持久模式",
-      "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
-      "sourceUrl": "https://x.com/OpenAIDevs/status/2131467829304320247",
-      "aihotUrl": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
-      "storyUrl": "https://aihot.news/story/040b5471-9087-45d7-8935-02cf17058a48",
-      "sourceCount": 4,
-      "participantCount": 11,
-      "latestAt": "2026-12-13T00:22:09.130Z",
+      "id": "yxz80o5pk64168tswuvhie2uy",
+      "title": "傅盛分享用GPT-6.3做网页版王者荣耀体验",
+      "sourceName": "IT之家·人工智能",
+      "sourceUrl": "https://www.ithome.com/1/041/165.htm",
+      "aihotUrl": "https://aihot.news/items/yxz80o5pk64168tswuvhie2uy",
+      "storyUrl": "https://aihot.news/story/a37c0d97-d948-4a59-a117-8f75b3d38c7b",
+      "sourceCount": 1,
+      "participantCount": 8,
+      "latestAt": "2026-12-13T07:06:11.360Z",
       "expanded": true,
-      "latest": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主推进多步骤任务",
+      "latest": "傅盛用GPT-6.3五分钟做出网页版《王者荣耀》，称已全面换用",
       "reports": [
         {
-          "title": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主推进多步骤任务",
+          "title": "傅盛用GPT-6.3五分钟做出网页版《王者荣耀》，称已全面换用",
           "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/041/080.htm",
-          "aihotUrl": "https://aihot.news/items/yin9lofwzyflrlbgt1112k7ol",
-          "publishedAt": "2026-12-13T00:22:09.130Z"
-        },
-        {
-          "title": "OpenAI 详解 Codex Persistent Mode：让 GPT-6.3 Astra 无需反复提示持续工作",
-          "sourceName": "The Decoder：AI News（RSS）",
-          "sourceUrl": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-          "aihotUrl": "https://aihot.news/items/zozttqegji1vmhbwoquwfu0ir",
-          "publishedAt": "2026-12-12T18:41:18.000Z"
-        },
-        {
-          "title": "GPT-6.3 Astra 推出 Persistent 模式",
-          "sourceName": "X：OpenAI (@OpenAI)",
-          "sourceUrl": "https://x.com/OpenAI/status/2131479151567843480",
-          "aihotUrl": "https://aihot.news/items/tsyd7it00da9yjojy4st5wfj2",
-          "publishedAt": "2026-12-11T20:00:05.000Z"
+          "sourceUrl": "https://www.ithome.com/1/041/165.htm",
+          "aihotUrl": "https://aihot.news/items/yxz80o5pk64168tswuvhie2uy",
+          "publishedAt": "2026-12-13T07:06:11.360Z"
         }
       ],
       "related": [],
@@ -421,7 +407,7 @@
       "aihotUrl": "https://aihot.news/items/t0i4rklhnfc5a76wn7tatqiwh",
       "storyUrl": "https://aihot.news/story/3e5bd73f-696c-416f-a62a-3b81635c1b23",
       "sourceCount": 2,
-      "participantCount": 6,
+      "participantCount": 7,
       "latestAt": "2026-12-13T08:34:13.747Z",
       "expanded": false,
       "latest": "",
@@ -442,15 +428,15 @@
     },
     {
       "rank": 5,
-      "id": "qyyrsr3luxlp9j6tgunrqtpph",
-      "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
-      "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
-      "sourceUrl": "https://x.com/OpenAIDevs/status/2131467777986945381",
-      "aihotUrl": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
-      "storyUrl": "https://aihot.news/story/3137e9e9-d273-43bc-989d-504a03c7abb7",
+      "id": "shz5yr4oa5id538rxbpk37vwq",
+      "title": "陶哲轩称AI引发认知革命，人类智能不再居中",
+      "sourceName": "IT之家·人工智能",
+      "sourceUrl": "https://www.ithome.com/1/041/269.htm",
+      "aihotUrl": "https://aihot.news/items/shz5yr4oa5id538rxbpk37vwq",
+      "storyUrl": "https://aihot.news/story/91009617-7034-4413-ade6-63e2c437ae71",
       "sourceCount": 2,
-      "participantCount": 14,
-      "latestAt": "2026-12-11T23:50:05.000Z",
+      "participantCount": 5,
+      "latestAt": "2026-12-13T23:02:35.403Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -458,10 +444,10 @@
       "visual": {
         "entities": [
           {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
+            "name": "IT之家·人工智能",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
           }
         ],
         "caption": "热点",
@@ -470,15 +456,15 @@
     },
     {
       "rank": 6,
-      "id": "b4tm38z105x2rlwewtwc04k2s",
-      "title": "OpenAI 首款消费级硬件推迟至 2027 年",
-      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-      "sourceUrl": "https://x.com/rohanpaul_ai/status/2131917024003530799",
-      "aihotUrl": "https://aihot.news/items/b4tm38z105x2rlwewtwc04k2s",
-      "storyUrl": "https://aihot.news/story/3a02418e-e2da-45d1-a321-70e4b5457bfb",
+      "id": "ijrofyu8r934qmeocy5r371aq",
+      "title": "OpenAI 为 Codex 与 API 推出持久模式",
+      "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
+      "sourceUrl": "https://x.com/OpenAIDevs/status/2131467829304320247",
+      "aihotUrl": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
+      "storyUrl": "https://aihot.news/story/040b5471-9087-45d7-8935-02cf17058a48",
       "sourceCount": 2,
-      "participantCount": 10,
-      "latestAt": "2026-12-13T01:00:02.000Z",
+      "participantCount": 7,
+      "latestAt": "2026-12-13T00:22:09.130Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -498,15 +484,15 @@
     },
     {
       "rank": 7,
-      "id": "yxz80o5pk64168tswuvhie2uy",
-      "title": "傅盛分享用GPT-6.3做网页版王者荣耀体验",
+      "id": "q1q3wwej7rmqntqvk0eezmmnu",
+      "title": "阿莫迪谈AI不可知与安全监管",
       "sourceName": "IT之家·人工智能",
-      "sourceUrl": "https://www.ithome.com/1/041/165.htm",
-      "aihotUrl": "https://aihot.news/items/yxz80o5pk64168tswuvhie2uy",
-      "storyUrl": "https://aihot.news/story/a37c0d97-d948-4a59-a117-8f75b3d38c7b",
+      "sourceUrl": "https://www.ithome.com/1/041/338.htm",
+      "aihotUrl": "https://aihot.news/items/q1q3wwej7rmqntqvk0eezmmnu",
+      "storyUrl": "https://aihot.news/story/ac95c497-eaae-4442-ba7f-69ec67148965",
       "sourceCount": 1,
-      "participantCount": 6,
-      "latestAt": "2026-12-13T07:06:11.360Z",
+      "participantCount": 4,
+      "latestAt": "2026-12-14T01:23:01.383Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -514,10 +500,10 @@
       "visual": {
         "entities": [
           {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
+            "name": "IT之家·人工智能",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
           }
         ],
         "caption": "热点",
@@ -526,43 +512,15 @@
     },
     {
       "rank": 8,
-      "id": "tjukcpsv6j7yvmdeggqszfife",
-      "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
-      "sourceName": "OpenAI 官网动态",
-      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "aihotUrl": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
-      "storyUrl": "https://aihot.news/story/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7",
-      "sourceCount": 3,
-      "participantCount": 7,
-      "latestAt": "2026-12-12T17:24:57.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 9,
-      "id": "fhsy0bk5ooeglrqtr6kjv0k43",
-      "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
-      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-      "sourceUrl": "https://x.com/rohanpaul_ai/status/2131446683146047812",
-      "aihotUrl": "https://aihot.news/items/fhsy0bk5ooeglrqtr6kjv0k43",
-      "storyUrl": "https://aihot.news/story/290719e6-e4be-43b9-a355-fff1e957bf5b",
+      "id": "ewmutjwnlmva5kjl1tdpcinr5",
+      "title": "Anthropic调查：Claude用户担忧过度依赖AI",
+      "sourceName": "The Decoder：AI News（RSS）",
+      "sourceUrl": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "aihotUrl": "https://aihot.news/items/ewmutjwnlmva5kjl1tdpcinr5",
+      "storyUrl": "https://aihot.news/story/ff63b3ee-0688-4872-a40c-be18e6ae0fee",
       "sourceCount": 2,
-      "participantCount": 10,
-      "latestAt": "2026-12-12T01:30:06.157Z",
+      "participantCount": 4,
+      "latestAt": "2026-12-13T23:19:33.687Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -581,16 +539,44 @@
       }
     },
     {
-      "rank": 10,
-      "id": "ba11d27bcgmgsm9xksm1x4zhm",
-      "title": "OpenAI 第四季度营收未达内部目标",
-      "sourceName": "The Decoder：AI News（RSS）",
-      "sourceUrl": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-      "aihotUrl": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
-      "storyUrl": "https://aihot.news/story/35ccf47c-0618-48fd-98a5-143cf9655609",
+      "rank": 9,
+      "id": "mkc1ookyeabrrebjxshvy4imt",
+      "title": "Tracebit用电子游戏干扰AI攻击智能体",
+      "sourceName": "IT之家·人工智能",
+      "sourceUrl": "https://www.ithome.com/1/041/070.htm",
+      "aihotUrl": "https://aihot.news/items/mkc1ookyeabrrebjxshvy4imt",
+      "storyUrl": "https://aihot.news/story/15307bf1-9434-495c-8fb6-8f69d206b263",
       "sourceCount": 3,
-      "participantCount": 7,
-      "latestAt": "2026-12-12T17:27:55.000Z",
+      "participantCount": 6,
+      "latestAt": "2026-12-13T15:00:00.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "IT之家·人工智能",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 10,
+      "id": "gl6t4460xpl6ntve84aqiyz98",
+      "title": "作者用GPT-6.3 Astra生成圆明园复原影像",
+      "sourceName": "X：卡兹克 (@Khazix0918)",
+      "sourceUrl": "https://x.com/Khazix0918/status/2132291944424558742",
+      "aihotUrl": "https://aihot.news/items/gl6t4460xpl6ntve84aqiyz98",
+      "storyUrl": "https://aihot.news/story/18e54acc-84b0-4e4f-b3c3-428e58862ff0",
+      "sourceCount": 2,
+      "participantCount": 3,
+      "latestAt": "2026-12-14T01:49:50.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
