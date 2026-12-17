@@ -1,25 +1,25 @@
 {
-  "status": "ok",
-  "checkedAt": "2026-12-16T18:26:48.658Z",
-  "message": "",
+  "status": "error",
+  "checkedAt": "2026-12-14T22:16:35.627Z",
+  "message": "今日导读暂时无法更新，已保留上次内容。",
   "report": {
-    "date": "2026-12-16",
-    "dateLabel": "2026年12月16日",
-    "weekday": "周三",
-    "issue": 94,
-    "generatedAt": "2026-12-16T00:00:00.484Z",
-    "aihotUrl": "https://aihot.news/daily/2026-12-16",
+    "date": "2026-12-14",
+    "dateLabel": "2026年12月14日",
+    "weekday": "周一",
+    "issue": 92,
+    "generatedAt": "2026-12-14T00:00:00.523Z",
+    "aihotUrl": "https://aihot.news/daily/2026-12-14",
     "lead": {
-      "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
-      "summary": "Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。",
-      "aihotUrl": "https://aihot.news/daily/2026-12-16",
+      "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+      "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+      "aihotUrl": "https://aihot.news/daily/2026-12-14",
       "visual": {
         "entities": [
           {
-            "name": "Google DeepMind",
-            "asset": "/assets/identities/googledeepmind.jpg",
-            "assetSource": "https://x.com/GoogleDeepMind",
-            "tone": "#e4eaf4"
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
           }
         ],
         "caption": "今日导读",
@@ -28,54 +28,14 @@
     },
     "sections": [
       {
-        "label": "模型发布/更新",
-        "items": [
-          {
-            "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
-            "summary": "Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。",
-            "sourceName": "Google Blog：AI（RSS）",
-            "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-            "aihotUrl": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd"
-          },
-          {
-            "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
-            "summary": "Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。",
-            "sourceName": "Google DeepMind：Blog（RSS）",
-            "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-            "aihotUrl": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9"
-          },
-          {
-            "title": "NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的 8B 决策模型",
-            "summary": "NVIDIA 发布开放可定制的 8B 决策模型 Nemotron 3.5 Decision，输入状态、问题和选项后直接输出各选项概率，不生成文本。",
-            "sourceName": "NVIDIA Technical Blog：Agentic AI / Generative AI",
-            "sourceUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-            "aihotUrl": "https://aihot.news/items/xaqp50jp6faxjsypexkf1kgu5"
-          }
-        ]
-      },
-      {
         "label": "产品发布/更新",
         "items": [
           {
-            "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra",
-            "summary": "WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。",
-            "sourceName": "X：Tencent WorkBuddy (@WorkBuddy_AI)",
-            "sourceUrl": "https://x.com/WorkBuddy_AI/status/2132880959481803040",
-            "aihotUrl": "https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1"
-          },
-          {
-            "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
-            "summary": "OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。",
-            "sourceName": "Latent Space（RSS）",
-            "sourceUrl": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-            "aihotUrl": "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle"
-          },
-          {
-            "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
-            "summary": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。",
-            "sourceName": "Sakana AI：Blog（网页）",
-            "sourceUrl": "https://sakana.ai/sakana-code-release/",
-            "aihotUrl": "https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba"
+            "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+            "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。",
+            "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+            "sourceUrl": "https://x.com/adocomplete/status/2132219006992142626",
+            "aihotUrl": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
           }
         ]
       },
@@ -83,148 +43,26 @@
         "label": "行业动态",
         "items": [
           {
-            "title": "Anthropic 联合 OpenAI 与 Meta 披露破坏利用 Claude 的对俄欺骗性招募行动 GTG-23003",
-            "summary": "Anthropic 发布报告披露，2026 年 9 月其系统发现至少 12 个账号利用 Claude 支持一场招募外国公民加入俄罗斯武装部队的行动，幕后为莫斯科一家软件公司，团队至少 52 人。",
-            "sourceName": "Anthropic：Newsroom（网页）",
-            "sourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-            "aihotUrl": "https://aihot.news/items/u049f52f35npz4qf4469ag7ts"
-          },
-          {
-            "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
-            "summary": "据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。",
-            "sourceName": "TechCrunch：AI（RSS）",
-            "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-            "aihotUrl": "https://aihot.news/items/f2jls7x5b06no75au1d7qedp3"
-          },
-          {
-            "title": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用",
-            "summary": "12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。",
-            "sourceName": "公众号：千问APP（阿里）",
-            "sourceUrl": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw",
-            "aihotUrl": "https://aihot.news/items/dtz3ls0zx7x4abl1gnr76hhs3"
-          },
-          {
-            "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
-            "summary": "软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。",
+            "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+            "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
             "sourceName": "The Decoder：AI News（RSS）",
-            "sourceUrl": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
-            "aihotUrl": "https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz"
-          }
-        ]
-      },
-      {
-        "label": "论文研究",
-        "items": [
-          {
-            "title": "Anthropic 发布智能体团队规模化研究报告",
-            "summary": "Anthropic 发布关于规模化智能体团队的研究长文，称截至 2026 年 10 月内部平台约有 43,000 个智能体同时运行，远超约 5,300 名员工，约四分之三的智能体以 10 个以上的团队协作。",
-            "sourceName": "Anthropic：The Institute（旗舰研究长文 · 网页）",
-            "sourceUrl": "https://www.anthropic.com/institute/scaling-agents",
-            "aihotUrl": "https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc"
-          },
-          {
-            "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行",
-            "summary": "OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在漏洞利用运行期间读取目标的实时堆内存状态并动态定制 payload 与利用路径。",
-            "sourceName": "OpenAI 官网动态",
-            "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
-            "aihotUrl": "https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319"
+            "sourceUrl": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+            "aihotUrl": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
           }
         ]
       }
     ],
     "flashes": [
       {
-        "title": "Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion",
+        "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
         "summary": "",
-        "sourceName": "TechCrunch：AI（RSS）",
-        "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-        "aihotUrl": "https://aihot.news/items/w9ani9p0i9092vf44hfg1ngmg",
-        "publishedAt": "2026-12-15T00:46:47.000Z"
-      },
-      {
-        "title": "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务",
-        "summary": "",
-        "sourceName": "X：ChatGPT (@ChatGPT)",
-        "sourceUrl": "https://x.com/ChatGPT/status/2132955232338424057",
-        "aihotUrl": "https://aihot.news/items/ao74grk99lajqn93fjqds0ape",
-        "publishedAt": "2026-12-15T21:45:30.000Z"
-      },
-      {
-        "title": "PixVerse V7 正式上线",
-        "summary": "",
-        "sourceName": "X：PixVerse (@PixVerse)",
-        "sourceUrl": "https://x.com/PixVerse/status/2132648926906097676",
-        "aihotUrl": "https://aihot.news/items/b1igj2er52qzxs39kmtttja4t",
-        "publishedAt": "2026-12-15T01:28:21.000Z"
-      },
-      {
-        "title": "Anthropic Economic Index 报告：AI 高暴露行业生产率增长加速但失业与薪资未见变化",
-        "summary": "",
-        "sourceName": "Anthropic：Research（发表成果 · 网页）",
-        "sourceUrl": "https://www.anthropic.com/research/economic-index-december-2026-report",
-        "aihotUrl": "https://aihot.news/items/vsidesorf9n9q35humm5ocpns",
-        "publishedAt": "2026-12-14T16:00:00.000Z"
-      },
-      {
-        "title": "Anthropic 发布前沿 AI 公司嵌入式独立评估的七项政策原则",
-        "summary": "",
-        "sourceName": "Anthropic：Newsroom（网页）",
-        "sourceUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-        "aihotUrl": "https://aihot.news/items/asjbs5ecw1v37aqf6sqyfmg23",
-        "publishedAt": "2026-12-14T16:00:00.000Z"
-      },
-      {
-        "title": "METR 评测 13 个模型的隐蔽行动能力与 27 个监测模型的表现",
-        "summary": "",
-        "sourceName": "METR：Research（网页）",
-        "sourceUrl": "https://metr.org/blog/2026-12-15-monitorability/",
-        "aihotUrl": "https://aihot.news/items/n71871znomb9xo9qlszm16iyl",
-        "publishedAt": "2026-12-14T16:00:00.000Z"
-      },
-      {
-        "title": "Claude Science 并入 Claude 网页和桌面端",
-        "summary": "",
-        "sourceName": "Claude：Blog（网页）",
-        "sourceUrl": "https://claude.com/blog/claude-science-easier-to-use-and-share",
-        "aihotUrl": "https://aihot.news/items/my59g573l92nnt148lublmykn",
-        "publishedAt": "2026-12-15T00:00:00.000Z"
-      },
-      {
-        "title": "OpenAI 企业 AI 报告：前沿企业人均用量达普通企业 8.1 倍",
-        "summary": "",
-        "sourceName": "OpenAI 官网动态",
-        "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
-        "aihotUrl": "https://aihot.news/items/jodlw19ijf7gnbksefe77je46",
-        "publishedAt": "2026-12-15T06:00:00.000Z"
-      },
-      {
-        "title": "斯坦福 HAI 专家提出 AI 网络安全政策需面对的五个问题",
-        "summary": "",
-        "sourceName": "Stanford HAI News（网页）",
-        "sourceUrl": "https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with",
-        "aihotUrl": "https://aihot.news/items/ovdl21rrlpe254pudg8td74mz",
-        "publishedAt": "2026-12-14T16:00:00.000Z"
-      },
-      {
-        "title": "Anthropic 经济指数 2026 年 12 月数据发布：Claude 使用向更广任务扩散",
-        "summary": "",
-        "sourceName": "Anthropic：Research（发表成果 · 网页）",
-        "sourceUrl": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-        "aihotUrl": "https://aihot.news/items/ltgqsp0wdbym7xv16crdk44ml",
-        "publishedAt": "2026-12-14T16:00:00.000Z"
+        "sourceName": "MarkTechPost（RSS）",
+        "sourceUrl": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+        "aihotUrl": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+        "publishedAt": "2026-12-13T03:17:46.000Z"
       }
     ],
     "archive": [
-      {
-        "date": "2026-12-16",
-        "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
-        "aihotUrl": "https://aihot.news/daily/2026-12-16"
-      },
-      {
-        "date": "2026-12-15",
-        "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
-        "aihotUrl": "https://aihot.news/daily/2026-12-15"
-      },
       {
         "date": "2026-12-14",
         "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
@@ -319,8 +157,18 @@
         "date": "2026-11-26",
         "title": "Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法",
         "aihotUrl": "https://aihot.news/daily/2026-11-26"
+      },
+      {
+        "date": "2026-11-25",
+        "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
+        "aihotUrl": "https://aihot.news/daily/2026-11-25"
+      },
+      {
+        "date": "2026-11-24",
+        "title": "NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会",
+        "aihotUrl": "https://aihot.news/daily/2026-11-24"
       }
     ],
-    "shapedAt": "2026-12-16T18:26:48.658Z"
+    "shapedAt": "2026-12-14T22:16:35.627Z"
   }
 }

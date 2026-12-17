@@ -1,7 +1,7 @@
 {
-  "date": "2026年12月17日",
+  "date": "2026年12月15日",
   "demo": false,
-  "updatedAt": "2026-12-16T18:26:35.386Z",
+  "updatedAt": "2026-12-14T22:16:33.215Z",
   "editionLabel": "AIHOT 2.0 · 个人阅读版",
   "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
   "sync": {
@@ -12,8 +12,8 @@
     "rankingUrl": "https://aihot.news/hot",
     "sourcePoolPages": 3,
     "poolHasMore": false,
-    "received": 335,
-    "latestCount": 1,
+    "received": 241,
+    "latestCount": 5,
     "archiveCount": 1,
     "peopleStatus": "ok"
   },
@@ -38,8 +38,8 @@
         "group": "产品与工程",
         "focus": "Codex 与 AI 产品开发",
         "url": "https://x.com/thsottiaux",
-        "matched": 0,
-        "status": "本次未检出"
+        "matched": 2,
+        "status": "本次收录"
       },
       {
         "handle": "karpathy",
@@ -83,8 +83,8 @@
         "group": "产品与工程",
         "focus": "开发者产品与应用工程",
         "url": "https://x.com/sherwinwu",
-        "matched": 0,
-        "status": "本次未检出"
+        "matched": 1,
+        "status": "本次收录"
       },
       {
         "handle": "emollick",
@@ -110,8 +110,8 @@
         "group": "行业与创业",
         "focus": "模型发布与行业方向",
         "url": "https://x.com/sama",
-        "matched": 0,
-        "status": "本次未检出"
+        "matched": 1,
+        "status": "本次收录"
       },
       {
         "handle": "gdb",
@@ -119,8 +119,8 @@
         "group": "行业与创业",
         "focus": "模型能力与产品动态",
         "url": "https://x.com/gdb",
-        "matched": 0,
-        "status": "本次未检出"
+        "matched": 1,
+        "status": "本次收录"
       },
       {
         "handle": "AravSrinivas",
@@ -128,7 +128,7 @@
         "group": "行业与创业",
         "focus": "AI 搜索与产品创业",
         "url": "https://x.com/AravSrinivas",
-        "matched": 9,
+        "matched": 5,
         "status": "本次收录"
       },
       {
@@ -144,34 +144,182 @@
   },
   "items": [
     {
-      "id": "aihot-q91ofgyr9m0xpxs8ynpdexpce",
-      "title": "Perplexity 发布 Hydra-1 Flash 模型",
-      "brief": "Perplexity 发布 Hydra-1 Flash 模型，并公开权重、训练框架与论文。",
-      "summary": "Perplexity 发布 Hydra-1 Flash 模型，并公开权重、训练框架与论文。",
-      "category": "模型进展",
+      "id": "aihot-uyzps2a3zb3z3ejw7g2991lay",
+      "title": "OpenAI 的 Chat 与 Work 本周合并，GPT-6.3 Astra 进入 Chat",
+      "brief": "OpenAI 员工 Tibo 宣布 Chat 与 Work 本周合并，并感谢早期试用者的反馈。",
+      "summary": "OpenAI 员工 Tibo 宣布 Chat 与 Work 本周合并，并感谢早期试用者的反馈。",
+      "category": "产品动态",
       "topic": "AI 产品",
+      "priority": "normal",
+      "platform": "X",
+      "authorHandle": "thsottiaux",
+      "sourceGroup": "产品与工程",
+      "sourceName": "Tibo Sottiaux · @thsottiaux",
+      "feedName": "X：Tibo (@thsottiaux)",
+      "sourceUrl": "https://x.com/thsottiaux/status/2132540349994438860",
+      "aggregateUrl": "https://aihot.news/items/uyzps2a3zb3z3ejw7g2991lay",
+      "acquiredVia": "AIHot",
+      "publishedAt": "2026-12-14T18:16:54.000Z",
+      "timeBasis": "published",
+      "verification": "AIHOT 摘要 · 原文可查",
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "产品动态",
+        "author": {
+          "name": "Tibo Sottiaux",
+          "asset": "/assets/identities/thsottiaux.jpg",
+          "assetSource": "https://x.com/thsottiaux",
+          "tone": "#e9e4dc"
+        }
+      }
+    },
+    {
+      "id": "aihot-c21d4zf69ijrt5afq81po8b95",
+      "title": "OpenAI 高管：我们得更敢想",
+      "brief": "我们肯定都得更有野心一些。",
+      "summary": "我们肯定都得更有野心一些。",
+      "category": "AI 动态",
+      "topic": "AI 产品",
+      "priority": "normal",
+      "platform": "X",
+      "authorHandle": "sherwinwu",
+      "sourceGroup": "产品与工程",
+      "sourceName": "Sherwin Wu · @sherwinwu",
+      "feedName": "X：Sherwin Wu（@sherwinwu）",
+      "sourceUrl": "https://x.com/sherwinwu/status/2132340659101340073",
+      "aggregateUrl": "https://aihot.news/items/c21d4zf69ijrt5afq81po8b95",
+      "acquiredVia": "AIHot",
+      "publishedAt": "2026-12-14T05:03:24.000Z",
+      "timeBasis": "published",
+      "verification": "AIHOT 摘要 · 原文可查",
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "AI 动态",
+        "author": {
+          "name": "Sherwin Wu",
+          "asset": "/assets/identities/sherwinwu.jpg",
+          "assetSource": "https://x.com/sherwinwu",
+          "tone": "#e9e4dc"
+        }
+      }
+    },
+    {
+      "id": "aihot-odz5uolroecpioikxyeg3rkbo",
+      "title": "Sam Altman 转发 ChatGPT 聊天与工作合并为一体化体验的更新公告",
+      "brief": "Sam Altman 转发 ChatGPT 官方公告，宣布聊天与工作合并为同一简化体验，可在同一对话中从快速提问到建站、做幻灯片或处理网页任务。",
+      "summary": "Sam Altman 转发 ChatGPT 官方公告，宣布聊天与工作合并为同一简化体验，可在同一对话中从快速提问到建站、做幻灯片或处理网页任务。",
+      "category": "产品动态",
+      "topic": "AI 产品",
+      "priority": "normal",
+      "platform": "X",
+      "authorHandle": "sama",
+      "sourceGroup": "行业与创业",
+      "sourceName": "Sam Altman · @sama",
+      "feedName": "X：Sam Altman (@sama)",
+      "sourceUrl": "https://x.com/sama/status/2132547936395403413",
+      "aggregateUrl": "https://aihot.news/items/odz5uolroecpioikxyeg3rkbo",
+      "acquiredVia": "AIHot",
+      "publishedAt": "2026-12-14T18:47:03.000Z",
+      "timeBasis": "published",
+      "verification": "AIHOT 摘要 · 原文可查",
+      "visual": {
+        "entities": [
+          {
+            "name": "Sam Altman",
+            "asset": "/assets/identities/sama.jpg",
+            "assetSource": "https://x.com/sama",
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "产品动态",
+        "author": {
+          "name": "Sam Altman",
+          "asset": "/assets/identities/sama.jpg",
+          "assetSource": "https://x.com/sama",
+          "tone": "#e9e4dc"
+        }
+      }
+    },
+    {
+      "id": "aihot-sses8dca1gdg2ljagzhe222p2",
+      "title": "OpenAI 推出 Skydive 实时电脑操作",
+      "brief": "Skydive 很快，是实时的电脑操作。",
+      "summary": "Skydive 很快，是实时的电脑操作。",
+      "category": "产品动态",
+      "topic": "AI 产品",
+      "priority": "normal",
+      "platform": "X",
+      "authorHandle": "gdb",
+      "sourceGroup": "行业与创业",
+      "sourceName": "Greg Brockman · @gdb",
+      "feedName": "X：Greg Brockman (@gdb)",
+      "sourceUrl": "https://x.com/gdb/status/2132558714838389209",
+      "aggregateUrl": "https://aihot.news/items/sses8dca1gdg2ljagzhe222p2",
+      "acquiredVia": "AIHot",
+      "publishedAt": "2026-12-14T19:29:53.000Z",
+      "timeBasis": "published",
+      "verification": "AIHOT 摘要 · 原文可查",
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "产品动态",
+        "author": {
+          "name": "Greg Brockman",
+          "asset": "/assets/identities/gdb.jpg",
+          "assetSource": "https://x.com/gdb",
+          "tone": "#e9e4dc"
+        }
+      }
+    },
+    {
+      "id": "aihot-gcewosmf3r8o105hpdt7kz6eu",
+      "title": "多智能体协作优于路由",
+      "brief": "多智能体协作是一种更好的路由形式，它不会让成本收益听天由命，而是真正受益于前沿智能，同时通过把任务委派给主力模型来平衡 token 成本。",
+      "summary": "多智能体协作是一种更好的路由形式，它不会让成本收益听天由命，而是真正受益于前沿智能，同时通过把任务委派给主力模型来平衡 token 成本。",
+      "category": "AI 动态",
+      "topic": "Agent",
       "priority": "normal",
       "platform": "X",
       "authorHandle": "AravSrinivas",
       "sourceGroup": "行业与创业",
       "sourceName": "Aravind Srinivas · @AravSrinivas",
       "feedName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
-      "sourceUrl": "https://x.com/AravSrinivas/status/2133260791415730284",
-      "aggregateUrl": "https://aihot.news/items/q91ofgyr9m0xpxs8ynpdexpce",
+      "sourceUrl": "https://x.com/AravSrinivas/status/2132561161283620900",
+      "aggregateUrl": "https://aihot.news/items/gcewosmf3r8o105hpdt7kz6eu",
       "acquiredVia": "AIHot",
-      "publishedAt": "2026-12-16T17:59:41.000Z",
+      "publishedAt": "2026-12-14T19:39:36.000Z",
       "timeBasis": "published",
       "verification": "AIHOT 摘要 · 原文可查",
       "visual": {
         "entities": [
           {
-            "name": "Perplexity",
-            "asset": "/assets/identities/perplexity_ai.jpg",
-            "assetSource": "https://x.com/perplexity_ai",
-            "tone": "#dcebea"
+            "name": "Aravind Srinivas",
+            "asset": "/assets/identities/aravsrinivas.jpg",
+            "assetSource": "https://x.com/AravSrinivas",
+            "tone": "#e9e4dc"
           }
         ],
-        "caption": "模型进展",
+        "caption": "AI 动态",
         "author": {
           "name": "Aravind Srinivas",
           "asset": "/assets/identities/aravsrinivas.jpg",
@@ -221,138 +369,38 @@
   "ranking": [
     {
       "rank": 1,
-      "id": "bmyeqhrjzv7kug05nh2vpkmmo",
-      "title": "OpenAI 推出 Skydive：语音操控 Mac 电脑",
-      "sourceName": "OpenAI 官网动态",
-      "sourceUrl": "https://openai.com/index/meet-skydive",
-      "aihotUrl": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
-      "storyUrl": "https://aihot.news/story/628686ae-fc7b-4791-ae43-4432834cb19e",
-      "sourceCount": 7,
-      "participantCount": 74,
-      "latestAt": "2026-12-16T13:00:00.000Z",
-      "expanded": true,
-      "latest": "ChatGPT 的 Skydive 是 AI 电脑未来的一次狂野预演",
-      "reports": [
-        {
-          "title": "ChatGPT 的 Skydive 是 AI 电脑未来的一次狂野预演",
-          "sourceName": "The Verge：AI（RSS）",
-          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-          "aihotUrl": "https://aihot.news/items/jaheozww89rglymf1fqknvr23",
-          "publishedAt": "2026-12-16T13:00:00.000Z"
-        },
-        {
-          "title": "OpenAI 的 Skydive 让人看到未来",
-          "sourceName": "Platformer（热点 RSS）",
-          "sourceUrl": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
-          "aihotUrl": "https://aihot.news/items/bc0w6vfa3uvqenlz6kiygnyy1",
-          "publishedAt": "2026-12-16T01:45:46.000Z"
-        },
-        {
-          "title": "OpenAI 发布 Skydive：ChatGPT 在 Mac 上实时语音操作电脑",
-          "sourceName": "MarkTechPost（RSS）",
-          "sourceUrl": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
-          "aihotUrl": "https://aihot.news/items/bz2subf3vbvj1nugm7fv4lq5w",
-          "publishedAt": "2026-12-15T11:01:02.000Z"
-        }
-      ],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 2,
-      "id": "ssgeznz3f2afa7a2dpstpjgmd",
-      "title": "Google DeepMind 发布音乐模型 Lyria 4",
-      "sourceName": "Google Blog：AI（RSS）",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "aihotUrl": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd",
-      "storyUrl": "https://aihot.news/story/94ff9bbc-827f-4710-97cc-7e1093652d68",
-      "sourceCount": 6,
-      "participantCount": 31,
-      "latestAt": "2026-12-16T15:27:54.000Z",
-      "expanded": true,
-      "latest": "Google 发布 Lyria 4 音乐模型：支持分轨编辑与 5 分钟歌曲",
-      "reports": [
-        {
-          "title": "Google 发布 Lyria 4 音乐模型：支持分轨编辑与 5 分钟歌曲",
-          "sourceName": "MarkTechPost（RSS）",
-          "sourceUrl": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
-          "aihotUrl": "https://aihot.news/items/er07e7v15on6f7i4pjpktwu4h",
-          "publishedAt": "2026-12-16T15:27:54.000Z"
-        },
-        {
-          "title": "Google DeepMind 发布音乐模型 Lyria 4，可编辑歌曲局部并融入用户录音",
-          "sourceName": "The Decoder：AI News（RSS）",
-          "sourceUrl": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-          "aihotUrl": "https://aihot.news/items/nqibt7zqus2qehcdenpa15h1s",
-          "publishedAt": "2026-12-16T09:08:30.000Z"
-        },
-        {
-          "title": "谷歌发布 Lyria 4 音乐生成模型：最长 5 分钟音频，支持定向编辑",
-          "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/042/525.htm",
-          "aihotUrl": "https://aihot.news/items/ptu6s3h8p6ylb6d05ow96d9pi",
-          "publishedAt": "2026-12-15T22:48:00.293Z"
-        }
-      ],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "Google DeepMind",
-            "asset": "/assets/identities/googledeepmind.jpg",
-            "assetSource": "https://x.com/GoogleDeepMind",
-            "tone": "#e4eaf4"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 3,
       "id": "u6hvs5td40v3gdd4s3frj82pj",
       "title": "DeepSeek 发布 V4.1-Flash-1214，强化电脑操作与并行工具调用",
       "sourceName": "DeepSeek：API 更新日志",
       "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新",
       "aihotUrl": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj",
       "storyUrl": "https://aihot.news/story/1a63dfee-0634-4ca0-93c1-8a9749200751",
-      "sourceCount": 11,
-      "participantCount": 34,
-      "latestAt": "2026-12-16T04:02:12.000Z",
+      "sourceCount": 10,
+      "participantCount": 46,
+      "latestAt": "2026-12-14T18:56:07.000Z",
       "expanded": true,
-      "latest": "SiliconFlow 上线 DeepSeek-V4.1-Flash-1214",
+      "latest": "WorkBuddy 上线 DeepSeek-V4.1-Flash-1214",
       "reports": [
         {
-          "title": "SiliconFlow 上线 DeepSeek-V4.1-Flash-1214",
-          "sourceName": "X：硅基流动 SiliconFlow (@SiliconFlowAI)",
-          "sourceUrl": "https://x.com/SiliconFlowAI/status/2133050030537974026",
-          "aihotUrl": "https://aihot.news/items/vadiky3wxnzho1suqd8v0vqht",
-          "publishedAt": "2026-12-16T04:02:12.000Z"
+          "title": "WorkBuddy 上线 DeepSeek-V4.1-Flash-1214",
+          "sourceName": "X：Tencent WorkBuddy (@WorkBuddy_AI)",
+          "sourceUrl": "https://x.com/WorkBuddy_AI/status/2132550219271479469",
+          "aihotUrl": "https://aihot.news/items/f5r43of8wpaljn2ltffjcewa9",
+          "publishedAt": "2026-12-14T18:56:07.000Z"
         },
         {
-          "title": "DeepSeek V4.1 Flash 1214 编码智能体对比",
-          "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
-          "sourceUrl": "https://x.com/ArtificialAnlys/status/2133008117575434442",
-          "aihotUrl": "https://aihot.news/items/f6mml8nuplgllaw98me6tmj8b",
-          "publishedAt": "2026-12-16T01:15:39.000Z"
+          "title": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，新增电脑操作与并行工具调用",
+          "sourceName": "MarkTechPost（RSS）",
+          "sourceUrl": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+          "aihotUrl": "https://aihot.news/items/eto8x59bwbz02mudskgq2ic5c",
+          "publishedAt": "2026-12-14T18:23:33.000Z"
         },
         {
-          "title": "DeepSeek V4.1 Flash 单任务成本 $0.43",
-          "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
-          "sourceUrl": "https://x.com/ArtificialAnlys/status/2133008115591430275",
-          "aihotUrl": "https://aihot.news/items/q3c1mmagu70cbgdiplhi7u9wc",
-          "publishedAt": "2026-12-16T01:15:38.000Z"
+          "title": "OpenCode Go 更新 DeepSeek V4.1 Flash",
+          "sourceName": "X：opencode (@opencode)",
+          "sourceUrl": "https://x.com/opencode/status/2132532491500376566",
+          "aihotUrl": "https://aihot.news/items/r6u3km5wsy1wplrppz09mdf63",
+          "publishedAt": "2026-12-14T17:45:41.000Z"
         }
       ],
       "related": [],
@@ -370,20 +418,97 @@
       }
     },
     {
-      "rank": 4,
-      "id": "trj8ox7yjzicdd9l368tzy30n",
-      "title": "Google DeepMind 发布网络安全模型 Gemini Titanium",
-      "sourceName": "Google DeepMind：Blog（RSS）",
-      "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "aihotUrl": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
-      "storyUrl": "https://aihot.news/story/486967a2-da73-426c-9e54-2cb0709245e3",
-      "sourceCount": 3,
-      "participantCount": 15,
-      "latestAt": "2026-12-16T16:50:47.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
+      "rank": 2,
+      "id": "bmyeqhrjzv7kug05nh2vpkmmo",
+      "title": "OpenAI 推出 Skydive：语音操控 Mac 电脑",
+      "sourceName": "OpenAI 官网动态",
+      "sourceUrl": "https://openai.com/index/meet-skydive",
+      "aihotUrl": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+      "storyUrl": "https://aihot.news/story/628686ae-fc7b-4791-ae43-4432834cb19e",
+      "sourceCount": 6,
+      "participantCount": 22,
+      "latestAt": "2026-12-14T20:26:40.000Z",
+      "expanded": true,
+      "latest": "OpenAI 在 ChatGPT macOS 桌面端推出 Skydive 语音操控功能",
+      "reports": [
+        {
+          "title": "OpenAI 在 ChatGPT macOS 桌面端推出 Skydive 语音操控功能",
+          "sourceName": "X：Ed Bayes（OpenAI，Codex 产品设计） (@edbayes)",
+          "sourceUrl": "https://x.com/edbayes/status/2132573007596134529",
+          "aihotUrl": "https://aihot.news/items/j2al00klkjiqx1fz3qkycnlxb",
+          "publishedAt": "2026-12-14T20:26:40.000Z"
+        },
+        {
+          "title": "OpenAI 发布 Skydive，让 ChatGPT 通过实时视频控制电脑",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "sourceUrl": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+          "aihotUrl": "https://aihot.news/items/ughk1sqslpazz7vrbycrudmwi",
+          "publishedAt": "2026-12-14T20:08:32.000Z"
+        },
+        {
+          "title": "OpenAI 推出 ChatGPT Skydive 语音操控电脑功能，员工看好无障碍应用",
+          "sourceName": "X：Dominik Kundel（OpenAI 开发者体验，Codex） (@dkundel)",
+          "sourceUrl": "https://x.com/dkundel/status/2132566507607711839",
+          "aihotUrl": "https://aihot.news/items/glptrqemy1z5wsgitp734e7hj",
+          "publishedAt": "2026-12-14T20:00:51.000Z"
+        }
+      ],
       "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 3,
+      "id": "q9n0abof5x8p52jx77ixuaccb",
+      "title": "Google 改版 Gemini 智能体并新增 Agent 标签页",
+      "sourceName": "X：Gemini (@GeminiApp)",
+      "sourceUrl": "https://x.com/GeminiApp/status/2132522045238051174",
+      "aihotUrl": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+      "storyUrl": "https://aihot.news/story/18301055-14a2-476f-909a-ef87c404f6f7",
+      "sourceCount": 4,
+      "participantCount": 18,
+      "latestAt": "2026-12-14T18:53:29.000Z",
+      "expanded": true,
+      "latest": "Sundar Pichai 宣布 Gemini agent 连续对话功能今日开始推送",
+      "reports": [
+        {
+          "title": "Sundar Pichai 宣布 Gemini agent 连续对话功能今日开始推送",
+          "sourceName": "X：Sundar Pichai (@sundarpichai)",
+          "sourceUrl": "https://x.com/sundarpichai/status/2132549554658504884",
+          "aihotUrl": "https://aihot.news/items/japz86j20bz7on513c9koywsn",
+          "publishedAt": "2026-12-14T18:53:29.000Z"
+        },
+        {
+          "title": "Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "sourceUrl": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+          "aihotUrl": "https://aihot.news/items/zzfov1yql6cbzflmogq3cu1o6",
+          "publishedAt": "2026-12-14T18:52:49.000Z"
+        },
+        {
+          "title": "Google 在 Gemini 应用推出 Agent 标签页",
+          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+          "sourceUrl": "https://x.com/rohanpaul_ai/status/2132539469421261134",
+          "aihotUrl": "https://aihot.news/items/q49wqs9r6phkjrlwual1y9z2c",
+          "publishedAt": "2026-12-14T18:13:24.000Z"
+        }
+      ],
+      "related": [
+        {
+          "title": "Gemini 应用上线 Agent 优先新体验",
+          "storyUrl": "https://aihot.news/story/a1592e80-e9fc-4f1b-8986-3b93bf305caf"
+        }
+      ],
       "visual": {
         "entities": [
           {
@@ -391,6 +516,34 @@
             "asset": "/assets/identities/googledeepmind.jpg",
             "assetSource": "https://x.com/GoogleDeepMind",
             "tone": "#e4eaf4"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 4,
+      "id": "mz54uur4c8h4i2f5qi6j6zn5d",
+      "title": "OpenAI 发布 GPT-6.3 Astra，付费套餐用量提升 3 倍",
+      "sourceName": "OpenAI 官网动态",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "aihotUrl": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+      "storyUrl": "https://aihot.news/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2",
+      "sourceCount": 4,
+      "participantCount": 16,
+      "latestAt": "2026-12-14T21:36:35.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
           }
         ],
         "caption": "热点",
@@ -399,15 +552,15 @@
     },
     {
       "rank": 5,
-      "id": "vbj99a725hztidz61bhr44jg9",
-      "title": "Google 发布 Gemini Decision 2 决策模型",
-      "sourceName": "Google DeepMind：Blog（RSS）",
-      "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "aihotUrl": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
-      "storyUrl": "https://aihot.news/story/b00c5570-c66e-4df6-9f60-824224b6e9ca",
-      "sourceCount": 4,
-      "participantCount": 18,
-      "latestAt": "2026-12-15T23:10:30.667Z",
+      "id": "pxpttlfermmst3y8p0twysdi8",
+      "title": "法院文件披露Meta秘密扫描图书项目",
+      "sourceName": "404 Media（RSS）",
+      "sourceUrl": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "aihotUrl": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
+      "storyUrl": "https://aihot.news/story/1a7b90f9-5fcd-4a78-a78d-6ebe10ca77b6",
+      "sourceCount": 3,
+      "participantCount": 8,
+      "latestAt": "2026-12-14T16:56:47.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -415,10 +568,10 @@
       "visual": {
         "entities": [
           {
-            "name": "Google DeepMind",
-            "asset": "/assets/identities/googledeepmind.jpg",
-            "assetSource": "https://x.com/GoogleDeepMind",
-            "tone": "#e4eaf4"
+            "name": "404 Media（RSS）",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
           }
         ],
         "caption": "热点",
@@ -427,15 +580,71 @@
     },
     {
       "rank": 6,
-      "id": "bv46ydj3kaw23qpp6k5zebenc",
-      "title": "Anthropic发布智能体团队规模化研究报告",
-      "sourceName": "Anthropic：The Institute（旗舰研究长文 · 网页）",
-      "sourceUrl": "https://www.anthropic.com/institute/scaling-agents",
-      "aihotUrl": "https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc",
-      "storyUrl": "https://aihot.news/story/38d08c0a-e90d-4d69-b8d4-fdf88dd5a8f6",
+      "id": "gidue7wfu4f80v5tp9ea205xj",
+      "title": "Perplexity 年终数据：营收增 4.5 倍，估值 350 亿美元",
+      "sourceName": "TechCrunch：AI（RSS）",
+      "sourceUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "aihotUrl": "https://aihot.news/items/gidue7wfu4f80v5tp9ea205xj",
+      "storyUrl": "https://aihot.news/story/4385e527-d75e-4e45-9917-da455d9e9446",
+      "sourceCount": 3,
+      "participantCount": 7,
+      "latestAt": "2026-12-14T20:41:52.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "Perplexity",
+            "asset": "/assets/identities/perplexity_ai.jpg",
+            "assetSource": "https://x.com/perplexity_ai",
+            "tone": "#dcebea"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 7,
+      "id": "dk5hmax06boz1lh50wk82tnpx",
+      "title": "字节 Seed 发布 Seed3D 3.0 3D 生成模型",
+      "sourceName": "字节 Seed 研究动态",
+      "sourceUrl": "https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
+      "aihotUrl": "https://aihot.news/items/dk5hmax06boz1lh50wk82tnpx",
+      "storyUrl": "https://aihot.news/story/6d1ca7c2-dcef-49ff-97d1-15ab63cc2769",
+      "sourceCount": 3,
+      "participantCount": 8,
+      "latestAt": "2026-12-14T18:11:14.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "字节 Seed 研究动态",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 8,
+      "id": "jzgpu4ylpv71667cqkn2damj2",
+      "title": "Claude 推出手机主屏小组件 beta 版",
+      "sourceName": "Claude：Blog（网页）",
+      "sourceUrl": "https://claude.com/blog/make-widgets",
+      "aihotUrl": "https://aihot.news/items/jzgpu4ylpv71667cqkn2damj2",
+      "storyUrl": "https://aihot.news/story/30fbdb7f-15f2-4392-a176-90e8189b69a0",
       "sourceCount": 2,
-      "participantCount": 16,
-      "latestAt": "2026-12-16T01:53:25.853Z",
+      "participantCount": 7,
+      "latestAt": "2026-12-14T19:16:09.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -454,72 +663,16 @@
       }
     },
     {
-      "rank": 7,
-      "id": "lb7avl62nv0pw35hldars53gg",
-      "title": "火山引擎发布Seedance 2.6视频生成模型",
-      "sourceName": "IT之家·人工智能",
-      "sourceUrl": "https://www.ithome.com/1/042/676.htm",
-      "aihotUrl": "https://aihot.news/items/lb7avl62nv0pw35hldars53gg",
-      "storyUrl": "https://aihot.news/story/5124035f-1ac1-42aa-9ed5-8f1ba441b4c3",
-      "sourceCount": 2,
-      "participantCount": 11,
-      "latestAt": "2026-12-16T06:46:40.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "IT之家·人工智能",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 8,
-      "id": "z8enyv5g8lft89ijjtyklftfa",
-      "title": "GPT-6.3 Astra 复原碎纸文档",
-      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-      "sourceUrl": "https://x.com/rohanpaul_ai/status/2132975258944897070",
-      "aihotUrl": "https://aihot.news/items/z8enyv5g8lft89ijjtyklftfa",
-      "storyUrl": "https://aihot.news/story/effc7936-7f46-4d10-8ec7-69d3e547034b",
-      "sourceCount": 1,
-      "participantCount": 12,
-      "latestAt": "2026-12-15T23:05:05.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
       "rank": 9,
-      "id": "nqyzbf13j74fdtapyfuktbbr3",
-      "title": "Adobe 为 Photoshop、Lightroom 推出关闭生成式 AI 设置",
-      "sourceName": "TechCrunch：AI（RSS）",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "aihotUrl": "https://aihot.news/items/nqyzbf13j74fdtapyfuktbbr3",
-      "storyUrl": "https://aihot.news/story/8ea486b1-02f5-4bbd-bf39-cde7fe4e37b2",
-      "sourceCount": 3,
+      "id": "lzkpa0hljgbxlzhrp3e3regaz",
+      "title": "韩国“全民 AI”12月15日上线，性能说法遭评测质疑",
+      "sourceName": "The Decoder：AI News（RSS）",
+      "sourceUrl": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+      "aihotUrl": "https://aihot.news/items/lzkpa0hljgbxlzhrp3e3regaz",
+      "storyUrl": "https://aihot.news/story/87fee9f7-589e-4f6c-8c82-88774cadeebd",
+      "sourceCount": 1,
       "participantCount": 8,
-      "latestAt": "2026-12-16T15:45:27.000Z",
+      "latestAt": "2026-12-14T14:31:53.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -527,7 +680,7 @@
       "visual": {
         "entities": [
           {
-            "name": "TechCrunch：AI（RSS）",
+            "name": "The Decoder：AI News（RSS）",
             "asset": null,
             "assetSource": null,
             "tone": "#e9e4dc"
@@ -539,15 +692,15 @@
     },
     {
       "rank": 10,
-      "id": "q9n0abof5x8p52jx77ixuaccb",
-      "title": "Google 改版 Gemini 智能体并新增 Agent 标签页",
-      "sourceName": "X：Gemini (@GeminiApp)",
-      "sourceUrl": "https://x.com/GeminiApp/status/2132522045238051174",
-      "aihotUrl": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
-      "storyUrl": "https://aihot.news/story/18301055-14a2-476f-909a-ef87c404f6f7",
+      "id": "c0fwbn35w4nkyphcrn93g7c5l",
+      "title": "ChatGPT 合并 Chat 与 Work，升级推理与浏览器",
+      "sourceName": "X：ChatGPT (@ChatGPT)",
+      "sourceUrl": "https://x.com/ChatGPT/status/2132537083780825269",
+      "aihotUrl": "https://aihot.news/items/c0fwbn35w4nkyphcrn93g7c5l",
+      "storyUrl": "https://aihot.news/story/c5e39973-f7b5-4f1a-a77e-eec3f700ef34",
       "sourceCount": 2,
-      "participantCount": 19,
-      "latestAt": "2026-12-16T03:04:55.000Z",
+      "participantCount": 6,
+      "latestAt": "2026-12-14T20:20:29.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -555,10 +708,10 @@
       "visual": {
         "entities": [
           {
-            "name": "Google DeepMind",
-            "asset": "/assets/identities/googledeepmind.jpg",
-            "assetSource": "https://x.com/GoogleDeepMind",
-            "tone": "#e4eaf4"
+            "name": "X：ChatGPT (@ChatGPT)",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
           }
         ],
         "caption": "热点",
