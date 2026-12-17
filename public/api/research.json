@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-17T13:40:37.893Z",
-      "lastSuccessAt": "2026-12-17T13:40:37.893Z",
-      "nextCheckAt": 1797518437893,
+      "checkedAt": "2026-12-17T18:40:19.739Z",
+      "lastSuccessAt": "2026-12-17T18:40:19.739Z",
+      "nextCheckAt": 1797536419739,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,10 +24,10 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-17T13:40:37.894Z",
-      "lastSuccessAt": "2026-12-17T13:40:37.894Z",
-      "nextCheckAt": 1797518437894,
       "status": "ok",
+      "nextCheckAt": 1797536419740,
+      "checkedAt": "2026-12-17T18:40:19.740Z",
+      "lastSuccessAt": "2026-12-17T18:40:19.740Z",
       "failures": 0,
       "avatar": {
         "name": "人人都是产品经理",
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-17T13:40:37.895Z",
-      "lastSuccessAt": "2026-12-17T13:40:37.895Z",
-      "nextCheckAt": 1797518437895,
+      "checkedAt": "2026-12-17T18:40:19.742Z",
+      "lastSuccessAt": "2026-12-17T18:40:19.742Z",
+      "nextCheckAt": 1797536419742,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,9 +68,9 @@
     },
     {
       "id": "n8n",
-      "checkedAt": "2026-12-17T13:40:38.025Z",
-      "lastSuccessAt": "2026-12-17T13:40:38.025Z",
-      "nextCheckAt": 1797518438025,
+      "checkedAt": "2026-12-17T18:40:19.868Z",
+      "lastSuccessAt": "2026-12-17T18:40:19.868Z",
+      "nextCheckAt": 1797536419868,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -90,9 +90,49 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1797518437893,
+  "nextCheckAt": 1797536419739,
   "refreshing": false,
   "items": [
+    {
+      "id": "n8n:https://blog.n8n.io/partner-ecosystem-2026/",
+      "title": "In 2026, partners chose n8n as the AI orchestration layer",
+      "summary": "Enterprises don't adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. Th",
+      "publishedAt": "2026-12-17T14:14:07.000Z",
+      "url": "https://blog.n8n.io/partner-ecosystem-2026/",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
+        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "n8n Blog",
+            "asset": "/assets/identities/n8n.png",
+            "tone": "#f2e0df"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "n8n Blog",
+          "asset": "/assets/identities/n8n.png",
+          "tone": "#f2e0df"
+        }
+      },
+      "researchId": "n8n",
+      "sourceName": "n8n Blog",
+      "sourceUrl": "https://blog.n8n.io/partner-ecosystem-2026/",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "英文官方博客",
+      "brief": "Enterprises don't adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. Th",
+      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://blog.n8n.io/rss/",
+      "priority": "lead"
+    },
     {
       "id": "woshipm:https://www.woshipm.com/pd/6512194.html",
       "title": "淘天设计：品牌规范AI审核实践",
@@ -131,7 +171,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "lead"
+      "priority": "important"
     },
     {
       "id": "n8n:https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
@@ -211,7 +251,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
+      "priority": "normal"
     },
     {
       "id": "ph:https://www.producthunt.com/products/google",
@@ -533,46 +573,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://sspai.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/workflows-in-your-skills/",
-      "title": "Workflows in your skills",
-      "summary": "If you've ever given an agent a skill, you'll know how this goes. The skill says \"always look the order up before you reply\", and most of the time the agent does exactly that. Then in true agent fashion, one day it decid",
-      "publishedAt": "2026-12-15T18:58:29.000Z",
-      "url": "https://blog.n8n.io/workflows-in-your-skills/",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "n8n Blog",
-          "asset": "/assets/identities/n8n.png",
-          "tone": "#f2e0df"
-        }
-      },
-      "researchId": "n8n",
-      "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/workflows-in-your-skills/",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "英文官方博客",
-      "brief": "If you've ever given an agent a skill, you'll know how this goes. The skill says \"always look the order up before you reply\", and most of the time the agent does exactly that. Then in true agent fashion, one day it decid",
-      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://blog.n8n.io/rss/",
       "priority": "normal"
     }
   ],
