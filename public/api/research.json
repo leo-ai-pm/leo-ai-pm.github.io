@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-18T13:58:26.682Z",
-      "lastSuccessAt": "2026-12-18T13:58:26.682Z",
-      "nextCheckAt": 1797605906682,
+      "checkedAt": "2026-12-18T18:45:12.823Z",
+      "lastSuccessAt": "2026-12-18T18:45:12.823Z",
+      "nextCheckAt": 1797623112823,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-18T13:58:26.683Z",
-      "lastSuccessAt": "2026-12-18T13:58:26.683Z",
-      "nextCheckAt": 1797605906683,
+      "checkedAt": "2026-12-18T18:45:12.824Z",
+      "lastSuccessAt": "2026-12-18T18:45:12.824Z",
+      "nextCheckAt": 1797623112824,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-18T13:58:26.683Z",
-      "lastSuccessAt": "2026-12-18T13:58:26.683Z",
-      "nextCheckAt": 1797605906683,
+      "checkedAt": "2026-12-18T18:45:12.825Z",
+      "lastSuccessAt": "2026-12-18T18:45:12.825Z",
+      "nextCheckAt": 1797623112825,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,9 +68,9 @@
     },
     {
       "id": "n8n",
-      "checkedAt": "2026-12-18T13:58:26.838Z",
-      "lastSuccessAt": "2026-12-18T13:58:26.838Z",
-      "nextCheckAt": 1797605906838,
+      "checkedAt": "2026-12-18T18:45:13.366Z",
+      "lastSuccessAt": "2026-12-18T18:45:13.366Z",
+      "nextCheckAt": 1797623113366,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -90,9 +90,49 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1797605906682,
+  "nextCheckAt": 1797623112823,
   "refreshing": false,
   "items": [
+    {
+      "id": "n8n:https://blog.n8n.io/new-in-n8n-agents-guardrails/",
+      "title": "New in n8n Agents: Guardrails",
+      "summary": "Every agent prompt has had a line like this somewhere: “Never share customer email addresses.” “Don’t make refunds over $100.” “Stay on topic.”Most of the time, the model listens. But “most of the time” isn’t good",
+      "publishedAt": "2026-12-18T16:04:34.000Z",
+      "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "n8n Blog",
+            "asset": "/assets/identities/n8n.png",
+            "tone": "#f2e0df"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "n8n Blog",
+          "asset": "/assets/identities/n8n.png",
+          "tone": "#f2e0df"
+        }
+      },
+      "researchId": "n8n",
+      "sourceName": "n8n Blog",
+      "sourceUrl": "https://blog.n8n.io/new-in-n8n-agents-guardrails/",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "英文官方博客",
+      "brief": "Every agent prompt has had a line like this somewhere: “Never share customer email addresses.” “Don’t make refunds over $100.” “Stay on topic.”Most of the time, the model listens. But “most of the time” isn’t good",
+      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://blog.n8n.io/rss/",
+      "priority": "lead"
+    },
     {
       "id": "woshipm:https://www.woshipm.com/ai/6512751.html",
       "title": "从 HappyWan 观察年末视频模型混战：长时与低价之后，竞争转向全链路",
@@ -131,7 +171,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "lead"
+      "priority": "important"
     },
     {
       "id": "woshipm:https://www.woshipm.com/ai/6512815.html",
@@ -211,7 +251,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
+      "priority": "normal"
     },
     {
       "id": "ph:https://www.producthunt.com/products/tinysearch",
@@ -451,46 +491,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://sspai.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
-      "title": "n8n Assistant for Enterprise: more builders, same governance",
-      "summary": "n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in public beta for self-hosted Enterprise and Business, with admin controls.",
-      "publishedAt": "2026-12-16T08:48:54.000Z",
-      "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "n8n Blog",
-          "asset": "/assets/identities/n8n.png",
-          "tone": "#f2e0df"
-        }
-      },
-      "researchId": "n8n",
-      "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "英文官方博客",
-      "brief": "n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in public beta for self-hosted Enterprise and Business, with admin controls.",
-      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://blog.n8n.io/rss/",
       "priority": "normal"
     }
   ],

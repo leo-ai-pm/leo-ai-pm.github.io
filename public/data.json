@@ -1,7 +1,7 @@
 {
-  "date": "2026年12月18日",
+  "date": "2026年12月19日",
   "demo": false,
-  "updatedAt": "2026-12-18T13:59:16.917Z",
+  "updatedAt": "2026-12-18T18:45:38.215Z",
   "editionLabel": "AIHOT 2.0 · 个人阅读版",
   "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
   "sync": {
@@ -15,7 +15,7 @@
     "received": 297,
     "latestCount": 3,
     "archiveCount": 1,
-    "peopleStatus": "ok"
+    "peopleStatus": "error"
   },
   "sources": {
     "groups": [
@@ -296,17 +296,24 @@
     {
       "rank": 1,
       "id": "cuyobrnr0tj0xwvixkqnaupvn",
-      "title": "Anthropic 公开首批 Claude 科学猜想并设最高 1 亿美元验证资助",
+      "title": "Anthropic 公开 Claude 生物学猜想并设 1 亿美元验证资助",
       "sourceName": "X：Dario Amodei (@DarioAmodei)",
       "sourceUrl": "https://x.com/DarioAmodei/status/2133656852638634030",
       "aihotUrl": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
       "storyUrl": "https://aihot.news/story/55cbb388-52a1-4181-ba66-f6b34a10c6d6",
-      "sourceCount": 4,
-      "participantCount": 31,
-      "latestAt": "2026-12-18T13:00:03.000Z",
+      "sourceCount": 5,
+      "participantCount": 33,
+      "latestAt": "2026-12-18T17:00:22.000Z",
       "expanded": true,
-      "latest": "Anthropic 悬赏 1 亿美元，请科学家验证 Claude 的生物学猜想",
+      "latest": "Anthropic 发布 Claude 生物学猜想目录，悬赏 1 亿美元请科学家验证",
       "reports": [
+        {
+          "title": "Anthropic 发布 Claude 生物学猜想目录，悬赏 1 亿美元请科学家验证",
+          "sourceName": "Ars Technica：AI（RSS）",
+          "sourceUrl": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "aihotUrl": "https://aihot.news/items/l8po4kt2fdxme8ednq9r71bnj",
+          "publishedAt": "2026-12-18T17:00:22.000Z"
+        },
         {
           "title": "Anthropic 悬赏 1 亿美元，请科学家验证 Claude 的生物学猜想",
           "sourceName": "The Verge：AI（RSS）",
@@ -320,13 +327,6 @@
           "sourceUrl": "https://latent.space/p/ainews-claude-conjectures/",
           "aihotUrl": "https://aihot.news/items/o24yu7ss4c160dobeuu3khx67",
           "publishedAt": "2026-12-18T03:39:31.000Z"
-        },
-        {
-          "title": "Anthropic 用数千个 Claude 智能体生成生物学线索，开放目录 Claude Conjectures",
-          "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/043/850.htm",
-          "aihotUrl": "https://aihot.news/items/wty992rbe41ndetsvi3wltrwc",
-          "publishedAt": "2026-12-18T02:13:43.377Z"
         }
       ],
       "related": [],
@@ -345,118 +345,40 @@
     },
     {
       "rank": 2,
-      "id": "bjcwenk1d25weuy0sk1948562",
-      "title": "Mistral 发布 Mistral 5 Flash 与 Nano 开放权重预览版",
-      "sourceName": "Mistral AI：News（网页）",
-      "sourceUrl": "https://mistral.ai/news/mistral-5/",
-      "aihotUrl": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
-      "storyUrl": "https://aihot.news/story/9c78f981-c4c5-456d-94db-3417e7f00370",
-      "sourceCount": 10,
-      "participantCount": 23,
-      "latestAt": "2026-12-18T11:49:29.000Z",
+      "id": "abk23wtff8x00mztbp95ucjyr",
+      "title": "Google 发布 Gemini Helium，接替 Hydrogen",
+      "sourceName": "Google Blog：AI（RSS）",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "aihotUrl": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+      "storyUrl": "https://aihot.news/story/bcceea68-5761-413c-aaa3-107c5d7289d0",
+      "sourceCount": 9,
+      "participantCount": 21,
+      "latestAt": "2026-12-18T17:51:18.000Z",
       "expanded": true,
-      "latest": "Mistral 发布开源预览版 Mistral 5 Flash 与 Nano，Flash 以 40 分居非中国开源模型之首",
+      "latest": "Gemini 4 Helium 登顶 Agent Arena Index 第二快",
       "reports": [
         {
-          "title": "Mistral 发布开源预览版 Mistral 5 Flash 与 Nano，Flash 以 40 分居非中国开源模型之首",
-          "sourceName": "The Decoder：AI News（RSS）",
-          "sourceUrl": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-          "aihotUrl": "https://aihot.news/items/nd3qtlu3lr3d7b30s442wnmog",
-          "publishedAt": "2026-12-18T11:49:29.000Z"
+          "title": "Gemini 4 Helium 登顶 Agent Arena Index 第二快",
+          "sourceName": "X：Arena (@arena)",
+          "sourceUrl": "https://x.com/arena/status/2133983457110016005",
+          "aihotUrl": "https://aihot.news/items/unxwg8yy7f7hd05obda7m92z7",
+          "publishedAt": "2026-12-18T17:51:18.000Z"
         },
         {
-          "title": "Mistral AI 发布 Mistral 5 Flash 与 Nano 开放权重 MoE 模型",
-          "sourceName": "MarkTechPost（RSS）",
-          "sourceUrl": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-          "aihotUrl": "https://aihot.news/items/p9nc5r7xb6xwfedu1nnad5n4b",
-          "publishedAt": "2026-12-18T08:24:50.000Z"
+          "title": "Google 发布 Gemini Helium，主打高速度低成本的高负载智能体工作流",
+          "sourceName": "X：Google AI Studio (@GoogleAIStudio)",
+          "sourceUrl": "https://x.com/GoogleAIStudio/status/2133976431269138518",
+          "aihotUrl": "https://aihot.news/items/ei0ntthbm46bog9r2fyo9m5he",
+          "publishedAt": "2026-12-18T17:23:23.000Z"
         },
         {
-          "title": "Mistral 发布 Mistral 5 Nano/Flash 预览版，AA 智能指数逼近 DeepSeek V4.1 Flash 1214",
-          "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/043/930.htm",
-          "aihotUrl": "https://aihot.news/items/jxxn2azs8r1ykjhpppt2ooenh",
-          "publishedAt": "2026-12-18T03:26:05.103Z"
+          "title": "Gemini Helium 上线 OpenRouter",
+          "sourceName": "X：OpenRouter (@OpenRouter)",
+          "sourceUrl": "https://x.com/OpenRouter/status/2133975968280899874",
+          "aihotUrl": "https://aihot.news/items/kfejrgkyzyaa3rtkeyu1a85xn",
+          "publishedAt": "2026-12-18T17:21:32.000Z"
         }
       ],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "Mistral AI：News（网页）",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 3,
-      "id": "img1zror5hnqjh5qypvodil1z",
-      "title": "Meta发布Muse Video 2与Muse Image 2",
-      "sourceName": "Meta：Newsroom · AI（RSS）",
-      "sourceUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-      "aihotUrl": "https://aihot.news/items/img1zror5hnqjh5qypvodil1z",
-      "storyUrl": "https://aihot.news/story/ce469379-8f6c-45a2-b90e-c435286e195f",
-      "sourceCount": 8,
-      "participantCount": 30,
-      "latestAt": "2026-12-17T09:33:28.000Z",
-      "expanded": true,
-      "latest": "Meta 发布 Muse Video 2 与 Muse Image 2 模型",
-      "reports": [
-        {
-          "title": "Meta 发布 Muse Video 2 与 Muse Image 2 模型",
-          "sourceName": "The Decoder：AI News（RSS）",
-          "sourceUrl": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
-          "aihotUrl": "https://aihot.news/items/sljb9p7aqosxymnj2fwxghuuw",
-          "publishedAt": "2026-12-17T09:33:28.000Z"
-        },
-        {
-          "title": "Meta 发布 Muse Video 2 与 Muse Image 2，视频模型登顶多项榜单",
-          "sourceName": "IT之家·人工智能",
-          "sourceUrl": "https://www.ithome.com/1/043/500.htm",
-          "aihotUrl": "https://aihot.news/items/zrziq3xaraft2j3z9sryui0z7",
-          "publishedAt": "2026-12-17T07:37:41.210Z"
-        },
-        {
-          "title": "fal 上线 Muse Video 2 视频生成",
-          "sourceName": "X：fal (@fal)",
-          "sourceUrl": "https://x.com/fal/status/2133428312928137484",
-          "aihotUrl": "https://aihot.news/items/t4mu5jzyceqpn3omeemz3y95y",
-          "publishedAt": "2026-12-17T05:05:21.000Z"
-        }
-      ],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "Meta：Newsroom · AI（RSS）",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
-      "rank": 4,
-      "id": "trj8ox7yjzicdd9l368tzy30n",
-      "title": "Google DeepMind 发布网络安全模型 Gemini Titanium",
-      "sourceName": "Google DeepMind：Blog（RSS）",
-      "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "aihotUrl": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
-      "storyUrl": "https://aihot.news/story/486967a2-da73-426c-9e54-2cb0709245e3",
-      "sourceCount": 5,
-      "participantCount": 37,
-      "latestAt": "2026-12-16T22:01:11.000Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
       "related": [],
       "visual": {
         "entities": [
@@ -472,7 +394,113 @@
       }
     },
     {
+      "rank": 3,
+      "id": "jhlk8z7oqi6pyf1e8mwhn54sy",
+      "title": "OpenAI发布GPT-Live-1.2全双工视频语音模型",
+      "sourceName": "OpenAI 官网动态",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "aihotUrl": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+      "storyUrl": "https://aihot.news/story/078ffc9d-c311-44bd-9d0b-6fc64a17125a",
+      "sourceCount": 3,
+      "participantCount": 15,
+      "latestAt": "2026-12-18T18:30:54.000Z",
+      "expanded": true,
+      "latest": "Greg Brockman 推荐 ChatGPT 实时视频对话，OpenAI 发布 GPT-Live-1.2",
+      "reports": [
+        {
+          "title": "Greg Brockman 推荐 ChatGPT 实时视频对话，OpenAI 发布 GPT-Live-1.2",
+          "sourceName": "X：Greg Brockman (@gdb)",
+          "sourceUrl": "https://x.com/gdb/status/2133993424911282209",
+          "aihotUrl": "https://aihot.news/items/uij4tkro6d8vbo7sudodk1blu",
+          "publishedAt": "2026-12-18T18:30:54.000Z"
+        },
+        {
+          "title": "OpenAI 发布 GPT-Live-1.2 语音模型，ChatGPT 可同时看、听、说",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "sourceUrl": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+          "aihotUrl": "https://aihot.news/items/bfgg4agmximlywotifaedr4yy",
+          "publishedAt": "2026-12-18T17:43:37.000Z"
+        },
+        {
+          "title": "GPT-Live-1.2 发布，支持实时视频输入",
+          "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
+          "sourceUrl": "https://x.com/OpenAIDevs/status/2133961438960185593",
+          "aihotUrl": "https://aihot.news/items/i60l4ys2qdo8yx6fyxak1jsxy",
+          "publishedAt": "2026-12-18T16:23:48.000Z"
+        }
+      ],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 4,
+      "id": "bjcwenk1d25weuy0sk1948562",
+      "title": "Mistral 发布 Mistral 5 Flash 与 Nano 开放权重预览版",
+      "sourceName": "Mistral AI：News（网页）",
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
+      "aihotUrl": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
+      "storyUrl": "https://aihot.news/story/9c78f981-c4c5-456d-94db-3417e7f00370",
+      "sourceCount": 9,
+      "participantCount": 23,
+      "latestAt": "2026-12-18T11:49:29.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "Mistral AI：News（网页）",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
       "rank": 5,
+      "id": "img1zror5hnqjh5qypvodil1z",
+      "title": "Meta发布Muse Video 2与Muse Image 2",
+      "sourceName": "Meta：Newsroom · AI（RSS）",
+      "sourceUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "aihotUrl": "https://aihot.news/items/img1zror5hnqjh5qypvodil1z",
+      "storyUrl": "https://aihot.news/story/ce469379-8f6c-45a2-b90e-c435286e195f",
+      "sourceCount": 8,
+      "participantCount": 29,
+      "latestAt": "2026-12-17T09:33:28.000Z",
+      "expanded": false,
+      "latest": "",
+      "reports": [],
+      "related": [],
+      "visual": {
+        "entities": [
+          {
+            "name": "Meta：Newsroom · AI（RSS）",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
+          }
+        ],
+        "caption": "热点",
+        "author": null
+      }
+    },
+    {
+      "rank": 6,
       "id": "kx01o941ddigcat4ktxoam38c",
       "title": "Meta开放Muse Realtime Voice语音模型，LiveKit接入",
       "sourceName": "Meta AI：Research Blog（网页）",
@@ -500,16 +528,16 @@
       }
     },
     {
-      "rank": 6,
-      "id": "uatkg2rrz6s7lrw1tcmzllznj",
-      "title": "Google 付 10 亿美元与 FTC 和解，学校可关闭搜索 AI",
+      "rank": 7,
+      "id": "lb7avl62nv0pw35hldars53gg",
+      "title": "火山引擎发布 Seedance 2.6，多家第三方平台接入",
       "sourceName": "IT之家·人工智能",
-      "sourceUrl": "https://www.ithome.com/1/043/810.htm",
-      "aihotUrl": "https://aihot.news/items/uatkg2rrz6s7lrw1tcmzllznj",
-      "storyUrl": "https://aihot.news/story/c6cbf7bc-bb80-4040-8472-6d8ca3f22d18",
-      "sourceCount": 5,
-      "participantCount": 30,
-      "latestAt": "2026-12-18T00:06:56.617Z",
+      "sourceUrl": "https://www.ithome.com/1/042/676.htm",
+      "aihotUrl": "https://aihot.news/items/lb7avl62nv0pw35hldars53gg",
+      "storyUrl": "https://aihot.news/story/5124035f-1ac1-42aa-9ed5-8f1ba441b4c3",
+      "sourceCount": 7,
+      "participantCount": 13,
+      "latestAt": "2026-12-18T17:45:06.000Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -517,10 +545,10 @@
       "visual": {
         "entities": [
           {
-            "name": "Google DeepMind",
-            "asset": "/assets/identities/googledeepmind.jpg",
-            "assetSource": "https://x.com/GoogleDeepMind",
-            "tone": "#e4eaf4"
+            "name": "IT之家·人工智能",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
           }
         ],
         "caption": "热点",
@@ -528,7 +556,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "r3mkxwa60l7tzy94mmkxcytar",
       "title": "Thinking Machines 开放 Inkling Interaction 试用",
       "sourceName": "Thinking Machines Lab：News（网页）",
@@ -536,7 +564,7 @@
       "aihotUrl": "https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar",
       "storyUrl": "https://aihot.news/story/24da0c5d-e1da-458c-b043-b84a050ebb63",
       "sourceCount": 3,
-      "participantCount": 14,
+      "participantCount": 15,
       "latestAt": "2026-12-18T01:32:25.000Z",
       "expanded": false,
       "latest": "",
@@ -556,34 +584,6 @@
       }
     },
     {
-      "rank": 8,
-      "id": "agcw4zu1azmhisvx25ejbjtii",
-      "title": "马斯克预告 Grok 4.8 下周发布，并透露 4.9 计划",
-      "sourceName": "X：Elon Musk (@elonmusk, xAI)",
-      "sourceUrl": "https://x.com/elonmusk/status/2133743338071212488",
-      "aihotUrl": "https://aihot.news/items/agcw4zu1azmhisvx25ejbjtii",
-      "storyUrl": "https://aihot.news/story/b6ab0546-0d26-4514-b67c-d62cf34bbfc4",
-      "sourceCount": 2,
-      "participantCount": 10,
-      "latestAt": "2026-12-18T05:10:06.527Z",
-      "expanded": false,
-      "latest": "",
-      "reports": [],
-      "related": [],
-      "visual": {
-        "entities": [
-          {
-            "name": "X：Elon Musk (@elonmusk, xAI)",
-            "asset": null,
-            "assetSource": null,
-            "tone": "#e9e4dc"
-          }
-        ],
-        "caption": "热点",
-        "author": null
-      }
-    },
-    {
       "rank": 9,
       "id": "ql36w8xibnwau212in8z8deje",
       "title": "OpenAI 为 ChatGPT 智能体 Dots 推出 Apple Watch 应用",
@@ -592,7 +592,7 @@
       "aihotUrl": "https://aihot.news/items/ql36w8xibnwau212in8z8deje",
       "storyUrl": "https://aihot.news/story/0a10f2a0-18ed-4a00-b65b-903f64b4d9cc",
       "sourceCount": 2,
-      "participantCount": 10,
+      "participantCount": 11,
       "latestAt": "2026-12-18T04:11:31.623Z",
       "expanded": false,
       "latest": "",
@@ -613,15 +613,15 @@
     },
     {
       "rank": 10,
-      "id": "g10zyqs4b3rj1xvzolahr8sbj",
-      "title": "Claude 桌面端推出 Quick write 语音听写",
-      "sourceName": "Claude 应用发布说明",
-      "sourceUrl": "https://claude.com/changelog/dictate-with-quick-write",
-      "aihotUrl": "https://aihot.news/items/g10zyqs4b3rj1xvzolahr8sbj",
-      "storyUrl": "https://aihot.news/story/5c786143-daa7-44c7-8601-ff2f14c89b62",
-      "sourceCount": 3,
-      "participantCount": 12,
-      "latestAt": "2026-12-17T18:29:26.000Z",
+      "id": "agcw4zu1azmhisvx25ejbjtii",
+      "title": "马斯克预告 Grok 4.8 下周发布，并透露 4.9 计划",
+      "sourceName": "X：Elon Musk (@elonmusk, xAI)",
+      "sourceUrl": "https://x.com/elonmusk/status/2133743338071212488",
+      "aihotUrl": "https://aihot.news/items/agcw4zu1azmhisvx25ejbjtii",
+      "storyUrl": "https://aihot.news/story/b6ab0546-0d26-4514-b67c-d62cf34bbfc4",
+      "sourceCount": 2,
+      "participantCount": 10,
+      "latestAt": "2026-12-18T05:10:06.527Z",
       "expanded": false,
       "latest": "",
       "reports": [],
@@ -629,10 +629,10 @@
       "visual": {
         "entities": [
           {
-            "name": "Anthropic",
-            "asset": "/assets/identities/anthropicai.jpg",
-            "assetSource": "https://x.com/AnthropicAI",
-            "tone": "#eddfd0"
+            "name": "X：Elon Musk (@elonmusk, xAI)",
+            "asset": null,
+            "assetSource": null,
+            "tone": "#e9e4dc"
           }
         ],
         "caption": "热点",
