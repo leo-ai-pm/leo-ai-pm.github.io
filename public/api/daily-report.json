@@ -1,25 +1,25 @@
 {
-  "status": "error",
-  "checkedAt": "2026-12-14T22:16:35.627Z",
-  "message": "今日导读暂时无法更新，已保留上次内容。",
+  "status": "ok",
+  "checkedAt": "2026-12-18T01:42:36.018Z",
+  "message": "",
   "report": {
-    "date": "2026-12-14",
-    "dateLabel": "2026年12月14日",
-    "weekday": "周一",
-    "issue": 92,
-    "generatedAt": "2026-12-14T00:00:00.523Z",
-    "aihotUrl": "https://aihot.news/daily/2026-12-14",
+    "date": "2026-12-18",
+    "dateLabel": "2026年12月18日",
+    "weekday": "周五",
+    "issue": 96,
+    "generatedAt": "2026-12-18T00:00:00.540Z",
+    "aihotUrl": "https://aihot.news/daily/2026-12-18",
     "lead": {
-      "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
-      "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
-      "aihotUrl": "https://aihot.news/daily/2026-12-14",
+      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+      "summary": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。",
+      "aihotUrl": "https://aihot.news/daily/2026-12-18",
       "visual": {
         "entities": [
           {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
+            "name": "Anthropic",
+            "asset": "/assets/identities/anthropicai.jpg",
+            "assetSource": "https://x.com/AnthropicAI",
+            "tone": "#eddfd0"
           }
         ],
         "caption": "今日导读",
@@ -28,14 +28,61 @@
     },
     "sections": [
       {
+        "label": "模型发布/更新",
+        "items": [
+          {
+            "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+            "summary": "Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
+            "sourceName": "Mistral AI：News（网页）",
+            "sourceUrl": "https://mistral.ai/news/mistral-5/",
+            "aihotUrl": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562"
+          },
+          {
+            "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
+            "summary": "Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。",
+            "sourceName": "Meta AI：Research Blog（网页）",
+            "sourceUrl": "https://research.meta.ai/blog/muse-realtime-voice",
+            "aihotUrl": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c"
+          },
+          {
+            "title": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型",
+            "summary": "腾讯混元发布 Hy Image3.5 正式版，相比 9 月的 preview 版提升了文生图与图生图的可控性、一致性和图像质量，新增视觉指代、透明图生成和组图生成功能，并支持更多小语种。",
+            "sourceName": "腾讯混元：Research（API）",
+            "sourceUrl": "https://hunyuan.tencent.com/research/100154?langVersion=zh",
+            "aihotUrl": "https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1"
+          },
+          {
+            "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
+            "summary": "Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的五个排名第一，Text to Video with audio 超过次优模型 50 Elo 以上。",
+            "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
+            "sourceUrl": "https://x.com/ArtificialAnlys/status/2133359406905761985",
+            "aihotUrl": "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms"
+          }
+        ]
+      },
+      {
         "label": "产品发布/更新",
         "items": [
           {
-            "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
-            "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。",
-            "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-            "sourceUrl": "https://x.com/adocomplete/status/2132219006992142626",
-            "aihotUrl": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
+            "title": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction",
+            "summary": "Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。",
+            "sourceName": "Thinking Machines Lab：News（网页）",
+            "sourceUrl": "https://thinkingmachines.ai/news/inkling-interaction/",
+            "aihotUrl": "https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar"
+          },
+          {
+            "title": "Vercel AI Gateway 上线 Google Gemini Live 1 与 Gemini Live Duplex 1",
+            "summary": "Vercel 宣布 Google 的 Gemini Live 1 和 Gemini Live Duplex 1 已在 AI Gateway 上线，两款均为实时音视频对话模型，支持超过 2,000 个表现力语音、摄像头和屏幕理解、自动隐式上下文缓存、Google Search grounding 和 SynthID 音频水印。",
+            "sourceName": "Vercel AI 动态",
+            "sourceUrl": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+            "aihotUrl": "https://aihot.news/items/dyukb1psc5lgjgcgnhrksafx2"
+          },
+          {
+            "title": "Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch",
+            "summary": "Factory 在 Workstreams 中推出 Autoresearch，一个面向自主多智能体研究的系统，通过 orchestrator 拆分任务、并行验证假设并管理预算。",
+            "sourceName": "Factory 研究 / 产品（RSS）",
+            "sourceUrl": "https://factory.com/news/autoresearch",
+            "aihotUrl": "https://aihot.news/items/n6v3xarvnu83c2ls1f7fvkutl"
           }
         ]
       },
@@ -43,26 +90,151 @@
         "label": "行业动态",
         "items": [
           {
-            "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
-            "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+            "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+            "summary": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。",
+            "sourceName": "X：Dario Amodei (@DarioAmodei)",
+            "sourceUrl": "https://x.com/DarioAmodei/status/2133656852638634030",
+            "aihotUrl": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn"
+          },
+          {
+            "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
+            "summary": "参议院银行委员会两党领导人致信要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就其先进 AI 芯片被走私流入中国的指控作证，若拒绝将发传票强制到庭。",
+            "sourceName": "TechCrunch：AI（RSS）",
+            "sourceUrl": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+            "aihotUrl": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx"
+          },
+          {
+            "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
+            "summary": "MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 Lean 内核及多个独立检查器验证。",
+            "sourceName": "IT之家·人工智能",
+            "sourceUrl": "https://www.ithome.com/1/043/583.htm",
+            "aihotUrl": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6"
+          },
+          {
+            "title": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道",
+            "summary": "据 CBS News 审阅的外交电报，调查人员在 18 个月内记录了至少 12 亿美元芯片经台湾周边网络走私至中国，其中包括被全面禁运的 Nvidia Blackwell Ultra 处理器，交易商使用空壳公司、多层中间商和伪造数据中心货运文件规避管制。",
             "sourceName": "The Decoder：AI News（RSS）",
-            "sourceUrl": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-            "aihotUrl": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
+            "sourceUrl": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+            "aihotUrl": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht"
+          }
+        ]
+      },
+      {
+        "label": "论文研究",
+        "items": [
+          {
+            "title": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录",
+            "summary": "Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。",
+            "sourceName": "Anthropic：Newsroom（网页）",
+            "sourceUrl": "https://www.anthropic.com/conjectures",
+            "aihotUrl": "https://aihot.news/items/jdqlqh03jora0d8chn1na926q"
           }
         ]
       }
     ],
     "flashes": [
       {
-        "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+        "title": "OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现",
         "summary": "",
-        "sourceName": "MarkTechPost（RSS）",
-        "sourceUrl": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-        "aihotUrl": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
-        "publishedAt": "2026-12-13T03:17:46.000Z"
+        "sourceName": "IT之家·人工智能",
+        "sourceUrl": "https://www.ithome.com/1/043/225.htm",
+        "aihotUrl": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
+        "publishedAt": "2026-12-17T01:28:39.943Z"
+      },
+      {
+        "title": "前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准",
+        "summary": "",
+        "sourceName": "TechCrunch：AI（RSS）",
+        "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "aihotUrl": "https://aihot.news/items/q6iqw9d95sqj5aocvmzip0qcp",
+        "publishedAt": "2026-12-17T00:21:58.000Z"
+      },
+      {
+        "title": "Claude Desktop 推出 Quick write 语音听写 beta，可在其他应用中口述输入",
+        "summary": "",
+        "sourceName": "Claude 应用发布说明",
+        "sourceUrl": "https://claude.com/changelog/dictate-with-quick-write",
+        "aihotUrl": "https://aihot.news/items/g10zyqs4b3rj1xvzolahr8sbj",
+        "publishedAt": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Databricks 介绍 Omnigent 五项新功能如何驱动 700 多个软件工厂",
+        "summary": "",
+        "sourceName": "Databricks：Blog（RSS）",
+        "sourceUrl": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+        "aihotUrl": "https://aihot.news/items/lozwftsrl31exd2s09yafklc1",
+        "publishedAt": "2026-12-17T06:25:14.000Z"
+      },
+      {
+        "title": "Claude 桌面端推出 quick write 语音输入 beta，并新增实时翻译和更多语音语言",
+        "summary": "",
+        "sourceName": "Claude：Blog（网页）",
+        "sourceUrl": "https://claude.com/blog/talk-instead-of-type",
+        "aihotUrl": "https://aihot.news/items/buzblxh3jw3608st729ylly7u",
+        "publishedAt": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用",
+        "summary": "",
+        "sourceName": "Suno：Blog（网页）",
+        "sourceUrl": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
+        "aihotUrl": "https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm",
+        "publishedAt": "2026-12-17T21:05:00.000Z"
+      },
+      {
+        "title": "Google DeepMind 发布开源多模态嵌入模型 EmbeddingGemma for Biomedicine",
+        "summary": "",
+        "sourceName": "Google Blog：AI（RSS）",
+        "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "aihotUrl": "https://aihot.news/items/dfawksxjc0ywzao3smt4awwu5",
+        "publishedAt": "2026-12-16T17:00:00.000Z"
+      },
+      {
+        "title": "Anthropic 总结六家团队评测新模型的四个最佳实践",
+        "summary": "",
+        "sourceName": "Claude：Blog（网页）",
+        "sourceUrl": "https://claude.com/blog/how-teams-evaluate-new-models",
+        "aihotUrl": "https://aihot.news/items/pvf38dd8yh9rcon0193snydvz",
+        "publishedAt": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Perplexity CLI 以 60 分并列 Artificial Analysis 编码智能体指数榜首",
+        "summary": "",
+        "sourceName": "Artificial Analysis 完整文章（网页）",
+        "sourceUrl": "https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index",
+        "aihotUrl": "https://aihot.news/items/eedbs71zy8jiz683bs0xg27uo",
+        "publishedAt": "2026-12-16T16:00:00.000Z"
+      },
+      {
+        "title": "斯坦福研究调查1853名美国聊天机器人用户 发现收益与代价并存",
+        "summary": "",
+        "sourceName": "Stanford HAI News（网页）",
+        "sourceUrl": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
+        "aihotUrl": "https://aihot.news/items/izveg77efjs6f5eczqyl6i12w",
+        "publishedAt": "2026-12-16T16:00:00.000Z"
       }
     ],
     "archive": [
+      {
+        "date": "2026-12-18",
+        "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+        "aihotUrl": "https://aihot.news/daily/2026-12-18"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+        "aihotUrl": "https://aihot.news/daily/2026-12-17"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+        "aihotUrl": "https://aihot.news/daily/2026-12-16"
+      },
+      {
+        "date": "2026-12-15",
+        "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+        "aihotUrl": "https://aihot.news/daily/2026-12-15"
+      },
       {
         "date": "2026-12-14",
         "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
@@ -147,28 +319,8 @@
         "date": "2026-11-28",
         "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
         "aihotUrl": "https://aihot.news/daily/2026-11-28"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "FT 报道 Nvidia 暂停向东南亚四国发运服务器",
-        "aihotUrl": "https://aihot.news/daily/2026-11-27"
-      },
-      {
-        "date": "2026-11-26",
-        "title": "Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法",
-        "aihotUrl": "https://aihot.news/daily/2026-11-26"
-      },
-      {
-        "date": "2026-11-25",
-        "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
-        "aihotUrl": "https://aihot.news/daily/2026-11-25"
-      },
-      {
-        "date": "2026-11-24",
-        "title": "NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会",
-        "aihotUrl": "https://aihot.news/daily/2026-11-24"
       }
     ],
-    "shapedAt": "2026-12-14T22:16:35.627Z"
+    "shapedAt": "2026-12-18T01:42:36.018Z"
   }
 }
