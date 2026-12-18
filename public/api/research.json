@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-18T07:17:17.993Z",
-      "lastSuccessAt": "2026-12-18T07:17:17.993Z",
-      "nextCheckAt": 1797581837993,
+      "checkedAt": "2026-12-18T13:58:26.682Z",
+      "lastSuccessAt": "2026-12-18T13:58:26.682Z",
+      "nextCheckAt": 1797605906682,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-18T07:17:17.995Z",
-      "lastSuccessAt": "2026-12-18T07:17:17.995Z",
-      "nextCheckAt": 1797581837995,
+      "checkedAt": "2026-12-18T13:58:26.683Z",
+      "lastSuccessAt": "2026-12-18T13:58:26.683Z",
+      "nextCheckAt": 1797605906683,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-18T07:17:17.996Z",
-      "lastSuccessAt": "2026-12-18T07:17:17.996Z",
-      "nextCheckAt": 1797581837996,
+      "checkedAt": "2026-12-18T13:58:26.683Z",
+      "lastSuccessAt": "2026-12-18T13:58:26.683Z",
+      "nextCheckAt": 1797605906683,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,10 +68,10 @@
     },
     {
       "id": "n8n",
+      "checkedAt": "2026-12-18T13:58:26.838Z",
+      "lastSuccessAt": "2026-12-18T13:58:26.838Z",
+      "nextCheckAt": 1797605906838,
       "status": "ok",
-      "nextCheckAt": 1797581838134,
-      "checkedAt": "2026-12-18T07:17:18.134Z",
-      "lastSuccessAt": "2026-12-18T07:17:18.134Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,19 +90,19 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1797581837993,
+  "nextCheckAt": 1797605906682,
   "refreshing": false,
   "items": [
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6512352.html",
-      "title": "我找到了多Agent互相派活儿的完美方式，并开源这个Skill",
-      "summary": "同时开着Claude Code、Codex、Antigravity和DeepSeek Harness的人越来越多，各有脾气，单押一个反而低效。作者开源了一套多Agent派活方案：任务能直接派进桌面软件会话栏，过程可审计，还会自动维护交接台账。 先叠个甲，标题所说的“完美调度”，并非是针对所有人、所有场景的完美调度，而是说对于我和大多数Agent用户来说，相对比较好理解、够轻量、高灵活性的多Agent调度方式。 电脑上的 AI 工具越来越",
-      "publishedAt": "2026-12-18T03:05:08.000Z",
-      "url": "https://www.woshipm.com/ai/6512352.html",
+      "id": "woshipm:https://www.woshipm.com/ai/6512751.html",
+      "title": "从 HappyWan 观察年末视频模型混战：长时与低价之后，竞争转向全链路",
+      "summary": "不到一个月，国内视频模型厂商悉数交出新作：三呆发MAGI-2，阿里推出HappyWan，快手上线Kling 4.5 Preview，爱诗发PixVerse V7，字节公布Seedance 2.6。竞争已越过单镜头画质，转向长时、低价与全链路控制权。 2026 年的最后几周，中国视频生成模型行业迎来了一轮密集迭代。 11 月下旬，Sand.ai 发布 MAGI-2；12 月 8 日，阿里推出 HappyWan；紧接着在 12 月 14 日",
+      "publishedAt": "2026-12-18T09:53:46.000Z",
+      "url": "https://www.woshipm.com/ai/6512751.html",
       "linkKind": "original",
       "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
+        "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
@@ -122,16 +122,216 @@
       },
       "researchId": "woshipm",
       "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6512352.html",
+      "sourceUrl": "https://www.woshipm.com/ai/6512751.html",
       "sourceGroup": "产品拆解",
       "category": "产品拆解",
       "platform": "中文产品社区",
-      "brief": "同时开着Claude Code、Codex、Antigravity和DeepSeek Harness的人越来越多，各有脾气，单押一个反而低效。作者开源了一套多Agent派活方案：任务能直接派进桌面软件会话栏，过程可审计，还会自动维护交接台账。 先叠个甲，标题所说的“完美调度”，并非是针对所有人、所有场景的完美调度，而是说对于我和大多数Agent用户来说，相对比较好理解、够轻量、高灵活性的多Agent调度方式。 电脑上的 AI 工具越来越",
+      "brief": "不到一个月，国内视频模型厂商悉数交出新作：三呆发MAGI-2，阿里推出HappyWan，快手上线Kling 4.5 Preview，爱诗发PixVerse V7，字节公布Seedance 2.6。竞争已越过单镜头画质，转向长时、低价与全链路控制权。 2026 年的最后几周，中国视频生成模型行业迎来了一轮密集迭代。 11 月下旬，Sand.ai 发布 MAGI-2；12 月 8 日，阿里推出 HappyWan；紧接着在 12 月 14 日",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
       "priority": "lead"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6512815.html",
+      "title": "一文带你上手 Agent Team",
+      "summary": "在过去，AI 把每件单点的事都干快了：写方案、写代码、跑测试、查数据。 可是我们反而更忙了：经常一个人对着四五个 AI 窗口反复搬运、反复交代背景。在团队里，则换成同事之间转手各自 AI 的产出，协作照样卡在人与人之间的沟通与对接。 人好像成了 AI 的项目经理，成了 AI 之间的传话筒。 原因并不在于我们选择哪个更聪明的模型，而是现在的 AI 工具只解决了单点执行，没有解决衔接。AI 很快，但是人反而变更累了。 因此，TRAE Age",
+      "publishedAt": "2026-12-18T09:36:11.000Z",
+      "url": "https://www.woshipm.com/ai/6512815.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
+        "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6512815.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "在过去，AI 把每件单点的事都干快了：写方案、写代码、跑测试、查数据。 可是我们反而更忙了：经常一个人对着四五个 AI 窗口反复搬运、反复交代背景。在团队里，则换成同事之间转手各自 AI 的产出，协作照样卡在人与人之间的沟通与对接。 人好像成了 AI 的项目经理，成了 AI 之间的传话筒。 原因并不在于我们选择哪个更聪明的模型，而是现在的 AI 工具只解决了单点执行，没有解决衔接。AI 很快，但是人反而变更累了。 因此，TRAE Age",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "important"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6512677.html",
+      "title": "都在测 DeepSeek V4.1 Flash，我们发现这款激活仅 15B 的开源模型也很「夯」",
+      "summary": "DeepSeek-V4.1-Flash刷屏之际，作者把它和低调的纯代码开源模型IQuest-Q1拉到同一张考卷：6道题覆盖三维建模、前端交互与物理仿真。后者每次仅激活15B，靠无头浏览器探针多轮迭代交出高完成度作品，总代码量还少一半。 这两天的 AI 编程圈，又被 DeepSeek 刷屏了。 凭借并行工具调用提速和「自主执行，一步到位」的工程升级，DeepSeek-V4.1-Flash（1214 版）一经放出，就引来不少开发者拿它手搓前",
+      "publishedAt": "2026-12-18T07:45:07.000Z",
+      "url": "https://www.woshipm.com/ai/6512677.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
+        "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6512677.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "DeepSeek-V4.1-Flash刷屏之际，作者把它和低调的纯代码开源模型IQuest-Q1拉到同一张考卷：6道题覆盖三维建模、前端交互与物理仿真。后者每次仅激活15B，靠无头浏览器探针多轮迭代交出高完成度作品，总代码量还少一半。 这两天的 AI 编程圈，又被 DeepSeek 刷屏了。 凭借并行工具调用提速和「自主执行，一步到位」的工程升级，DeepSeek-V4.1-Flash（1214 版）一经放出，就引来不少开发者拿它手搓前",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "important"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/tinysearch",
+      "title": "TinySearch",
+      "summary": "Web search API built for agents",
+      "publishedAt": "2026-12-18T05:44:34.000Z",
+      "url": "https://www.producthunt.com/products/tinysearch",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/tinysearch",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "Web search API built for agents",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/findmeprofit",
+      "title": "FindMeProfit",
+      "summary": "Your second set of eyes at every garage sale.",
+      "publishedAt": "2026-12-18T03:03:11.000Z",
+      "url": "https://www.producthunt.com/products/findmeprofit",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/findmeprofit",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "Your second set of eyes at every garage sale.",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/tinytoken",
+      "title": "tinytoken",
+      "summary": "Track AI agent usage & resume chats from your Mac menu bar",
+      "publishedAt": "2026-12-18T00:45:21.000Z",
+      "url": "https://www.producthunt.com/products/tinytoken",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/tinytoken",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "Track AI agent usage & resume chats from your Mac menu bar",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
     },
     {
       "id": "n8n:https://blog.n8n.io/partner-ecosystem-2026/",
@@ -171,7 +371,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "important"
+      "priority": "normal"
     },
     {
       "id": "n8n:https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
@@ -211,47 +411,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "important"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/google",
-      "title": "Gemini Live 1 & Gemini Live Duplex 1",
-      "summary": "Real-time AI that sees, listens and speaks simultaneously",
-      "publishedAt": "2026-12-17T07:15:33.000Z",
-      "url": "https://www.producthunt.com/products/google",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Google DeepMind",
-            "asset": "/assets/identities/googledeepmind.jpg",
-            "assetSource": "https://x.com/GoogleDeepMind",
-            "tone": "#e4eaf4"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/google",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "Real-time AI that sees, listens and speaks simultaneously",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
       "priority": "normal"
     },
     {
@@ -295,86 +454,6 @@
       "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/hermes-4",
-      "title": "Hermes Mobile",
-      "summary": "The official Hermes Agent app for iOS and Android",
-      "publishedAt": "2026-12-17T02:43:15.000Z",
-      "url": "https://www.producthunt.com/products/hermes-4",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/hermes-4",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "The official Hermes Agent app for iOS and Android",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/infercloud",
-      "title": "InferCloud",
-      "summary": "Provisioning and connecting local AI inference",
-      "publishedAt": "2026-12-16T17:16:09.000Z",
-      "url": "https://www.producthunt.com/products/infercloud",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/infercloud",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "Provisioning and connecting local AI inference",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "normal"
-    },
-    {
       "id": "n8n:https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
       "title": "n8n Assistant for Enterprise: more builders, same governance",
       "summary": "n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in public beta for self-hosted Enterprise and Business, with admin controls.",
@@ -412,86 +491,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "sspai:https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
-      "title": "有关后量子加密，你值得了解的这些事",
-      "summary": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...查看全文本文为会员文章，出自<",
-      "publishedAt": "2026-12-16T07:23:01.000Z",
-      "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "优惠结束后，这项工具仍值得加入你的日常工作流吗？",
-        "method": "选一项固定任务，对比正常价格下的单次成本、可用结果和人工返工时间。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "少数派",
-            "asset": null,
-            "tone": "#eee3dc"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "少数派",
-          "asset": null,
-          "tone": "#eee3dc"
-        }
-      },
-      "researchId": "sspai",
-      "sourceName": "少数派",
-      "sourceUrl": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "中文媒体",
-      "brief": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...查看全文本文为会员文章，出自<",
-      "question": "实践问题：放进你自己的工作流程后，节省了哪一步，增加了什么成本？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://sspai.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "sspai:https://sspai.com/post/118379",
-      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-      "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。",
-      "publishedAt": "2026-12-16T03:08:23.000Z",
-      "url": "https://sspai.com/post/118379",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "少数派",
-            "asset": null,
-            "tone": "#eee3dc"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "少数派",
-          "asset": null,
-          "tone": "#eee3dc"
-        }
-      },
-      "researchId": "sspai",
-      "sourceName": "少数派",
-      "sourceUrl": "https://sspai.com/post/118379",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "中文媒体",
-      "brief": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。",
-      "question": "实践问题：放进你自己的工作流程后，节省了哪一步，增加了什么成本？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://sspai.com/feed",
       "priority": "normal"
     }
   ],
