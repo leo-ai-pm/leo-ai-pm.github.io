@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-18T01:41:43.167Z",
-      "lastSuccessAt": "2026-12-18T01:41:43.167Z",
-      "nextCheckAt": 1797561703167,
+      "checkedAt": "2026-12-18T07:17:17.993Z",
+      "lastSuccessAt": "2026-12-18T07:17:17.993Z",
+      "nextCheckAt": 1797581837993,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-18T01:41:43.168Z",
-      "lastSuccessAt": "2026-12-18T01:41:43.168Z",
-      "nextCheckAt": 1797561703168,
+      "checkedAt": "2026-12-18T07:17:17.995Z",
+      "lastSuccessAt": "2026-12-18T07:17:17.995Z",
+      "nextCheckAt": 1797581837995,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-18T01:41:43.169Z",
-      "lastSuccessAt": "2026-12-18T01:41:43.169Z",
-      "nextCheckAt": 1797561703169,
+      "checkedAt": "2026-12-18T07:17:17.996Z",
+      "lastSuccessAt": "2026-12-18T07:17:17.996Z",
+      "nextCheckAt": 1797581837996,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -69,9 +69,9 @@
     {
       "id": "n8n",
       "status": "ok",
-      "nextCheckAt": 1797561703423,
-      "checkedAt": "2026-12-18T01:41:43.423Z",
-      "lastSuccessAt": "2026-12-18T01:41:43.423Z",
+      "nextCheckAt": 1797581838134,
+      "checkedAt": "2026-12-18T07:17:18.134Z",
+      "lastSuccessAt": "2026-12-18T07:17:18.134Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,9 +90,49 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1797561703167,
+  "nextCheckAt": 1797581837993,
   "refreshing": false,
   "items": [
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6512352.html",
+      "title": "我找到了多Agent互相派活儿的完美方式，并开源这个Skill",
+      "summary": "同时开着Claude Code、Codex、Antigravity和DeepSeek Harness的人越来越多，各有脾气，单押一个反而低效。作者开源了一套多Agent派活方案：任务能直接派进桌面软件会话栏，过程可审计，还会自动维护交接台账。 先叠个甲，标题所说的“完美调度”，并非是针对所有人、所有场景的完美调度，而是说对于我和大多数Agent用户来说，相对比较好理解、够轻量、高灵活性的多Agent调度方式。 电脑上的 AI 工具越来越",
+      "publishedAt": "2026-12-18T03:05:08.000Z",
+      "url": "https://www.woshipm.com/ai/6512352.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6512352.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "同时开着Claude Code、Codex、Antigravity和DeepSeek Harness的人越来越多，各有脾气，单押一个反而低效。作者开源了一套多Agent派活方案：任务能直接派进桌面软件会话栏，过程可审计，还会自动维护交接台账。 先叠个甲，标题所说的“完美调度”，并非是针对所有人、所有场景的完美调度，而是说对于我和大多数Agent用户来说，相对比较好理解、够轻量、高灵活性的多Agent调度方式。 电脑上的 AI 工具越来越",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "lead"
+    },
     {
       "id": "n8n:https://blog.n8n.io/partner-ecosystem-2026/",
       "title": "In 2026, partners chose n8n as the AI orchestration layer",
@@ -131,46 +171,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "lead"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/pd/6512194.html",
-      "title": "淘天设计：品牌规范AI审核实践",
-      "summary": "前言 每次营销活动，线上线下都会产生大量投放素材。设计师需要逐一审核：品牌标识是否符合规范，活动时间和活动内容是否准确，画面的文字是否清晰、构图是否合理，以及素材的尺寸、安全区和呈现方式是否符合媒介要求。 审核工作往往数量多、时间集中、媒介要求复杂，既需要反复核对细节，也依赖设计师对品牌规范和投放场景的经验判断。面对这些挑战，我们开始思考：如何借助AI能力，将设计师的经验转化为可复用的判断依据，辅助完成素材审核？ 投放流程示意 AI辅助",
-      "publishedAt": "2026-12-17T09:24:29.000Z",
-      "url": "https://www.woshipm.com/pd/6512194.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
-        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/pd/6512194.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "前言 每次营销活动，线上线下都会产生大量投放素材。设计师需要逐一审核：品牌标识是否符合规范，活动时间和活动内容是否准确，画面的文字是否清晰、构图是否合理，以及素材的尺寸、安全区和呈现方式是否符合媒介要求。 审核工作往往数量多、时间集中、媒介要求复杂，既需要反复核对细节，也依赖设计师对品牌规范和投放场景的经验判断。面对这些挑战，我们开始思考：如何借助AI能力，将设计师的经验转化为可复用的判断依据，辅助完成素材审核？ 投放流程示意 AI辅助",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
       "priority": "important"
     },
     {
@@ -214,46 +214,6 @@
       "priority": "important"
     },
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6512081.html",
-      "title": "WorkBuddy憋足劲，一口气上线3个新模型",
-      "summary": "WorkBuddy 一口气上新三个模型：DeepSeek-V4.1-Flash-1214 能后台开浏览器点开《雪中悍刀行》，MiniMax M4 Highspeed 两分多钟跑完同一任务，生图默认切到 Hy Image 3.5，作者的实测连积分消耗都记了。 WorkBuddy 中新模又有更新。 这次，一口气上线了 3 个模型。 既有大语言模型，也有AI 图片生成模型。 接下来一个一个说。 1、DeepSeek-V4.1-Flash，更新",
-      "publishedAt": "2026-12-17T08:05:33.000Z",
-      "url": "https://www.woshipm.com/ai/6512081.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6512081.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "WorkBuddy 一口气上新三个模型：DeepSeek-V4.1-Flash-1214 能后台开浏览器点开《雪中悍刀行》，MiniMax M4 Highspeed 两分多钟跑完同一任务，生图默认切到 Hy Image 3.5，作者的实测连积分消耗都记了。 WorkBuddy 中新模又有更新。 这次，一口气上线了 3 个模型。 既有大语言模型，也有AI 图片生成模型。 接下来一个一个说。 1、DeepSeek-V4.1-Flash，更新",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "normal"
-    },
-    {
       "id": "ph:https://www.producthunt.com/products/google",
       "title": "Gemini Live 1 & Gemini Live Duplex 1",
       "summary": "Real-time AI that sees, listens and speaks simultaneously",
@@ -292,47 +252,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6511989.html",
-      "title": "GPT-6.3 Astra多模态实测：从碎纸复原到Blender重建圆明园",
-      "summary": "把狗狗照片和三份文件一起塞进碎纸机，GPT-6.3 Astra 花 20 分钟拼回四张纸并数清纸张数量；从猜笔杆上的字到用 Blender 重建圆明园，这篇实测把多模态从看懂推到做完。 GPT-6.3 Astra 最让人意外的地方，是它处理问题时不再只盯着文字。照片、声音、连续视频、网页界面和三维软件都可以成为输入，模型会把这些信息放在一起推理，再继续执行下一步操作。 这类能力的变化，只有放进具体任务里才容易看出来。把狗狗照片和三份文件",
-      "publishedAt": "2026-12-17T06:52:55.000Z",
-      "url": "https://www.woshipm.com/ai/6511989.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
-        "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6511989.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "把狗狗照片和三份文件一起塞进碎纸机，GPT-6.3 Astra 花 20 分钟拼回四张纸并数清纸张数量；从猜笔杆上的字到用 Blender 重建圆明园，这篇实测把多模态从看懂推到做完。 GPT-6.3 Astra 最让人意外的地方，是它处理问题时不再只盯着文字。照片、声音、连续视频、网页界面和三维软件都可以成为输入，模型会把这些信息放在一起推理，再继续执行下一步操作。 这类能力的变化，只有放进具体任务里才容易看出来。把狗狗照片和三份文件",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
       "priority": "normal"
     },
     {
