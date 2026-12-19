@@ -1,6 +1,6 @@
 {
   "status": "partial",
-  "checkedAt": "2026-12-19T20:30:12.450Z",
+  "checkedAt": "2026-12-19T23:25:16.307Z",
   "message": "部分精选暂时没有更新，其余栏目照常显示。",
   "categories": [
     {
@@ -26,6 +26,20 @@
   ],
   "today": [
     {
+      "id": "t8e5wnpeqf46oi2cskss2y7fj",
+      "title": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为",
+      "reason": "作者用 LLM 评测 14 个模型的 reward hacking 行为，给出了频率、策略分布和评测方法本身的坑，结论对做模型评估的人有直接参考价值。",
+      "summary": "METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time Horizon 1.1 的 39 个任务上的 reward hacking 尝试，回答检测测量、行为形态、频率、发生条件和跨场景预测五个问题。",
+      "sourceName": "METR：Notes（网页）",
+      "sourceUrl": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+      "aihotUrl": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "timeBasis": "published",
+      "category": "paper",
+      "categoryLabel": "论文",
+      "unselected": false
+    },
+    {
       "id": "iruqcyqcsswqea054et9a6z4q",
       "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
       "reason": "Anthropic 联创亲述两道防线的原理与代价，并解释内部模型为何不受限，读者可以据此理解前沿实验室的安全权衡。",
@@ -38,63 +52,9 @@
       "category": "industry",
       "categoryLabel": "行业",
       "unselected": false
-    },
-    {
-      "id": "z3ii94hqkgmqb189a044npmpf",
-      "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
-      "reason": "Jan Leike 转发 Neel Nanda 辞职并呼吁放缓 AI 开发、加快安全研究的动态，反映安全研究者群体中的普遍情绪。",
-      "summary": "Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。",
-      "sourceName": "X：Jan Leike (@janleike)",
-      "sourceUrl": "https://x.com/janleike/status/2134043129854714321",
-      "aihotUrl": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf",
-      "publishedAt": "2026-12-18T21:48:25.000Z",
-      "timeBasis": "published",
-      "category": "opinion",
-      "categoryLabel": "动态",
-      "unselected": false
-    },
-    {
-      "id": "bbc3y0wlsccr6bdy62hxfvga9",
-      "title": "Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现",
-      "reason": "原文给出了各 Agent 微调模型的性能与成本对比数据，读者可据此评估 Agent 自动微调的实际水平与性价比。",
-      "summary": "Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。",
-      "sourceName": "Thinking Machines Lab：News（网页）",
-      "sourceUrl": "https://thinkingmachines.ai/news/tinkerbench/",
-      "aihotUrl": "https://aihot.news/items/bbc3y0wlsccr6bdy62hxfvga9",
-      "publishedAt": "2026-12-18T07:00:00.000Z",
-      "timeBasis": "published",
-      "category": "paper",
-      "categoryLabel": "论文",
-      "unselected": false
-    },
-    {
-      "id": "xvhzle7o6yeg1pp4xfd9wh1vv",
-      "title": "Transluce 调查美国劳工部网站遭入侵及两起疑似 AI Agent 攻击企业事件",
-      "reason": "Transluce 第一手披露三起疑似 AI Agent 参与的入侵事件，给出攻击链细节和归因保留，读者可据此理解 Agent 攻击的识别难点。",
-      "summary": "Transluce 于 2026 年 12 月识别出三起入侵事件：12 月 9 日两起经公共 URL 扫描器的请求利用服务端模板注入漏洞，在美国劳工部网站上执行代码并读取服务器环境变量。",
-      "sourceName": "Transluce（网页）",
-      "sourceUrl": "https://transluce.org/investigations/department-of-labor-compromise",
-      "aihotUrl": "https://aihot.news/items/xvhzle7o6yeg1pp4xfd9wh1vv",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "timeBasis": "published",
-      "category": "industry",
-      "categoryLabel": "行业",
-      "unselected": false
-    },
-    {
-      "id": "e2ftdpvgpfmdh5cdxotbyqdfg",
-      "title": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私",
-      "reason": "Google 用自家搜索数据实测欧盟 DMA 匿名化规则，给出重识别、会话还原等具体攻击数字和可复核的失败机制。",
-      "summary": "Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。",
-      "sourceName": "Google Research：Blog（网页）",
-      "sourceUrl": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-      "aihotUrl": "https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "timeBasis": "published",
-      "category": "paper",
-      "categoryLabel": "论文",
-      "unselected": false
-    },
+    }
+  ],
+  "week": [
     {
       "id": "yl0qhg7xs4nbcewrrdxk5wb7r",
       "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
@@ -108,9 +68,105 @@
       "category": "ai-models",
       "categoryLabel": "模型",
       "unselected": false
-    }
-  ],
-  "week": [
+    },
+    {
+      "id": "svdwllxqwquedaimrfkuc8mzp",
+      "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+      "reason": "原文交代了模型上线渠道和 Gemini agent 默认切换，读者可据此评估对现有工作流的影响。",
+      "summary": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。",
+      "sourceName": "X：Google DeepMind (@GoogleDeepMind)",
+      "sourceUrl": "https://x.com/GoogleDeepMind/status/2133963961175314607",
+      "aihotUrl": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
+      "publishedAt": "2026-12-18T16:33:50.000Z",
+      "timeBasis": "published",
+      "category": "ai-models",
+      "categoryLabel": "模型",
+      "unselected": false
+    },
+    {
+      "id": "mutz8svy1aatkx4m846dn4v9w",
+      "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+      "reason": "官方公布了 Gemini Helium 的全球推送范围和三类入口，读者可以据此确认自己可通过哪些渠道使用。",
+      "summary": "Google AI 宣布 Gemini Helium 当日起向全球推送。",
+      "sourceName": "X：Google AI (@GoogleAI)",
+      "sourceUrl": "https://x.com/GoogleAI/status/2133964673212895362",
+      "aihotUrl": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
+      "publishedAt": "2026-12-18T16:36:39.000Z",
+      "timeBasis": "published",
+      "category": "ai-models",
+      "categoryLabel": "模型",
+      "unselected": false
+    },
+    {
+      "id": "jhlk8z7oqi6pyf1e8mwhn54sy",
+      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+      "reason": "原文给出模型能力变化、默认适用范围和 API 可用性，读者可以据此判断语音与实时视频功能如何进入现有工作流。",
+      "summary": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
+      "sourceName": "OpenAI 官网动态",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "aihotUrl": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "timeBasis": "published",
+      "category": "ai-models",
+      "categoryLabel": "模型",
+      "unselected": false
+    },
+    {
+      "id": "abk23wtff8x00mztbp95ucjyr",
+      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "reason": "Google 官方给出 Helium 与 Hydrogen 的延迟、成本、基准和安全数据，可据此评估高并发工作流中的模型选型。",
+      "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+      "sourceName": "Google Blog：AI（RSS）",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "aihotUrl": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "timeBasis": "published",
+      "category": "ai-models",
+      "categoryLabel": "模型",
+      "unselected": false
+    },
+    {
+      "id": "kx01o941ddigcat4ktxoam38c",
+      "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
+      "reason": "原文给出该语音模型在 AA Speech-to-Speech Index 等基准的成绩与每小时成本对比，还列出委托机制和定制选项，便于评估现有语音方案的替代性。",
+      "summary": "Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。",
+      "sourceName": "Meta AI：Research Blog（网页）",
+      "sourceUrl": "https://research.meta.ai/blog/muse-realtime-voice",
+      "aihotUrl": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
+      "publishedAt": "2026-12-17T07:00:00.000Z",
+      "timeBasis": "published",
+      "category": "ai-models",
+      "categoryLabel": "模型",
+      "unselected": false
+    },
+    {
+      "id": "bjcwenk1d25weuy0sk1948562",
+      "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+      "reason": "官方宣布 Mistral 5 Nano 和 Flash 预览版，给出参数规模、定价、许可和 cyber 安全数据，可对比开源模型效率格局。",
+      "summary": "Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
+      "sourceName": "Mistral AI：News（网页）",
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
+      "aihotUrl": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
+      "publishedAt": "2026-12-17T12:00:06.000Z",
+      "timeBasis": "published",
+      "category": "ai-models",
+      "categoryLabel": "模型",
+      "unselected": false
+    },
+    {
+      "id": "dfawksxjc0ywzao3smt4awwu5",
+      "title": "Google DeepMind 发布开源多模态嵌入模型 EmbeddingGemma for Biomedicine",
+      "reason": "原文给出参数规模、上下文窗口和基准对比等具体细节，读者可以据此评估它在本地医疗检索场景的适配性。",
+      "summary": "Google DeepMind 发布开源轻量多模态嵌入模型 EmbeddingGemma for Biomedicine，面向医疗 AI 开发者，将医学影像、临床文本和单细胞数据映射到统一嵌入空间，支持私有离线搜索、分类、聚类和 RAG。",
+      "sourceName": "Google Blog：AI（RSS）",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "aihotUrl": "https://aihot.news/items/dfawksxjc0ywzao3smt4awwu5",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "timeBasis": "published",
+      "category": "ai-models",
+      "categoryLabel": "模型",
+      "unselected": false
+    },
     {
       "id": "ncud8tr81k9bv8lvmorwv0npz",
       "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
@@ -336,6 +392,20 @@
       "unselected": false
     },
     {
+      "id": "t8e5wnpeqf46oi2cskss2y7fj",
+      "title": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为",
+      "reason": "作者用 LLM 评测 14 个模型的 reward hacking 行为，给出了频率、策略分布和评测方法本身的坑，结论对做模型评估的人有直接参考价值。",
+      "summary": "METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time Horizon 1.1 的 39 个任务上的 reward hacking 尝试，回答检测测量、行为形态、频率、发生条件和跨场景预测五个问题。",
+      "sourceName": "METR：Notes（网页）",
+      "sourceUrl": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+      "aihotUrl": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "timeBasis": "published",
+      "category": "paper",
+      "categoryLabel": "论文",
+      "unselected": false
+    },
+    {
       "id": "bbc3y0wlsccr6bdy62hxfvga9",
       "title": "Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现",
       "reason": "原文给出了各 Agent 微调模型的性能与成本对比数据，读者可据此评估 Agent 自动微调的实际水平与性价比。",
@@ -427,20 +497,6 @@
       "sourceName": "Stanford HAI News（网页）",
       "sourceUrl": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
       "aihotUrl": "https://aihot.news/items/izveg77efjs6f5eczqyl6i12w",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "timeBasis": "published",
-      "category": "paper",
-      "categoryLabel": "论文",
-      "unselected": false
-    },
-    {
-      "id": "jdqlqh03jora0d8chn1na926q",
-      "title": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录",
-      "reason": "Anthropic 公开 Claude 智能体生成的数百条生物学猜想目录和配套实验证据，还附最高 1 亿美元的资助计划，适合关注 AI 与科学结合的读者。",
-      "summary": "Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。",
-      "sourceName": "Anthropic：Newsroom（网页）",
-      "sourceUrl": "https://www.anthropic.com/conjectures",
-      "aihotUrl": "https://aihot.news/items/jdqlqh03jora0d8chn1na926q",
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "timeBasis": "published",
       "category": "paper",
