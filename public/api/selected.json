@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-18T22:30:20.774Z",
+  "checkedAt": "2026-12-19T01:36:42.872Z",
   "message": "",
   "categories": [
     {
@@ -25,6 +25,34 @@
     }
   ],
   "today": [
+    {
+      "id": "z3ii94hqkgmqb189a044npmpf",
+      "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
+      "reason": "Jan Leike 转发 Neel Nanda 辞职并呼吁放缓 AI 开发、加快安全研究的动态，反映安全研究者群体中的普遍情绪。",
+      "summary": "Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。",
+      "sourceName": "X：Jan Leike (@janleike)",
+      "sourceUrl": "https://x.com/janleike/status/2134043129854714321",
+      "aihotUrl": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf",
+      "publishedAt": "2026-12-18T21:48:25.000Z",
+      "timeBasis": "published",
+      "category": "opinion",
+      "categoryLabel": "动态",
+      "unselected": false
+    },
+    {
+      "id": "bbc3y0wlsccr6bdy62hxfvga9",
+      "title": "Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现",
+      "reason": "原文给出了各 Agent 微调模型的性能与成本对比数据，读者可据此评估 Agent 自动微调的实际水平与性价比。",
+      "summary": "Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。",
+      "sourceName": "Thinking Machines Lab：News（网页）",
+      "sourceUrl": "https://thinkingmachines.ai/news/tinkerbench/",
+      "aihotUrl": "https://aihot.news/items/bbc3y0wlsccr6bdy62hxfvga9",
+      "publishedAt": "2026-12-18T07:00:00.000Z",
+      "timeBasis": "published",
+      "category": "paper",
+      "categoryLabel": "论文",
+      "unselected": false
+    },
     {
       "id": "xvhzle7o6yeg1pp4xfd9wh1vv",
       "title": "Transluce 调查美国劳工部网站遭入侵及两起疑似 AI Agent 攻击企业事件",
@@ -244,48 +272,6 @@
       "sourceUrl": "https://x.com/rohanpaul_ai/status/2133782186000310464",
       "aihotUrl": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
       "publishedAt": "2026-12-18T04:31:31.000Z",
-      "timeBasis": "published",
-      "category": "paper",
-      "categoryLabel": "论文",
-      "unselected": false
-    },
-    {
-      "id": "bn3fzoj4n12voxwsfkzn5mdjg",
-      "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
-      "reason": "作者以复刻圆明园的实测经验，给出可直接复用的 Prompt 与性能优化方法，覆盖从建模到渲染的完整链路。",
-      "summary": "卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。",
-      "sourceName": "公众号：数字生命卡兹克",
-      "sourceUrl": "https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ",
-      "aihotUrl": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
-      "publishedAt": "2026-12-18T00:03:20.000Z",
-      "timeBasis": "published",
-      "category": "tip",
-      "categoryLabel": "技巧",
-      "unselected": false
-    },
-    {
-      "id": "pmlhuzml8a18udw528bxkzvg2",
-      "title": "Claude Sheets 正式全量开放，新增连接刷新与动态场景功能",
-      "reason": "原文列出了 Claude Sheets 全量开放的具体新能力，如连接器刷新、动态滑块和透视表，便于判断对表格工作流的改动。",
-      "summary": "Anthropic 宣布 Claude Sheets 正式开放（GA），面向包括 Free 在内的所有计划推出。",
-      "sourceName": "Claude 应用发布说明",
-      "sourceUrl": "https://claude.com/changelog/claude-sheets-is-generally-available",
-      "aihotUrl": "https://aihot.news/items/pmlhuzml8a18udw528bxkzvg2",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "timeBasis": "published",
-      "category": "ai-products",
-      "categoryLabel": "产品",
-      "unselected": false
-    },
-    {
-      "id": "izveg77efjs6f5eczqyl6i12w",
-      "title": "斯坦福研究调查1853名美国聊天机器人用户 发现收益与代价并存",
-      "reason": "这项基于1853名美国用户的调查把收益与代价同时量化，读者可以据此理解普通人的实际受益面与心理健康场景的复杂性。",
-      "summary": "斯坦福主导的团队基于2026年11月对1853名ChatGPT、Claude、Gemini等聊天机器人用户的全国调查发布研究，估计超过5000万美国人省了钱、1亿人省了时间。",
-      "sourceName": "Stanford HAI News（网页）",
-      "sourceUrl": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
-      "aihotUrl": "https://aihot.news/items/izveg77efjs6f5eczqyl6i12w",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
       "timeBasis": "published",
       "category": "paper",
       "categoryLabel": "论文",
@@ -630,6 +616,20 @@
       "unselected": false
     },
     {
+      "id": "bbc3y0wlsccr6bdy62hxfvga9",
+      "title": "Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现",
+      "reason": "原文给出了各 Agent 微调模型的性能与成本对比数据，读者可据此评估 Agent 自动微调的实际水平与性价比。",
+      "summary": "Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。",
+      "sourceName": "Thinking Machines Lab：News（网页）",
+      "sourceUrl": "https://thinkingmachines.ai/news/tinkerbench/",
+      "aihotUrl": "https://aihot.news/items/bbc3y0wlsccr6bdy62hxfvga9",
+      "publishedAt": "2026-12-18T07:00:00.000Z",
+      "timeBasis": "published",
+      "category": "paper",
+      "categoryLabel": "论文",
+      "unselected": false
+    },
+    {
       "id": "e2ftdpvgpfmdh5cdxotbyqdfg",
       "title": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私",
       "reason": "Google 用自家搜索数据实测欧盟 DMA 匿名化规则，给出重识别、会话还原等具体攻击数字和可复核的失败机制。",
@@ -722,20 +722,6 @@
       "sourceUrl": "https://www.anthropic.com/conjectures",
       "aihotUrl": "https://aihot.news/items/jdqlqh03jora0d8chn1na926q",
       "publishedAt": "2026-12-16T16:00:00.000Z",
-      "timeBasis": "published",
-      "category": "paper",
-      "categoryLabel": "论文",
-      "unselected": false
-    },
-    {
-      "id": "xbcved4qrb5g4g4bs9hmu2mf5",
-      "title": "Amazon 用 LLM 在机器码层面形式化验证并优化 ML-KEM 实现",
-      "reason": "Amazon Science 详述用 LLM 在机器码层面验证并优化后量子密码库，还交代了通过独立检查器和交叉验证规格来保证证明可信的手段。",
-      "summary": "Amazon Science 团队扩展了 mlkem-native 与 mldsa-native 的机器码级形式化验证：用 GCC 和 Clang 在多个优化级别编译出 11 个二进制文件，由 Claude Opus 5.5 基于 ML-KEM 形式规格证明其功能正确性，每个二进制的证明最多用时三天。",
-      "sourceName": "Amazon Science（RSS）",
-      "sourceUrl": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
-      "aihotUrl": "https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
-      "publishedAt": "2026-12-16T21:39:50.000Z",
       "timeBasis": "published",
       "category": "paper",
       "categoryLabel": "论文",
@@ -862,6 +848,20 @@
       "unselected": false,
       "items": [
         {
+          "id": "bbc3y0wlsccr6bdy62hxfvga9",
+          "title": "Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现",
+          "reason": "原文给出了各 Agent 微调模型的性能与成本对比数据，读者可据此评估 Agent 自动微调的实际水平与性价比。",
+          "summary": "Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。",
+          "sourceName": "Thinking Machines Lab：News（网页）",
+          "sourceUrl": "https://thinkingmachines.ai/news/tinkerbench/",
+          "aihotUrl": "https://aihot.news/items/bbc3y0wlsccr6bdy62hxfvga9",
+          "publishedAt": "2026-12-18T07:00:00.000Z",
+          "timeBasis": "published",
+          "category": "paper",
+          "categoryLabel": "论文",
+          "unselected": false
+        },
+        {
           "id": "xvhzle7o6yeg1pp4xfd9wh1vv",
           "title": "Transluce 调查美国劳工部网站遭入侵及两起疑似 AI Agent 攻击企业事件",
           "reason": "Transluce 第一手披露三起疑似 AI Agent 参与的入侵事件，给出攻击链细节和归因保留，读者可据此理解 Agent 攻击的识别难点。",
@@ -929,20 +929,6 @@
           "timeBasis": "published",
           "category": "tip",
           "categoryLabel": "技巧",
-          "unselected": false
-        },
-        {
-          "id": "svdwllxqwquedaimrfkuc8mzp",
-          "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
-          "reason": "原文交代了模型上线渠道和 Gemini agent 默认切换，读者可据此评估对现有工作流的影响。",
-          "summary": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。",
-          "sourceName": "X：Google DeepMind (@GoogleDeepMind)",
-          "sourceUrl": "https://x.com/GoogleDeepMind/status/2133963961175314607",
-          "aihotUrl": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
-          "publishedAt": "2026-12-18T16:33:50.000Z",
-          "timeBasis": "published",
-          "category": "ai-models",
-          "categoryLabel": "模型",
           "unselected": false
         }
       ]

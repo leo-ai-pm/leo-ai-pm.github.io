@@ -2,7 +2,7 @@
   "data": {
     "date": "2026年12月19日",
     "demo": false,
-    "updatedAt": "2026-12-18T22:29:12.649Z",
+    "updatedAt": "2026-12-19T01:35:16.544Z",
     "editionLabel": "AIHOT 2.0 · 个人阅读版",
     "notice": "热点只标名次、来源数和参与者数。页面只保留标题、一句话和回链，全文在 AIHOT 与原文。",
     "sync": {
@@ -13,8 +13,8 @@
       "rankingUrl": "https://aihot.news/hot",
       "sourcePoolPages": 3,
       "poolHasMore": false,
-      "received": 303,
-      "latestCount": 4,
+      "received": 290,
+      "latestCount": 3,
       "archiveCount": 1,
       "peopleStatus": "ok"
     },
@@ -84,8 +84,8 @@
           "group": "产品与工程",
           "focus": "开发者产品与应用工程",
           "url": "https://x.com/sherwinwu",
-          "matched": 1,
-          "status": "本次收录"
+          "matched": 0,
+          "status": "本次未检出"
         },
         {
           "handle": "emollick",
@@ -129,7 +129,7 @@
           "group": "行业与创业",
           "focus": "AI 搜索与产品创业",
           "url": "https://x.com/AravSrinivas",
-          "matched": 1,
+          "matched": 3,
           "status": "本次收录"
         },
         {
@@ -182,43 +182,6 @@
         }
       },
       {
-        "id": "aihot-uzxtd846yxgr5r5mnseajj9v5",
-        "title": "Astra for Law 登顶法律基准",
-        "brief": "Astra for Law 现由 6.3 Astra 驱动，在 Vals Legal Index 法律工作基准上排名第一。",
-        "summary": "Astra for Law 现由 6.3 Astra 驱动，在 Vals Legal Index 法律工作基准上排名第一。",
-        "category": "模型进展",
-        "topic": "AI 产品",
-        "priority": "normal",
-        "platform": "X",
-        "authorHandle": "sherwinwu",
-        "sourceGroup": "产品与工程",
-        "sourceName": "Sherwin Wu · @sherwinwu",
-        "feedName": "X：Sherwin Wu（@sherwinwu）",
-        "sourceUrl": "https://x.com/sherwinwu/status/2133708312311202209",
-        "aggregateUrl": "https://aihot.news/items/uzxtd846yxgr5r5mnseajj9v5",
-        "acquiredVia": "AIHot",
-        "publishedAt": "2026-12-17T23:37:58.000Z",
-        "timeBasis": "published",
-        "verification": "AIHOT 摘要 · 原文可查",
-        "visual": {
-          "entities": [
-            {
-              "name": "OpenAI",
-              "asset": "/assets/identities/openai.jpg",
-              "assetSource": "https://x.com/OpenAI",
-              "tone": "#e6eeea"
-            }
-          ],
-          "caption": "模型进展",
-          "author": {
-            "name": "Sherwin Wu",
-            "asset": "/assets/identities/sherwinwu.jpg",
-            "assetSource": "https://x.com/sherwinwu",
-            "tone": "#e9e4dc"
-          }
-        }
-      },
-      {
         "id": "aihot-uij4tkro6d8vbo7sudodk1blu",
         "title": "Greg Brockman 推荐 ChatGPT 实时视频对话，OpenAI 发布 GPT-Live-1.2",
         "brief": "OpenAI 发布 GPT-Live-1.2，这是一个可同时听、说、看的语音模型。",
@@ -262,11 +225,11 @@
         }
       },
       {
-        "id": "aihot-zy4s3wpj4svicipyhfyxy3dar",
-        "title": "Perplexity Teammates 突破 20 万",
-        "brief": "昨天，我们创建的 Perplexity Teammates 已超过 20 万个，Teammates 执行的自动化任务达到 200 万次。",
-        "summary": "昨天，我们创建的 Perplexity Teammates 已超过 20 万个，Teammates 执行的自动化任务达到 200 万次。",
-        "category": "行业观察",
+        "id": "aihot-mcmo20qoteqvf3ldv6nq6wbj8",
+        "title": "Gemini Helium 上线 Perplexity",
+        "brief": "Gemini Helium 现已上线 Perplexity。",
+        "summary": "Gemini Helium 现已上线 Perplexity。",
+        "category": "模型进展",
         "topic": "AI 产品",
         "priority": "normal",
         "platform": "X",
@@ -274,14 +237,20 @@
         "sourceGroup": "行业与创业",
         "sourceName": "Aravind Srinivas · @AravSrinivas",
         "feedName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
-        "sourceUrl": "https://x.com/AravSrinivas/status/2134008238320283663",
-        "aggregateUrl": "https://aihot.news/items/zy4s3wpj4svicipyhfyxy3dar",
+        "sourceUrl": "https://x.com/AravSrinivas/status/2134088356174921739",
+        "aggregateUrl": "https://aihot.news/items/mcmo20qoteqvf3ldv6nq6wbj8",
         "acquiredVia": "AIHot",
-        "publishedAt": "2026-12-18T19:29:46.000Z",
+        "publishedAt": "2026-12-19T00:48:08.000Z",
         "timeBasis": "published",
         "verification": "AIHOT 摘要 · 原文可查",
         "visual": {
           "entities": [
+            {
+              "name": "Google DeepMind",
+              "asset": "/assets/identities/googledeepmind.jpg",
+              "assetSource": "https://x.com/GoogleDeepMind",
+              "tone": "#e4eaf4"
+            },
             {
               "name": "Perplexity",
               "asset": "/assets/identities/perplexity_ai.jpg",
@@ -289,7 +258,7 @@
               "tone": "#dcebea"
             }
           ],
-          "caption": "行业观察",
+          "caption": "模型进展",
           "author": {
             "name": "Aravind Srinivas",
             "asset": "/assets/identities/aravsrinivas.jpg",
@@ -345,32 +314,32 @@
         "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
         "aihotUrl": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
         "storyUrl": "https://aihot.news/story/bcceea68-5761-413c-aaa3-107c5d7289d0",
-        "sourceCount": 11,
-        "participantCount": 33,
-        "latestAt": "2026-12-18T20:01:47.000Z",
+        "sourceCount": 13,
+        "participantCount": 39,
+        "latestAt": "2026-12-19T00:48:08.000Z",
         "expanded": true,
-        "latest": "Arena 评测：Gemini 4 Helium 性价比与速度领先",
+        "latest": "Gemini Helium 上线 Perplexity",
         "reports": [
+          {
+            "title": "Gemini Helium 上线 Perplexity",
+            "sourceName": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
+            "sourceUrl": "https://x.com/AravSrinivas/status/2134088356174921739",
+            "aihotUrl": "https://aihot.news/items/mcmo20qoteqvf3ldv6nq6wbj8",
+            "publishedAt": "2026-12-19T00:48:08.000Z"
+          },
+          {
+            "title": "Grok Build 上线 Gemini Helium",
+            "sourceName": "X：Cursor (@build)",
+            "sourceUrl": "https://x.com/build/status/2134069587792781466",
+            "aihotUrl": "https://aihot.news/items/ztw7hx8lzk2i2sh3a0iojvjqz",
+            "publishedAt": "2026-12-18T23:33:33.000Z"
+          },
           {
             "title": "Arena 评测：Gemini 4 Helium 性价比与速度领先",
             "sourceName": "X：Arena (@arena)",
             "sourceUrl": "https://x.com/arena/status/2134016295633055841",
             "aihotUrl": "https://aihot.news/items/r1y972v5x14zb934gce30rrlx",
             "publishedAt": "2026-12-18T20:01:47.000Z"
-          },
-          {
-            "title": "Google 发布 Gemini Helium：以更低成本匹配 Hydrogen 智能水平",
-            "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-            "sourceUrl": "https://x.com/rohanpaul_ai/status/2134004777210323451",
-            "aihotUrl": "https://aihot.news/items/aztllvs1haljehyvu538789d8",
-            "publishedAt": "2026-12-18T19:16:01.000Z"
-          },
-          {
-            "title": "Google 发布 Gemini Helium 等多款新模型",
-            "sourceName": "X：Google AI (@GoogleAI)",
-            "sourceUrl": "https://x.com/GoogleAI/status/2134004771342168358",
-            "aihotUrl": "https://aihot.news/items/c2hm56gf0p12drqwnfsbsja6x",
-            "publishedAt": "2026-12-18T19:16:00.000Z"
           }
         ],
         "related": [
@@ -394,6 +363,56 @@
       },
       {
         "rank": 2,
+        "id": "jhlk8z7oqi6pyf1e8mwhn54sy",
+        "title": "OpenAI发布GPT-Live-1.2：语音模型原生支持全双工视频",
+        "sourceName": "OpenAI 官网动态",
+        "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+        "aihotUrl": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+        "storyUrl": "https://aihot.news/story/078ffc9d-c311-44bd-9d0b-6fc64a17125a",
+        "sourceCount": 5,
+        "participantCount": 24,
+        "latestAt": "2026-12-18T22:57:26.537Z",
+        "expanded": true,
+        "latest": "OpenAI 发布 GPT-Live-1.2 语音模型，ChatGPT 原生支持实时视频与屏幕共享",
+        "reports": [
+          {
+            "title": "OpenAI 发布 GPT-Live-1.2 语音模型，ChatGPT 原生支持实时视频与屏幕共享",
+            "sourceName": "IT之家·人工智能",
+            "sourceUrl": "https://www.ithome.com/1/044/346.htm",
+            "aihotUrl": "https://aihot.news/items/m0wpz3esxo7ghtd2jdaih0iwy",
+            "publishedAt": "2026-12-18T22:57:26.537Z"
+          },
+          {
+            "title": "GPT-Live-1.2 语音模型对比",
+            "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
+            "sourceUrl": "https://x.com/ArtificialAnlys/status/2134039076932387189",
+            "aihotUrl": "https://aihot.news/items/blj4rxjjkrngiurwa7nvbso5u",
+            "publishedAt": "2026-12-18T21:32:19.000Z"
+          },
+          {
+            "title": "OpenAI 向 ChatGPT 全部付费计划推送实时视频和语音",
+            "sourceName": "X：Tibo (@thsottiaux)",
+            "sourceUrl": "https://x.com/thsottiaux/status/2134009075126161575",
+            "aihotUrl": "https://aihot.news/items/b0qfrgx72hluf5vlxt3ty246d",
+            "publishedAt": "2026-12-18T19:33:06.000Z"
+          }
+        ],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "OpenAI",
+              "asset": "/assets/identities/openai.jpg",
+              "assetSource": "https://x.com/OpenAI",
+              "tone": "#e6eeea"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 3,
         "id": "cuyobrnr0tj0xwvixkqnaupvn",
         "title": "Anthropic 公开 Claude 生物学猜想并设 1 亿美元验证资助",
         "sourceName": "X：Dario Amodei (@DarioAmodei)",
@@ -443,56 +462,6 @@
         }
       },
       {
-        "rank": 3,
-        "id": "jhlk8z7oqi6pyf1e8mwhn54sy",
-        "title": "OpenAI发布GPT-Live-1.2：语音模型原生支持全双工视频",
-        "sourceName": "OpenAI 官网动态",
-        "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
-        "aihotUrl": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
-        "storyUrl": "https://aihot.news/story/078ffc9d-c311-44bd-9d0b-6fc64a17125a",
-        "sourceCount": 4,
-        "participantCount": 19,
-        "latestAt": "2026-12-18T21:32:19.000Z",
-        "expanded": true,
-        "latest": "GPT-Live-1.2 语音模型对比",
-        "reports": [
-          {
-            "title": "GPT-Live-1.2 语音模型对比",
-            "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
-            "sourceUrl": "https://x.com/ArtificialAnlys/status/2134039076932387189",
-            "aihotUrl": "https://aihot.news/items/blj4rxjjkrngiurwa7nvbso5u",
-            "publishedAt": "2026-12-18T21:32:19.000Z"
-          },
-          {
-            "title": "OpenAI 向 ChatGPT 全部付费计划推送实时视频和语音",
-            "sourceName": "X：Tibo (@thsottiaux)",
-            "sourceUrl": "https://x.com/thsottiaux/status/2134009075126161575",
-            "aihotUrl": "https://aihot.news/items/b0qfrgx72hluf5vlxt3ty246d",
-            "publishedAt": "2026-12-18T19:33:06.000Z"
-          },
-          {
-            "title": "Greg Brockman 推荐 ChatGPT 实时视频对话，OpenAI 发布 GPT-Live-1.2",
-            "sourceName": "X：Greg Brockman (@gdb)",
-            "sourceUrl": "https://x.com/gdb/status/2133993424911282209",
-            "aihotUrl": "https://aihot.news/items/uij4tkro6d8vbo7sudodk1blu",
-            "publishedAt": "2026-12-18T18:30:54.000Z"
-          }
-        ],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "OpenAI",
-              "asset": "/assets/identities/openai.jpg",
-              "assetSource": "https://x.com/OpenAI",
-              "tone": "#e6eeea"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
-      },
-      {
         "rank": 4,
         "id": "bjcwenk1d25weuy0sk1948562",
         "title": "Mistral 发布 Mistral 5 Flash 与 Nano 开放权重预览版",
@@ -500,7 +469,7 @@
         "sourceUrl": "https://mistral.ai/news/mistral-5/",
         "aihotUrl": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
         "storyUrl": "https://aihot.news/story/9c78f981-c4c5-456d-94db-3417e7f00370",
-        "sourceCount": 9,
+        "sourceCount": 8,
         "participantCount": 23,
         "latestAt": "2026-12-18T11:49:29.000Z",
         "expanded": false,
@@ -522,15 +491,15 @@
       },
       {
         "rank": 5,
-        "id": "img1zror5hnqjh5qypvodil1z",
-        "title": "Meta发布Muse Video 2与Muse Image 2",
-        "sourceName": "Meta：Newsroom · AI（RSS）",
-        "sourceUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-        "aihotUrl": "https://aihot.news/items/img1zror5hnqjh5qypvodil1z",
-        "storyUrl": "https://aihot.news/story/ce469379-8f6c-45a2-b90e-c435286e195f",
-        "sourceCount": 8,
-        "participantCount": 28,
-        "latestAt": "2026-12-18T21:02:21.000Z",
+        "id": "yl0qhg7xs4nbcewrrdxk5wb7r",
+        "title": "Meta发布30B开源模型Muse Glimmer 1.5",
+        "sourceName": "Meta AI：Research Blog（网页）",
+        "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "aihotUrl": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
+        "storyUrl": "https://aihot.news/story/06b6985d-be6b-426a-935f-933a3cb5e05c",
+        "sourceCount": 3,
+        "participantCount": 12,
+        "latestAt": "2026-12-18T21:32:43.000Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -538,7 +507,7 @@
         "visual": {
           "entities": [
             {
-              "name": "Meta：Newsroom · AI（RSS）",
+              "name": "Meta AI：Research Blog（网页）",
               "asset": null,
               "assetSource": null,
               "tone": "#e9e4dc"
@@ -550,14 +519,42 @@
       },
       {
         "rank": 6,
+        "id": "lb7avl62nv0pw35hldars53gg",
+        "title": "火山引擎发布 Seedance 2.6，多家第三方平台接入",
+        "sourceName": "IT之家·人工智能",
+        "sourceUrl": "https://www.ithome.com/1/042/676.htm",
+        "aihotUrl": "https://aihot.news/items/lb7avl62nv0pw35hldars53gg",
+        "storyUrl": "https://aihot.news/story/5124035f-1ac1-42aa-9ed5-8f1ba441b4c3",
+        "sourceCount": 8,
+        "participantCount": 14,
+        "latestAt": "2026-12-18T23:38:13.000Z",
+        "expanded": false,
+        "latest": "",
+        "reports": [],
+        "related": [],
+        "visual": {
+          "entities": [
+            {
+              "name": "IT之家·人工智能",
+              "asset": null,
+              "assetSource": null,
+              "tone": "#e9e4dc"
+            }
+          ],
+          "caption": "热点",
+          "author": null
+        }
+      },
+      {
+        "rank": 7,
         "id": "kx01o941ddigcat4ktxoam38c",
         "title": "Meta开放Muse Realtime Voice语音模型，LiveKit接入",
         "sourceName": "Meta AI：Research Blog（网页）",
         "sourceUrl": "https://research.meta.ai/blog/muse-realtime-voice",
         "aihotUrl": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
         "storyUrl": "https://aihot.news/story/c18c3832-8c5f-427f-b1e0-ec62694261e8",
-        "sourceCount": 7,
-        "participantCount": 19,
+        "sourceCount": 6,
+        "participantCount": 18,
         "latestAt": "2026-12-18T11:05:32.000Z",
         "expanded": false,
         "latest": "",
@@ -577,7 +574,7 @@
         }
       },
       {
-        "rank": 7,
+        "rank": 8,
         "id": "r3mkxwa60l7tzy94mmkxcytar",
         "title": "Thinking Machines 开放 Inkling Interaction 试用",
         "sourceName": "Thinking Machines Lab：News（网页）",
@@ -605,16 +602,16 @@
         }
       },
       {
-        "rank": 8,
-        "id": "lb7avl62nv0pw35hldars53gg",
-        "title": "火山引擎发布 Seedance 2.6，多家第三方平台接入",
-        "sourceName": "IT之家·人工智能",
-        "sourceUrl": "https://www.ithome.com/1/042/676.htm",
-        "aihotUrl": "https://aihot.news/items/lb7avl62nv0pw35hldars53gg",
-        "storyUrl": "https://aihot.news/story/5124035f-1ac1-42aa-9ed5-8f1ba441b4c3",
-        "sourceCount": 7,
-        "participantCount": 13,
-        "latestAt": "2026-12-18T17:45:06.000Z",
+        "rank": 9,
+        "id": "img1zror5hnqjh5qypvodil1z",
+        "title": "Meta发布Muse Video 2与Muse Image 2",
+        "sourceName": "Meta：Newsroom · AI（RSS）",
+        "sourceUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "aihotUrl": "https://aihot.news/items/img1zror5hnqjh5qypvodil1z",
+        "storyUrl": "https://aihot.news/story/ce469379-8f6c-45a2-b90e-c435286e195f",
+        "sourceCount": 4,
+        "participantCount": 18,
+        "latestAt": "2026-12-18T21:02:21.000Z",
         "expanded": false,
         "latest": "",
         "reports": [],
@@ -622,7 +619,7 @@
         "visual": {
           "entities": [
             {
-              "name": "IT之家·人工智能",
+              "name": "Meta：Newsroom · AI（RSS）",
               "asset": null,
               "assetSource": null,
               "tone": "#e9e4dc"
@@ -633,7 +630,7 @@
         }
       },
       {
-        "rank": 9,
+        "rank": 10,
         "id": "ql36w8xibnwau212in8z8deje",
         "title": "OpenAI 为 ChatGPT 智能体 Dots 推出 Apple Watch 应用",
         "sourceName": "X：ChatGPT (@ChatGPT)",
@@ -659,41 +656,13 @@
           "caption": "热点",
           "author": null
         }
-      },
-      {
-        "rank": 10,
-        "id": "agcw4zu1azmhisvx25ejbjtii",
-        "title": "马斯克预告 Grok 4.8 下周发布，并透露 4.9 计划",
-        "sourceName": "X：Elon Musk (@elonmusk, xAI)",
-        "sourceUrl": "https://x.com/elonmusk/status/2133743338071212488",
-        "aihotUrl": "https://aihot.news/items/agcw4zu1azmhisvx25ejbjtii",
-        "storyUrl": "https://aihot.news/story/b6ab0546-0d26-4514-b67c-d62cf34bbfc4",
-        "sourceCount": 2,
-        "participantCount": 10,
-        "latestAt": "2026-12-18T05:10:06.527Z",
-        "expanded": false,
-        "latest": "",
-        "reports": [],
-        "related": [],
-        "visual": {
-          "entities": [
-            {
-              "name": "X：Elon Musk (@elonmusk, xAI)",
-              "asset": null,
-              "assetSource": null,
-              "tone": "#e9e4dc"
-            }
-          ],
-          "caption": "热点",
-          "author": null
-        }
       }
     ]
   },
   "live": {
     "status": "ok",
-    "checkedAt": "2026-12-18T22:29:12.649Z",
-    "nextCheckAt": 1797633252649,
+    "checkedAt": "2026-12-19T01:35:16.544Z",
+    "nextCheckAt": 1797644416544,
     "intervalSeconds": 300,
     "message": ""
   }

@@ -1,25 +1,25 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-18T22:29:18.964Z",
+  "checkedAt": "2026-12-19T01:35:28.760Z",
   "message": "",
   "report": {
-    "date": "2026-12-18",
-    "dateLabel": "2026年12月18日",
-    "weekday": "周五",
-    "issue": 96,
-    "generatedAt": "2026-12-18T00:00:00.540Z",
-    "aihotUrl": "https://aihot.news/daily/2026-12-18",
+    "date": "2026-12-19",
+    "dateLabel": "2026年12月19日",
+    "weekday": "周六",
+    "issue": 97,
+    "generatedAt": "2026-12-19T00:00:02.688Z",
+    "aihotUrl": "https://aihot.news/daily/2026-12-19",
     "lead": {
-      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-      "summary": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。",
-      "aihotUrl": "https://aihot.news/daily/2026-12-18",
+      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+      "aihotUrl": "https://aihot.news/daily/2026-12-19",
       "visual": {
         "entities": [
           {
-            "name": "Anthropic",
-            "asset": "/assets/identities/anthropicai.jpg",
-            "assetSource": "https://x.com/AnthropicAI",
-            "tone": "#eddfd0"
+            "name": "Google DeepMind",
+            "asset": "/assets/identities/googledeepmind.jpg",
+            "assetSource": "https://x.com/GoogleDeepMind",
+            "tone": "#e4eaf4"
           }
         ],
         "caption": "今日导读",
@@ -31,32 +31,39 @@
         "label": "模型发布/更新",
         "items": [
           {
-            "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
-            "summary": "Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
-            "sourceName": "Mistral AI：News（网页）",
-            "sourceUrl": "https://mistral.ai/news/mistral-5/",
-            "aihotUrl": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562"
+            "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+            "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+            "sourceName": "Google Blog：AI（RSS）",
+            "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "aihotUrl": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr"
           },
           {
-            "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
-            "summary": "Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。",
+            "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+            "summary": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
+            "sourceName": "OpenAI 官网动态",
+            "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+            "aihotUrl": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy"
+          },
+          {
+            "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+            "summary": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。",
             "sourceName": "Meta AI：Research Blog（网页）",
-            "sourceUrl": "https://research.meta.ai/blog/muse-realtime-voice",
-            "aihotUrl": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c"
+            "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+            "aihotUrl": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r"
           },
           {
-            "title": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型",
-            "summary": "腾讯混元发布 Hy Image3.5 正式版，相比 9 月的 preview 版提升了文生图与图生图的可控性、一致性和图像质量，新增视觉指代、透明图生成和组图生成功能，并支持更多小语种。",
-            "sourceName": "腾讯混元：Research（API）",
-            "sourceUrl": "https://hunyuan.tencent.com/research/100154?langVersion=zh",
-            "aihotUrl": "https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1"
+            "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+            "summary": "Google AI 宣布 Gemini Helium 当日起向全球推送。",
+            "sourceName": "X：Google AI (@GoogleAI)",
+            "sourceUrl": "https://x.com/GoogleAI/status/2133964673212895362",
+            "aihotUrl": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w"
           },
           {
-            "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
-            "summary": "Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的五个排名第一，Text to Video with audio 超过次优模型 50 Elo 以上。",
-            "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
-            "sourceUrl": "https://x.com/ArtificialAnlys/status/2133359406905761985",
-            "aihotUrl": "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms"
+            "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+            "summary": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。",
+            "sourceName": "X：Google DeepMind (@GoogleDeepMind)",
+            "sourceUrl": "https://x.com/GoogleDeepMind/status/2133963961175314607",
+            "aihotUrl": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp"
           }
         ]
       },
@@ -64,58 +71,11 @@
         "label": "产品发布/更新",
         "items": [
           {
-            "title": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction",
-            "summary": "Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。",
-            "sourceName": "Thinking Machines Lab：News（网页）",
-            "sourceUrl": "https://thinkingmachines.ai/news/inkling-interaction/",
-            "aihotUrl": "https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar"
-          },
-          {
-            "title": "Vercel AI Gateway 上线 Google Gemini Live 1 与 Gemini Live Duplex 1",
-            "summary": "Vercel 宣布 Google 的 Gemini Live 1 和 Gemini Live Duplex 1 已在 AI Gateway 上线，两款均为实时音视频对话模型，支持超过 2,000 个表现力语音、摄像头和屏幕理解、自动隐式上下文缓存、Google Search grounding 和 SynthID 音频水印。",
-            "sourceName": "Vercel AI 动态",
-            "sourceUrl": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
-            "aihotUrl": "https://aihot.news/items/dyukb1psc5lgjgcgnhrksafx2"
-          },
-          {
-            "title": "Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch",
-            "summary": "Factory 在 Workstreams 中推出 Autoresearch，一个面向自主多智能体研究的系统，通过 orchestrator 拆分任务、并行验证假设并管理预算。",
-            "sourceName": "Factory 研究 / 产品（RSS）",
-            "sourceUrl": "https://factory.com/news/autoresearch",
-            "aihotUrl": "https://aihot.news/items/n6v3xarvnu83c2ls1f7fvkutl"
-          }
-        ]
-      },
-      {
-        "label": "行业动态",
-        "items": [
-          {
-            "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-            "summary": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。",
-            "sourceName": "X：Dario Amodei (@DarioAmodei)",
-            "sourceUrl": "https://x.com/DarioAmodei/status/2133656852638634030",
-            "aihotUrl": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn"
-          },
-          {
-            "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
-            "summary": "参议院银行委员会两党领导人致信要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就其先进 AI 芯片被走私流入中国的指控作证，若拒绝将发传票强制到庭。",
-            "sourceName": "TechCrunch：AI（RSS）",
-            "sourceUrl": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-            "aihotUrl": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx"
-          },
-          {
-            "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
-            "summary": "MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 Lean 内核及多个独立检查器验证。",
-            "sourceName": "IT之家·人工智能",
-            "sourceUrl": "https://www.ithome.com/1/043/583.htm",
-            "aihotUrl": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6"
-          },
-          {
-            "title": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道",
-            "summary": "据 CBS News 审阅的外交电报，调查人员在 18 个月内记录了至少 12 亿美元芯片经台湾周边网络走私至中国，其中包括被全面禁运的 Nvidia Blackwell Ultra 处理器，交易商使用空壳公司、多层中间商和伪造数据中心货运文件规避管制。",
-            "sourceName": "The Decoder：AI News（RSS）",
-            "sourceUrl": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
-            "aihotUrl": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht"
+            "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
+            "summary": "OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。",
+            "sourceName": "X：OpenAI (@OpenAI)",
+            "sourceUrl": "https://x.com/OpenAI/status/2133960985832759588",
+            "aihotUrl": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz"
           }
         ]
       },
@@ -123,98 +83,143 @@
         "label": "论文研究",
         "items": [
           {
-            "title": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录",
-            "summary": "Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。",
-            "sourceName": "Anthropic：Newsroom（网页）",
-            "sourceUrl": "https://www.anthropic.com/conjectures",
-            "aihotUrl": "https://aihot.news/items/jdqlqh03jora0d8chn1na926q"
+            "title": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
+            "summary": "Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。",
+            "sourceName": "Google Research：Blog（网页）",
+            "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+            "aihotUrl": "https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq"
+          },
+          {
+            "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
+            "summary": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。",
+            "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+            "sourceUrl": "https://x.com/rohanpaul_ai/status/2133782186000310464",
+            "aihotUrl": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp"
+          },
+          {
+            "title": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私",
+            "summary": "Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。",
+            "sourceName": "Google Research：Blog（网页）",
+            "sourceUrl": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+            "aihotUrl": "https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg"
+          }
+        ]
+      },
+      {
+        "label": "技巧与观点",
+        "items": [
+          {
+            "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+            "summary": "卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。",
+            "sourceName": "公众号：数字生命卡兹克",
+            "sourceUrl": "https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ",
+            "aihotUrl": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg"
+          },
+          {
+            "title": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程",
+            "summary": "OpenAI 发文解析如何为 ChatGPT 构建 Intelligent UI，一种可为每个答案生成专属交互界面的响应系统，被称为 ChatGPT 响应系统自上线以来最大更新之一。",
+            "sourceName": "OpenAI 官网动态",
+            "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+            "aihotUrl": "https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0"
+          },
+          {
+            "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
+            "summary": "Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。",
+            "sourceName": "X：Jan Leike (@janleike)",
+            "sourceUrl": "https://x.com/janleike/status/2134043129854714321",
+            "aihotUrl": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf"
           }
         ]
       }
     ],
     "flashes": [
       {
-        "title": "OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现",
+        "title": "Transluce 调查美国劳工部网站遭入侵及两起疑似 AI Agent 攻击企业事件",
         "summary": "",
-        "sourceName": "IT之家·人工智能",
-        "sourceUrl": "https://www.ithome.com/1/043/225.htm",
-        "aihotUrl": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
-        "publishedAt": "2026-12-17T01:28:39.943Z"
+        "sourceName": "Transluce（网页）",
+        "sourceUrl": "https://transluce.org/investigations/department-of-labor-compromise",
+        "aihotUrl": "https://aihot.news/items/xvhzle7o6yeg1pp4xfd9wh1vv",
+        "publishedAt": "2026-12-17T16:00:00.000Z"
       },
       {
-        "title": "前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准",
+        "title": "OpenAI 发布研究：测量人类对智能体主导 AI 研究的监督能力",
         "summary": "",
-        "sourceName": "TechCrunch：AI（RSS）",
-        "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-        "aihotUrl": "https://aihot.news/items/q6iqw9d95sqj5aocvmzip0qcp",
-        "publishedAt": "2026-12-17T00:21:58.000Z"
+        "sourceName": "OpenAI 官网动态",
+        "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+        "aihotUrl": "https://aihot.news/items/u8268mrf29jh7zn490oofcc0l",
+        "publishedAt": "2026-12-18T11:30:00.000Z"
       },
       {
-        "title": "Claude Desktop 推出 Quick write 语音听写 beta，可在其他应用中口述输入",
+        "title": "Claude Sheets 正式全量开放，新增连接刷新与动态场景功能",
         "summary": "",
         "sourceName": "Claude 应用发布说明",
-        "sourceUrl": "https://claude.com/changelog/dictate-with-quick-write",
-        "aihotUrl": "https://aihot.news/items/g10zyqs4b3rj1xvzolahr8sbj",
+        "sourceUrl": "https://claude.com/changelog/claude-sheets-is-generally-available",
+        "aihotUrl": "https://aihot.news/items/pmlhuzml8a18udw528bxkzvg2",
         "publishedAt": "2026-12-17T00:00:00.000Z"
       },
       {
-        "title": "Databricks 介绍 Omnigent 五项新功能如何驱动 700 多个软件工厂",
+        "title": "Vercel AI Gateway 上线 Seedance 2.6 视频模型",
         "summary": "",
-        "sourceName": "Databricks：Blog（RSS）",
-        "sourceUrl": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
-        "aihotUrl": "https://aihot.news/items/lozwftsrl31exd2s09yafklc1",
-        "publishedAt": "2026-12-17T06:25:14.000Z"
+        "sourceName": "Vercel AI 动态",
+        "sourceUrl": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+        "aihotUrl": "https://aihot.news/items/gsyfhd5hh3eq0pmb3171j8jql",
+        "publishedAt": "2026-12-18T00:00:00.000Z"
       },
       {
-        "title": "Claude 桌面端推出 quick write 语音输入 beta，并新增实时翻译和更多语音语言",
+        "title": "OpenAI 发布 GPT-Live-1.2 系统卡，评其生物化学能力为 High",
         "summary": "",
-        "sourceName": "Claude：Blog（网页）",
-        "sourceUrl": "https://claude.com/blog/talk-instead-of-type",
-        "aihotUrl": "https://aihot.news/items/buzblxh3jw3608st729ylly7u",
+        "sourceName": "OpenAI：部署安全与系统卡（网页）",
+        "sourceUrl": "https://deploymentsafety.openai.com/gpt-live-1-2",
+        "aihotUrl": "https://aihot.news/items/cdtixszsytlkvendnw5xu4zju",
+        "publishedAt": "2026-12-18T07:00:00.000Z"
+      },
+      {
+        "title": "OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具",
+        "summary": "",
+        "sourceName": "OpenAI 官网动态",
+        "sourceUrl": "https://openai.com/index/market-beyond-your-means",
+        "aihotUrl": "https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6",
+        "publishedAt": "2026-12-18T00:00:00.000Z"
+      },
+      {
+        "title": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
+        "summary": "",
+        "sourceName": "X：Arena (@arena)",
+        "sourceUrl": "https://x.com/arena/status/2134006040937337336",
+        "aihotUrl": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
+        "publishedAt": "2026-12-18T19:21:02.000Z"
+      },
+      {
+        "title": "Grok Build 新增 macOS 虚拟机与 Android 模拟器支持",
+        "summary": "",
+        "sourceName": "Grok：News（网页）",
+        "sourceUrl": "https://grok.com/news/grok-build-adds-mac-vms",
+        "aihotUrl": "https://aihot.news/items/eavzwhtdy3a2slia82c9s73dc",
         "publishedAt": "2026-12-17T00:00:00.000Z"
       },
       {
-        "title": "Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用",
+        "title": "Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现",
         "summary": "",
-        "sourceName": "Suno：Blog（网页）",
-        "sourceUrl": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
-        "aihotUrl": "https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm",
-        "publishedAt": "2026-12-17T21:05:00.000Z"
+        "sourceName": "Thinking Machines Lab：News（网页）",
+        "sourceUrl": "https://thinkingmachines.ai/news/tinkerbench/",
+        "aihotUrl": "https://aihot.news/items/bbc3y0wlsccr6bdy62hxfvga9",
+        "publishedAt": "2026-12-18T07:00:00.000Z"
       },
       {
-        "title": "Google DeepMind 发布开源多模态嵌入模型 EmbeddingGemma for Biomedicine",
+        "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
         "summary": "",
-        "sourceName": "Google Blog：AI（RSS）",
-        "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-        "aihotUrl": "https://aihot.news/items/dfawksxjc0ywzao3smt4awwu5",
-        "publishedAt": "2026-12-16T17:00:00.000Z"
-      },
-      {
-        "title": "Anthropic 总结六家团队评测新模型的四个最佳实践",
-        "summary": "",
-        "sourceName": "Claude：Blog（网页）",
-        "sourceUrl": "https://claude.com/blog/how-teams-evaluate-new-models",
-        "aihotUrl": "https://aihot.news/items/pvf38dd8yh9rcon0193snydvz",
-        "publishedAt": "2026-12-17T00:00:00.000Z"
-      },
-      {
-        "title": "Perplexity CLI 以 60 分并列 Artificial Analysis 编码智能体指数榜首",
-        "summary": "",
-        "sourceName": "Artificial Analysis 完整文章（网页）",
-        "sourceUrl": "https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index",
-        "aihotUrl": "https://aihot.news/items/eedbs71zy8jiz683bs0xg27uo",
-        "publishedAt": "2026-12-16T16:00:00.000Z"
-      },
-      {
-        "title": "斯坦福研究调查1853名美国聊天机器人用户 发现收益与代价并存",
-        "summary": "",
-        "sourceName": "Stanford HAI News（网页）",
-        "sourceUrl": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
-        "aihotUrl": "https://aihot.news/items/izveg77efjs6f5eczqyl6i12w",
-        "publishedAt": "2026-12-16T16:00:00.000Z"
+        "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "sourceUrl": "https://x.com/adocomplete/status/2134000754390171915",
+        "aihotUrl": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
+        "publishedAt": "2026-12-18T19:00:02.000Z"
       }
     ],
     "archive": [
+      {
+        "date": "2026-12-19",
+        "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+        "aihotUrl": "https://aihot.news/daily/2026-12-19"
+      },
       {
         "date": "2026-12-18",
         "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
@@ -314,13 +319,8 @@
         "date": "2026-11-29",
         "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
         "aihotUrl": "https://aihot.news/daily/2026-11-29"
-      },
-      {
-        "date": "2026-11-28",
-        "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
-        "aihotUrl": "https://aihot.news/daily/2026-11-28"
       }
     ],
-    "shapedAt": "2026-12-18T22:29:18.964Z"
+    "shapedAt": "2026-12-19T01:35:28.760Z"
   }
 }
