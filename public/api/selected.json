@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-19T13:06:21.163Z",
+  "checkedAt": "2026-12-19T17:34:45.522Z",
   "message": "",
   "categories": [
     {
@@ -191,90 +191,6 @@
       "timeBasis": "published",
       "category": "ai-products",
       "categoryLabel": "产品",
-      "unselected": false
-    },
-    {
-      "id": "rmmhar68zgedzdqb9b75ymjj6",
-      "title": "OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具",
-      "reason": "原文列出插件接入的各类营销工具和具体用途，读者可以据此判断它如何嵌入现有营销工作流。",
-      "summary": "OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。",
-      "sourceName": "OpenAI 官网动态",
-      "sourceUrl": "https://openai.com/index/market-beyond-your-means",
-      "aihotUrl": "https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "timeBasis": "published",
-      "category": "ai-products",
-      "categoryLabel": "产品",
-      "unselected": false
-    },
-    {
-      "id": "mutz8svy1aatkx4m846dn4v9w",
-      "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
-      "reason": "官方公布了 Gemini Helium 的全球推送范围和三类入口，读者可以据此确认自己可通过哪些渠道使用。",
-      "summary": "Google AI 宣布 Gemini Helium 当日起向全球推送。",
-      "sourceName": "X：Google AI (@GoogleAI)",
-      "sourceUrl": "https://x.com/GoogleAI/status/2133964673212895362",
-      "aihotUrl": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
-      "publishedAt": "2026-12-18T16:36:39.000Z",
-      "timeBasis": "published",
-      "category": "ai-models",
-      "categoryLabel": "模型",
-      "unselected": false
-    },
-    {
-      "id": "qevzbvp3o1jsc3ov820uxlxt0",
-      "title": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程",
-      "reason": "OpenAI 自述 Intelligent UI 的构建过程与技术权衡，读者可以了解 ChatGPT 响应系统这次大改的实现思路。",
-      "summary": "OpenAI 发文解析如何为 ChatGPT 构建 Intelligent UI，一种可为每个答案生成专属交互界面的响应系统，被称为 ChatGPT 响应系统自上线以来最大更新之一。",
-      "sourceName": "OpenAI 官网动态",
-      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
-      "aihotUrl": "https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "timeBasis": "published",
-      "category": "tip",
-      "categoryLabel": "技巧",
-      "unselected": false
-    },
-    {
-      "id": "jhlk8z7oqi6pyf1e8mwhn54sy",
-      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
-      "reason": "原文给出模型能力变化、默认适用范围和 API 可用性，读者可以据此判断语音与实时视频功能如何进入现有工作流。",
-      "summary": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
-      "sourceName": "OpenAI 官网动态",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
-      "aihotUrl": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "timeBasis": "published",
-      "category": "ai-models",
-      "categoryLabel": "模型",
-      "unselected": false
-    },
-    {
-      "id": "cdtixszsytlkvendnw5xu4zju",
-      "title": "OpenAI 发布 GPT-Live-1.2 系统卡，评其生物化学能力为 High",
-      "reason": "系统卡给出了 GPT-Live-1.2 在生物化学能力上评为 High 的依据和具体缓解数据，读者可以了解安全评估的实际标准与效果。",
-      "summary": "OpenAI 发布 GPT-Live-1.2 与 GPT-Live-1.2 Quip 系统卡，将 GPT-Live-1.2 前端模型在 Preparedness Framework 下评为生物化学能力 High，网络安全与 AI 自我改进为 below High。",
-      "sourceName": "OpenAI：部署安全与系统卡（网页）",
-      "sourceUrl": "https://deploymentsafety.openai.com/gpt-live-1-2",
-      "aihotUrl": "https://aihot.news/items/cdtixszsytlkvendnw5xu4zju",
-      "publishedAt": "2026-12-18T07:00:00.000Z",
-      "timeBasis": "published",
-      "category": "paper",
-      "categoryLabel": "论文",
-      "unselected": false
-    },
-    {
-      "id": "abk23wtff8x00mztbp95ucjyr",
-      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-      "reason": "Google 官方给出 Helium 与 Hydrogen 的延迟、成本、基准和安全数据，可据此评估高并发工作流中的模型选型。",
-      "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
-      "sourceName": "Google Blog：AI（RSS）",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "aihotUrl": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "timeBasis": "published",
-      "category": "ai-models",
-      "categoryLabel": "模型",
       "unselected": false
     }
   ],
