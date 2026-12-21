@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-20T22:14:35.551Z",
-      "lastSuccessAt": "2026-12-20T22:14:35.551Z",
-      "nextCheckAt": 1797808475551,
+      "checkedAt": "2026-12-21T07:22:32.488Z",
+      "lastSuccessAt": "2026-12-21T07:22:32.488Z",
+      "nextCheckAt": 1797841352488,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,10 +24,10 @@
     },
     {
       "id": "woshipm",
+      "checkedAt": "2026-12-21T07:22:32.489Z",
+      "lastSuccessAt": "2026-12-21T07:22:32.489Z",
+      "nextCheckAt": 1797841352489,
       "status": "ok",
-      "nextCheckAt": 1797808475552,
-      "checkedAt": "2026-12-20T22:14:35.552Z",
-      "lastSuccessAt": "2026-12-20T22:14:35.552Z",
       "failures": 0,
       "avatar": {
         "name": "人人都是产品经理",
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-20T22:14:35.554Z",
-      "lastSuccessAt": "2026-12-20T22:14:35.554Z",
-      "nextCheckAt": 1797808475554,
+      "checkedAt": "2026-12-21T07:22:32.490Z",
+      "lastSuccessAt": "2026-12-21T07:22:32.490Z",
+      "nextCheckAt": 1797841352490,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -69,9 +69,9 @@
     {
       "id": "n8n",
       "status": "ok",
-      "nextCheckAt": 1797808475697,
-      "checkedAt": "2026-12-20T22:14:35.697Z",
-      "lastSuccessAt": "2026-12-20T22:14:35.697Z",
+      "nextCheckAt": 1797841352597,
+      "checkedAt": "2026-12-21T07:22:32.597Z",
+      "lastSuccessAt": "2026-12-21T07:22:32.597Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,9 +90,89 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1797808475551,
+  "nextCheckAt": 1797841352488,
   "refreshing": false,
   "items": [
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6513928.html",
+      "title": "都 Agent 的时代了，还有必要学 RAG 吗？",
+      "summary": "RAG 被唱衰已死？作者用 WorkBuddy 拉了 25 个 Agent 开发岗位，72% 明确要求 RAG。文章按找知识、关联知识、改变组织方式三阶段，从全文与向量检索讲到 Agentic RAG、LLM Wiki，说明它为何仍难替代。 RAG在网上已经死过很多遍了，谁用谁Low。 但是只要你真正做过真实企业项目就会发现，绝大多数企业知识库、智能客服和业务助手，依然用的是RAG，并且短期内根本离不开它，仍然会是主流选择方案。 这些唱",
+      "publishedAt": "2026-12-21T06:42:29.000Z",
+      "url": "https://www.woshipm.com/ai/6513928.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6513928.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "RAG 被唱衰已死？作者用 WorkBuddy 拉了 25 个 Agent 开发岗位，72% 明确要求 RAG。文章按找知识、关联知识、改变组织方式三阶段，从全文与向量检索讲到 Agentic RAG、LLM Wiki，说明它为何仍难替代。 RAG在网上已经死过很多遍了，谁用谁Low。 但是只要你真正做过真实企业项目就会发现，绝大多数企业知识库、智能客服和业务助手，依然用的是RAG，并且短期内根本离不开它，仍然会是主流选择方案。 这些唱",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "lead"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6513932.html",
+      "title": "GPT-Live-1.2最新发布：模型开始同时听、说、看，实时视频进入语音交互",
+      "summary": "GPT-Live-1.2 把音频和视频放进同一条实时交互链路：模型能边听边说，边看摄像头或屏幕再回应，用户可随时打断。文章拆解全双工视频与语音的差别、可用人群及 API 计费限制，并给出开发者选型判断。 GPT-Live-1.2 的升级重点不在于多了一种聊天入口，而在于音频和视频被放进了同一条实时交互链路。模型可以一边听你说话，一边观察摄像头或屏幕，再用语音继续回应。 过去的语音助手通常是“说话转文字，文字交给模型，模型生成文字，再合成",
+      "publishedAt": "2026-12-21T06:41:29.000Z",
+      "url": "https://www.woshipm.com/ai/6513932.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
+        "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6513932.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "GPT-Live-1.2 把音频和视频放进同一条实时交互链路：模型能边听边说，边看摄像头或屏幕再回应，用户可随时打断。文章拆解全双工视频与语音的差别、可用人群及 API 计费限制，并给出开发者选型判断。 GPT-Live-1.2 的升级重点不在于多了一种聊天入口，而在于音频和视频被放进了同一条实时交互链路。模型可以一边听你说话，一边观察摄像头或屏幕，再用语音继续回应。 过去的语音助手通常是“说话转文字，文字交给模型，模型生成文字，再合成",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "important"
+    },
     {
       "id": "ph:https://www.producthunt.com/products/tarry",
       "title": "Tarry",
@@ -131,127 +211,7 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "lead"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6513279.html",
-      "title": "套利窗口关上之后，国产大模型落后了吗？",
-      "summary": "过去三个月国产大模型发版依旧密集，但一线研究者都清楚能力爬坡明显放缓。年初抢卡潮兑现的是蒸馏与套利周期的最后红利，数据闸门收紧后，算力、数据、RL与组织管理四道硬门槛谁也绕不开，套利窗口已经关上。 过去三个月，国产大模型行业出现了一种罕见的静音。 发版频率依然密集，但一线开发者和算法研究员心里都有一本明账：模型能力爬坡的速度，明显慢下来了。那种年初时每隔几周就刷新一次榜单、动辄跃升十几个点的狂飙突进，正在悄然退场。 这种突然的失速，与2",
-      "publishedAt": "2026-12-20T03:17:24.000Z",
-      "url": "https://www.woshipm.com/ai/6513279.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6513279.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "过去三个月国产大模型发版依旧密集，但一线研究者都清楚能力爬坡明显放缓。年初抢卡潮兑现的是蒸馏与套利周期的最后红利，数据闸门收紧后，算力、数据、RL与组织管理四道硬门槛谁也绕不开，套利窗口已经关上。 过去三个月，国产大模型行业出现了一种罕见的静音。 发版频率依然密集，但一线开发者和算法研究员心里都有一本明账：模型能力爬坡的速度，明显慢下来了。那种年初时每隔几周就刷新一次榜单、动辄跃升十几个点的狂飙突进，正在悄然退场。 这种突然的失速，与2",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
       "priority": "important"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6513276.html",
-      "title": "a16z 年终复盘消费级 AI：真正跑出加速的，还是模型本身",
-      "summary": "PNC银行截至11月底的美国家庭消费数据叠加a16z、DoorDash等追踪显示，线上真正跑出二次加速的还是聊天与写代码模型本身，渗透率仅6.1%；线下旧金山金融区午餐和实体玩具的涨价也超出宏观预期。 过去一年，行业里讨论最多的消费级 AI 机会，基本都围绕各种 Agent 展开：帮你比价下单的购物 Agent、能常驻手机的个人助理，或者各种垂直场景的自动化工具。但如果把视角从发布会和融资新闻切回真实的银行卡账单，看到的画面不太一样。",
-      "publishedAt": "2026-12-20T03:01:23.000Z",
-      "url": "https://www.woshipm.com/ai/6513276.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
-        "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6513276.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "PNC银行截至11月底的美国家庭消费数据叠加a16z、DoorDash等追踪显示，线上真正跑出二次加速的还是聊天与写代码模型本身，渗透率仅6.1%；线下旧金山金融区午餐和实体玩具的涨价也超出宏观预期。 过去一年，行业里讨论最多的消费级 AI 机会，基本都围绕各种 Agent 展开：帮你比价下单的购物 Agent、能常驻手机的个人助理，或者各种垂直场景的自动化工具。但如果把视角从发布会和融资新闻切回真实的银行卡账单，看到的画面不太一样。",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/embodied/6513228.html",
-      "title": "机器人智能很快变便宜，最后赚钱的是大模型还是做部署的公司？",
-      "summary": "OpenAI的GPT-6.3 Astra零样本机器人基准拿到96分，Physical Intelligence的π1把连续干活上限从39秒拉到近7分钟。Primary VC判断，机器人智能正快速商品化，真正卡住行业的是把机器人部署进工厂、仓库。 过去几年，机器人行业默认最难的事，是让机器长出一个够用的脑子。2026 年底发生的一连串变化，正在把这件事的顺序倒过来。OpenAI 的通用模型 GPT-6.3 Astra 在零样本机器人基准测",
-      "publishedAt": "2026-12-20T01:42:31.000Z",
-      "url": "https://www.woshipm.com/embodied/6513228.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
-        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/embodied/6513228.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "OpenAI的GPT-6.3 Astra零样本机器人基准拿到96分，Physical Intelligence的π1把连续干活上限从39秒拉到近7分钟。Primary VC判断，机器人智能正快速商品化，真正卡住行业的是把机器人部署进工厂、仓库。 过去几年，机器人行业默认最难的事，是让机器长出一个够用的脑子。2026 年底发生的一连串变化，正在把这件事的顺序倒过来。OpenAI 的通用模型 GPT-6.3 Astra 在零样本机器人基准测",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "normal"
     },
     {
       "id": "n8n:https://blog.n8n.io/new-in-n8n-agents-guardrails/",
@@ -451,46 +411,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "sspai:https://sspai.com/post/120090",
-      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-      "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。",
-      "publishedAt": "2026-12-17T06:16:18.000Z",
-      "url": "https://sspai.com/post/120090",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "少数派",
-            "asset": null,
-            "tone": "#eee3dc"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "少数派",
-          "asset": null,
-          "tone": "#eee3dc"
-        }
-      },
-      "researchId": "sspai",
-      "sourceName": "少数派",
-      "sourceUrl": "https://sspai.com/post/120090",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "中文媒体",
-      "brief": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。",
-      "question": "实践问题：放进你自己的工作流程后，节省了哪一步，增加了什么成本？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://sspai.com/feed",
       "priority": "normal"
     }
   ],
