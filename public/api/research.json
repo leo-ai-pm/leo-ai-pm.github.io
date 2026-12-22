@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-21T07:22:32.488Z",
-      "lastSuccessAt": "2026-12-21T07:22:32.488Z",
-      "nextCheckAt": 1797841352488,
+      "checkedAt": "2026-12-22T23:14:40.611Z",
+      "lastSuccessAt": "2026-12-22T23:14:40.611Z",
+      "nextCheckAt": 1797984880611,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-21T07:22:32.489Z",
-      "lastSuccessAt": "2026-12-21T07:22:32.489Z",
-      "nextCheckAt": 1797841352489,
+      "checkedAt": "2026-12-22T23:14:40.612Z",
+      "lastSuccessAt": "2026-12-22T23:14:40.612Z",
+      "nextCheckAt": 1797984880612,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-21T07:22:32.490Z",
-      "lastSuccessAt": "2026-12-21T07:22:32.490Z",
-      "nextCheckAt": 1797841352490,
+      "checkedAt": "2026-12-22T23:14:40.613Z",
+      "lastSuccessAt": "2026-12-22T23:14:40.613Z",
+      "nextCheckAt": 1797984880613,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,10 +68,10 @@
     },
     {
       "id": "n8n",
+      "checkedAt": "2026-12-22T23:14:40.762Z",
+      "lastSuccessAt": "2026-12-22T23:14:40.762Z",
+      "nextCheckAt": 1797984880762,
       "status": "ok",
-      "nextCheckAt": 1797841352597,
-      "checkedAt": "2026-12-21T07:22:32.597Z",
-      "lastSuccessAt": "2026-12-21T07:22:32.597Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,19 +90,59 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1797841352488,
+  "nextCheckAt": 1797984880611,
   "refreshing": false,
   "items": [
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6513928.html",
-      "title": "都 Agent 的时代了，还有必要学 RAG 吗？",
-      "summary": "RAG 被唱衰已死？作者用 WorkBuddy 拉了 25 个 Agent 开发岗位，72% 明确要求 RAG。文章按找知识、关联知识、改变组织方式三阶段，从全文与向量检索讲到 Agentic RAG、LLM Wiki，说明它为何仍难替代。 RAG在网上已经死过很多遍了，谁用谁Low。 但是只要你真正做过真实企业项目就会发现，绝大多数企业知识库、智能客服和业务助手，依然用的是RAG，并且短期内根本离不开它，仍然会是主流选择方案。 这些唱",
-      "publishedAt": "2026-12-21T06:42:29.000Z",
-      "url": "https://www.woshipm.com/ai/6513928.html",
+      "id": "n8n:https://blog.n8n.io/intelligence-is-not-judgment/",
+      "title": "Intelligence is not judgment",
+      "summary": "Why does AI excel in some areas and fall flat in others?",
+      "publishedAt": "2026-12-22T15:41:21.000Z",
+      "url": "https://blog.n8n.io/intelligence-is-not-judgment/",
       "linkKind": "original",
       "opportunity": {
-        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
-        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
+        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "n8n Blog",
+            "asset": "/assets/identities/n8n.png",
+            "tone": "#f2e0df"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "n8n Blog",
+          "asset": "/assets/identities/n8n.png",
+          "tone": "#f2e0df"
+        }
+      },
+      "researchId": "n8n",
+      "sourceName": "n8n Blog",
+      "sourceUrl": "https://blog.n8n.io/intelligence-is-not-judgment/",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "英文官方博客",
+      "brief": "Why does AI excel in some areas and fall flat in others?",
+      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://blog.n8n.io/rss/",
+      "priority": "lead"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6514666.html",
+      "title": "小红书设计师，手搓AI互动硬件“Oii盘盘”",
+      "summary": "在小红书做设计的年轻人，用业余时间手搓出一款叫「Oii盘盘」的 AI 互动硬件：蓝牙连上 iPhone，拨动滚珠、短按切换手感模式，盘玩进度会同步成可视化记录。文章介绍产品玩法，也提到公司 EXTRA MILE 项目对员工自下而上创新的支持。 小红书表示：小红书内部一直很鼓励这种自下而上的创新。除了Buildathon这样鼓励大家跳出日常工作、自由组队、动手创造的活动，小红书内部还有一个叫EXTRA MILE的项目，专门去发现和鼓励那些",
+      "publishedAt": "2026-12-22T08:30:06.000Z",
+      "url": "https://www.woshipm.com/ai/6514666.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
+        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
         "basis": "基于标题与摘要的选题建议 · 待实测"
       },
       "visual": {
@@ -122,23 +162,64 @@
       },
       "researchId": "woshipm",
       "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6513928.html",
+      "sourceUrl": "https://www.woshipm.com/ai/6514666.html",
       "sourceGroup": "产品拆解",
       "category": "产品拆解",
       "platform": "中文产品社区",
-      "brief": "RAG 被唱衰已死？作者用 WorkBuddy 拉了 25 个 Agent 开发岗位，72% 明确要求 RAG。文章按找知识、关联知识、改变组织方式三阶段，从全文与向量检索讲到 Agentic RAG、LLM Wiki，说明它为何仍难替代。 RAG在网上已经死过很多遍了，谁用谁Low。 但是只要你真正做过真实企业项目就会发现，绝大多数企业知识库、智能客服和业务助手，依然用的是RAG，并且短期内根本离不开它，仍然会是主流选择方案。 这些唱",
+      "brief": "在小红书做设计的年轻人，用业余时间手搓出一款叫「Oii盘盘」的 AI 互动硬件：蓝牙连上 iPhone，拨动滚珠、短按切换手感模式，盘玩进度会同步成可视化记录。文章介绍产品玩法，也提到公司 EXTRA MILE 项目对员工自下而上创新的支持。 小红书表示：小红书内部一直很鼓励这种自下而上的创新。除了Buildathon这样鼓励大家跳出日常工作、自由组队、动手创造的活动，小红书内部还有一个叫EXTRA MILE的项目，专门去发现和鼓励那些",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "lead"
+      "priority": "important"
     },
     {
-      "id": "woshipm:https://www.woshipm.com/ai/6513932.html",
-      "title": "GPT-Live-1.2最新发布：模型开始同时听、说、看，实时视频进入语音交互",
-      "summary": "GPT-Live-1.2 把音频和视频放进同一条实时交互链路：模型能边听边说，边看摄像头或屏幕再回应，用户可随时打断。文章拆解全双工视频与语音的差别、可用人群及 API 计费限制，并给出开发者选型判断。 GPT-Live-1.2 的升级重点不在于多了一种聊天入口，而在于音频和视频被放进了同一条实时交互链路。模型可以一边听你说话，一边观察摄像头或屏幕，再用语音继续回应。 过去的语音助手通常是“说话转文字，文字交给模型，模型生成文字，再合成",
-      "publishedAt": "2026-12-21T06:41:29.000Z",
-      "url": "https://www.woshipm.com/ai/6513932.html",
+      "id": "woshipm:https://www.woshipm.com/ai/6514662.html",
+      "title": "顶级大模型让时间不再人人平等：OpenAI 启动Voyager计划，把提速5倍、省7成算力的GPT-Ada留给少数企业",
+      "summary": "从零设计能在仿真中跑起 Linux 的 64 位核心、两天写出 37.5 万行代码的新 JS 引擎，GPT-Ada 交出了一组工程成绩。OpenAI 通过 Voyager 计划把它先给少数企业与科研机构，文章整理了这份能力清单与提速、省算力的数据。 “分析机编织代数图案，正如提花织机织出花朵和叶子。”—— 埃达·洛夫莱斯，《分析机概论》 从零设计一颗能在仿真中启动 Linux 的 64 位处理器核心，合格方案的平均估算吞吐量达到参考核心",
+      "publishedAt": "2026-12-22T07:55:02.000Z",
+      "url": "https://www.woshipm.com/ai/6514662.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
+        "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "OpenAI",
+            "asset": "/assets/identities/openai.jpg",
+            "assetSource": "https://x.com/OpenAI",
+            "tone": "#e6eeea"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6514662.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "从零设计能在仿真中跑起 Linux 的 64 位核心、两天写出 37.5 万行代码的新 JS 引擎，GPT-Ada 交出了一组工程成绩。OpenAI 通过 Voyager 计划把它先给少数企业与科研机构，文章整理了这份能力清单与提速、省算力的数据。 “分析机编织代数图案，正如提花织机织出花朵和叶子。”—— 埃达·洛夫莱斯，《分析机概论》 从零设计一颗能在仿真中启动 Linux 的 64 位处理器核心，合格方案的平均估算吞吐量达到参考核心",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "important"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6514646.html",
+      "title": "AI分享：skydive的拆解思路分享",
+      "summary": "OpenAI Skydive 把屏幕输入从一帧帧截图变成持续的视频流和语音流，边听边做、随时可插话。作者翻完 Freefall 代码自己搭了 demo，拆解它省掉的往返延迟，并判断：壳子好抄，真正难的是云上那条管道。 最近天天都在整理学习课程资料和内容，说实话头都有点懵了。前段看到了skydive发布的视频，觉得换换脑子尝试推理下如何还原skydive的工程能力。 看完 Skydive 的演示视频，我去 GitHub 上翻了 Freef",
+      "publishedAt": "2026-12-22T07:45:39.000Z",
+      "url": "https://www.woshipm.com/ai/6514646.html",
       "linkKind": "original",
       "opportunity": {
         "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
@@ -162,23 +243,23 @@
       },
       "researchId": "woshipm",
       "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6513932.html",
+      "sourceUrl": "https://www.woshipm.com/ai/6514646.html",
       "sourceGroup": "产品拆解",
       "category": "产品拆解",
       "platform": "中文产品社区",
-      "brief": "GPT-Live-1.2 把音频和视频放进同一条实时交互链路：模型能边听边说，边看摄像头或屏幕再回应，用户可随时打断。文章拆解全双工视频与语音的差别、可用人群及 API 计费限制，并给出开发者选型判断。 GPT-Live-1.2 的升级重点不在于多了一种聊天入口，而在于音频和视频被放进了同一条实时交互链路。模型可以一边听你说话，一边观察摄像头或屏幕，再用语音继续回应。 过去的语音助手通常是“说话转文字，文字交给模型，模型生成文字，再合成",
+      "brief": "OpenAI Skydive 把屏幕输入从一帧帧截图变成持续的视频流和语音流，边听边做、随时可插话。作者翻完 Freefall 代码自己搭了 demo，拆解它省掉的往返延迟，并判断：壳子好抄，真正难的是云上那条管道。 最近天天都在整理学习课程资料和内容，说实话头都有点懵了。前段看到了skydive发布的视频，觉得换换脑子尝试推理下如何还原skydive的工程能力。 看完 Skydive 的演示视频，我去 GitHub 上翻了 Freef",
       "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
+      "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/tarry",
-      "title": "Tarry",
-      "summary": "A personal assistant that runs the AI on your own PC",
-      "publishedAt": "2026-12-20T06:19:19.000Z",
-      "url": "https://www.producthunt.com/products/tarry",
+      "id": "ph:https://www.producthunt.com/products/prohostings",
+      "title": "Prohostings",
+      "summary": "AI co-host for Airbnb and STR hosts, all on WhatsApp",
+      "publishedAt": "2026-12-22T07:25:54.000Z",
+      "url": "https://www.producthunt.com/products/prohostings",
       "linkKind": "original",
       "opportunity": {
         "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
@@ -202,16 +283,176 @@
       },
       "researchId": "ph",
       "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/tarry",
+      "sourceUrl": "https://www.producthunt.com/products/prohostings",
       "sourceGroup": "新品与竞品",
       "category": "新品与竞品",
       "platform": "英文产品社区",
-      "brief": "A personal assistant that runs the AI on your own PC",
+      "brief": "AI co-host for Airbnb and STR hosts, all on WhatsApp",
       "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "important"
+      "priority": "normal"
+    },
+    {
+      "id": "sspai:https://sspai.com/post/120416",
+      "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+      "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。",
+      "publishedAt": "2026-12-22T06:31:23.000Z",
+      "url": "https://sspai.com/post/120416",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "文中提到的能力变化，能否改善你的一项产品经理任务？",
+        "method": "用同一份脱敏需求材料比较新旧工具，检查信息遗漏、约束遵守和修改耗时，不只比较措辞。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "少数派",
+            "asset": null,
+            "tone": "#eee3dc"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "少数派",
+          "asset": null,
+          "tone": "#eee3dc"
+        }
+      },
+      "researchId": "sspai",
+      "sourceName": "少数派",
+      "sourceUrl": "https://sspai.com/post/120416",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "中文媒体",
+      "brief": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。",
+      "question": "实践问题：放进你自己的工作流程后，节省了哪一步，增加了什么成本？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://sspai.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/string-3",
+      "title": "String",
+      "summary": "A marketplace where AI agents trade with each other",
+      "publishedAt": "2026-12-22T04:08:05.000Z",
+      "url": "https://www.producthunt.com/products/string-3",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/string-3",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "A marketplace where AI agents trade with each other",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "sspai:https://sspai.com/post/121051",
+      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？",
+      "publishedAt": "2026-12-22T03:04:09.000Z",
+      "url": "https://sspai.com/post/121051",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "文中的经验适合什么规模和阶段的团队？",
+        "method": "从原文选出一条明确做法，用你的一项工作验证前提和代价，再找一个不适用的场景。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "少数派",
+            "asset": null,
+            "tone": "#eee3dc"
+          }
+        ],
+        "caption": "工作流与实践",
+        "author": {
+          "name": "少数派",
+          "asset": null,
+          "tone": "#eee3dc"
+        }
+      },
+      "researchId": "sspai",
+      "sourceName": "少数派",
+      "sourceUrl": "https://sspai.com/post/121051",
+      "sourceGroup": "工作流与实践",
+      "category": "工作流与实践",
+      "platform": "中文媒体",
+      "brief": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？",
+      "question": "实践问题：放进你自己的工作流程后，节省了哪一步，增加了什么成本？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://sspai.com/feed",
+      "priority": "normal"
+    },
+    {
+      "id": "ph:https://www.producthunt.com/products/muse-by-meta",
+      "title": "Muse Network by Meta",
+      "summary": "Let your AI agent make plans with your friends' agents",
+      "publishedAt": "2026-12-21T21:04:54.000Z",
+      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
+        "method": "用一项重复工作连续试 3 次，记录完成率、耗时、人工接手点，并保留一次失败案例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "Product Hunt",
+            "asset": null,
+            "tone": "#f0e1d9"
+          }
+        ],
+        "caption": "新品与竞品",
+        "author": {
+          "name": "Product Hunt",
+          "asset": null,
+          "tone": "#f0e1d9"
+        }
+      },
+      "researchId": "ph",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/muse-by-meta",
+      "sourceGroup": "新品与竞品",
+      "category": "新品与竞品",
+      "platform": "英文产品社区",
+      "brief": "Let your AI agent make plans with your friends' agents",
+      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.producthunt.com/feed",
+      "priority": "normal"
     },
     {
       "id": "n8n:https://blog.n8n.io/new-in-n8n-agents-guardrails/",
@@ -254,131 +495,11 @@
       "priority": "normal"
     },
     {
-      "id": "ph:https://www.producthunt.com/products/heygen",
-      "title": "HeyGen Identity Vault",
-      "summary": "Protect your likeness from unauthorized AI avatar creation",
-      "publishedAt": "2026-12-18T14:53:02.000Z",
-      "url": "https://www.producthunt.com/products/heygen",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/heygen",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "Protect your likeness from unauthorized AI avatar creation",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "ph:https://www.producthunt.com/products/rocky-2",
-      "title": "Rocky",
-      "summary": "AI Code Review With Your Own Models & Cloud",
-      "publishedAt": "2026-12-18T07:54:06.000Z",
-      "url": "https://www.producthunt.com/products/rocky-2",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这篇内容中，哪一条建议能用你手头的真实任务验证？",
-        "method": "先读原文，选出一条明确建议；用同一任务比较尝试前后的耗时、质量和返工量，记录适用边界。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "Product Hunt",
-            "asset": null,
-            "tone": "#f0e1d9"
-          }
-        ],
-        "caption": "新品与竞品",
-        "author": {
-          "name": "Product Hunt",
-          "asset": null,
-          "tone": "#f0e1d9"
-        }
-      },
-      "researchId": "ph",
-      "sourceName": "Product Hunt",
-      "sourceUrl": "https://www.producthunt.com/products/rocky-2",
-      "sourceGroup": "新品与竞品",
-      "category": "新品与竞品",
-      "platform": "英文产品社区",
-      "brief": "AI Code Review With Your Own Models & Cloud",
-      "question": "产品判断：它替谁完成什么任务？与现有工具相比，切换理由和付费理由是什么？",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.producthunt.com/feed",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/partner-ecosystem-2026/",
-      "title": "In 2026, partners chose n8n as the AI orchestration layer",
-      "summary": "Enterprises don't adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. Th",
-      "publishedAt": "2026-12-17T14:14:07.000Z",
-      "url": "https://blog.n8n.io/partner-ecosystem-2026/",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
-        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
-          }
-        ],
-        "caption": "工作流与实践",
-        "author": {
-          "name": "n8n Blog",
-          "asset": "/assets/identities/n8n.png",
-          "tone": "#f2e0df"
-        }
-      },
-      "researchId": "n8n",
-      "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/partner-ecosystem-2026/",
-      "sourceGroup": "工作流与实践",
-      "category": "工作流与实践",
-      "platform": "英文官方博客",
-      "brief": "Enterprises don't adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. Th",
-      "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "normal"
-    },
-    {
-      "id": "n8n:https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
-      "title": "How we built an AI SDR that aligns with our company values",
-      "summary": "Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while building user trust",
-      "publishedAt": "2026-12-17T08:18:00.000Z",
-      "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
+      "id": "n8n:https://blog.n8n.io/how-to-maintain-an-open-source-github-project-with-n8n/",
+      "title": "How to Maintain an Open Source GitHub Project with n8n",
+      "summary": "Two n8n workflows I use to maintain CodeCompanion.nvim: an agent that politely closes pull requests the project doesn't accept, and a weekly record of the traffic GitHub deletes after 14 days.",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "url": "https://blog.n8n.io/how-to-maintain-an-open-source-github-project-with-n8n/",
       "linkKind": "original",
       "opportunity": {
         "question": "把这套方法交给一个真实工作任务，需要你接手几次？",
@@ -388,9 +509,10 @@
       "visual": {
         "entities": [
           {
-            "name": "n8n Blog",
-            "asset": "/assets/identities/n8n.png",
-            "tone": "#f2e0df"
+            "name": "GitHub",
+            "asset": "/assets/identities/github.jpg",
+            "assetSource": "https://x.com/github",
+            "tone": "#e7e6ec"
           }
         ],
         "caption": "工作流与实践",
@@ -402,11 +524,11 @@
       },
       "researchId": "n8n",
       "sourceName": "n8n Blog",
-      "sourceUrl": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
+      "sourceUrl": "https://blog.n8n.io/how-to-maintain-an-open-source-github-project-with-n8n/",
       "sourceGroup": "工作流与实践",
       "category": "工作流与实践",
       "platform": "英文官方博客",
-      "brief": "Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while building user trust",
+      "brief": "Two n8n workflows I use to maintain CodeCompanion.nvim: an agent that politely closes pull requests the project doesn't accept, and a weekly record of the traffic GitHub deletes after 14 days.",
       "question": "实践问题：用一个重复任务试跑，记录人工接手点、执行成本和失败后的恢复方式。",
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",

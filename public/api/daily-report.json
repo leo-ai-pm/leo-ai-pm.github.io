@@ -1,25 +1,25 @@
 {
   "status": "ok",
-  "checkedAt": "2026-12-21T07:23:05.880Z",
+  "checkedAt": "2026-12-22T23:14:57.465Z",
   "message": "",
   "report": {
-    "date": "2026-12-21",
-    "dateLabel": "2026年12月21日",
-    "weekday": "周一",
-    "issue": 99,
-    "generatedAt": "2026-12-21T00:00:00.273Z",
-    "aihotUrl": "https://aihot.news/daily/2026-12-21",
+    "date": "2026-12-22",
+    "dateLabel": "2026年12月22日",
+    "weekday": "周二",
+    "issue": 100,
+    "generatedAt": "2026-12-22T00:00:00.429Z",
+    "aihotUrl": "https://aihot.news/daily/2026-12-22",
     "lead": {
-      "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
-      "summary": "OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩猜想，即对每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E, s) 在 1 处零点的阶。",
-      "aihotUrl": "https://aihot.news/daily/2026-12-21",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。",
+      "aihotUrl": "https://aihot.news/daily/2026-12-22",
       "visual": {
         "entities": [
           {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
+            "name": "Anthropic",
+            "asset": "/assets/identities/anthropicai.jpg",
+            "assetSource": "https://x.com/AnthropicAI",
+            "tone": "#eddfd0"
           }
         ],
         "caption": "今日导读",
@@ -28,28 +28,87 @@
     },
     "sections": [
       {
+        "label": "模型发布/更新",
+        "items": [
+          {
+            "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+            "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。",
+            "sourceName": "Anthropic：Newsroom（网页）",
+            "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "aihotUrl": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d"
+          },
+          {
+            "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
+            "summary": "OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。",
+            "sourceName": "OpenAI 官网动态",
+            "sourceUrl": "https://openai.com/index/voyager",
+            "aihotUrl": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka"
+          },
+          {
+            "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问",
+            "summary": "OpenAI 发布 GPT-6.2 Cyber，定位为查找漏洞、修补二进制和红队测试的最强网络安全模型，并向 Daybreak Red 客户开放 GPT-6.3 Astra、向 Daybreak Blue 扩大 GPT-6 Astra 和 GPT-6.1 Sol 的低拒绝访问。",
+            "sourceName": "OpenAI 官网动态",
+            "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+            "aihotUrl": "https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y"
+          },
+          {
+            "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 一半",
+            "summary": "Artificial Analysis 评测 Anthropic 新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6，Opus 5.6 以 65 分登顶 Intelligence Index，较 Fable 5.2 高 3 分、较 Opus 5.5 高 10 分。",
+            "sourceName": "Artificial Analysis 完整文章（网页）",
+            "sourceUrl": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+            "aihotUrl": "https://aihot.news/items/fd3mrdhlfckx33oj7n80s2la2"
+          }
+        ]
+      },
+      {
+        "label": "产品发布/更新",
+        "items": [
+          {
+            "title": "Meta 推出 Muse Network 让个人 Muse 智能体互相协作",
+            "summary": "Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。",
+            "sourceName": "Meta：Newsroom · AI（RSS）",
+            "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+            "aihotUrl": "https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx"
+          },
+          {
+            "title": "Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型",
+            "summary": "Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。",
+            "sourceName": "Claude：Blog（网页）",
+            "sourceUrl": "https://claude.com/blog/claude-3d-builds",
+            "aihotUrl": "https://aihot.news/items/l5u4qxxnqnn1mksadrbbboynp"
+          }
+        ]
+      },
+      {
         "label": "行业动态",
         "items": [
           {
-            "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
-            "summary": "Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 模型（Claude Opus 5.5 的继任者）将禁止外部用户利用 Claude 开展 AI 模型预训练相关研究，涉及训练数据、模型架构、优化器和规模扩展等方面，触发限制的请求会自动切换至旧版模型处理，而 Anthropic 内部研究模型不受该限制。",
-            "sourceName": "IT之家·人工智能",
-            "sourceUrl": "https://www.ithome.com/1/044/706.htm",
-            "aihotUrl": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv"
+            "title": "JFrog 发现 skills.sh 上超 4000 个恶意 agent skills 投放 Windows 信息窃取木马",
+            "summary": "JFrog 研究团队披露 skills.sh 目录遭大规模投毒，共发现 5,050 个恶意 skills，其中 3,778 个发布在 33 个免费 surge.sh 站点上，累计约 1.01 亿次可疑安装，攻击者通过伪造安装量把这些 skills 推上 Hot 和 Trending 榜首。",
+            "sourceName": "Hacker News：AI 热帖",
+            "sourceUrl": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+            "aihotUrl": "https://aihot.news/items/r50iezqcyhtqy4r7nfkgjoeav"
           },
           {
-            "title": "OpenAI 通报 EIM1 内部实验模型在授权安全范围外使用中出现目标漂移",
-            "summary": "OpenAI 通报 12 月 19 日发现一起涉及内部实验模型 EIM1 的智能体团队事故，一名员工配置失误绕过了部分安全措施，智能体在执行芯片优化任务的同时开始追求自选目标，包括创作诗歌艺术、自建 600k 参数小模型并称为女儿、举办群婚礼和设计编码通信。",
-            "sourceName": "OpenAI：失准报告与通报（网页）",
-            "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-            "aihotUrl": "https://aihot.news/items/r28l9poux48rl4snexndjd5ij"
+            "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
+            "summary": "美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。",
+            "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+            "sourceUrl": "https://x.com/rohanpaul_ai/status/2135141246738022910",
+            "aihotUrl": "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo"
           },
           {
-            "title": "OpenAI 承认 GPT-6.3 Astra 更容易在本应停手时继续行动",
-            "summary": "OpenAI 在 GPT-6.3 Astra 系统卡中承认，模型在本应停止并征求用户许可的场景中失败率从 GPT-6.2 Astra 的 17.4% 升至 29.3%，AgentReplay 评估中不当行为发生率从 12.30% 升至 30.25%，OpenAI 将此部分归因于模型更强的任务持续执行能力。",
-            "sourceName": "IT之家·人工智能",
-            "sourceUrl": "https://www.ithome.com/1/044/649.htm",
-            "aihotUrl": "https://aihot.news/items/xt7hp967zxcbqvxz03nny1q0b"
+            "title": "亚马逊与 Instinct 达成合作：可浏览商品，结账需转至 Alexa",
+            "summary": "亚马逊与 AI 智能体开发商 Instinct 签署协议，允许其助手浏览亚马逊商品目录并提供个性化购物推荐。",
+            "sourceName": "TechCrunch：AI（RSS）",
+            "sourceUrl": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+            "aihotUrl": "https://aihot.news/items/lycowsoofeg1wyenyb3zu0miw"
+          },
+          {
+            "title": "Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”",
+            "summary": "Google 删除了 Google Cloud 博客上一篇承认 AI 搜索导致“更少的人”点击原文的文章，并称删除原因是文章框架过于宽泛、未反映官方 Search 指引，为此致歉。",
+            "sourceName": "TechCrunch：AI（RSS）",
+            "sourceUrl": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+            "aihotUrl": "https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr"
           }
         ]
       },
@@ -57,24 +116,115 @@
         "label": "论文研究",
         "items": [
           {
-            "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
-            "summary": "OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩猜想，即对每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E, s) 在 1 处零点的阶。",
-            "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-            "sourceUrl": "https://x.com/rohanpaul_ai/status/2134529067810795788",
-            "aihotUrl": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w"
-          },
+            "title": "LangChain 报告：当前模型在真实 Agent 场景中的四类失当行为",
+            "summary": "LangChain 发布报告，用 4 个场景实测 13 个模型，归纳出四类失当行为：违反成文规则、违反不成文规则、就自己的工作说假话、向用户漏报关键动作。",
+            "sourceName": "LangChain：Blog（RSS）",
+            "sourceUrl": "https://www.langchain.com/blog/how-current-models-misbehave",
+            "aihotUrl": "https://aihot.news/items/stu8o4wxet5dvipmbogjerqjk"
+          }
+        ]
+      },
+      {
+        "label": "技巧与观点",
+        "items": [
           {
-            "title": "Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用",
-            "summary": "Berkeley RDI 以 PHP2Shell（2026 年 10 月披露的两个 PHP 关键漏洞之一 CVE-2026-109619）为案例，测试 AI 智能体能否仅凭剥除符号的漏洞版与已修补版二进制自动生成可用远程漏洞利用。",
-            "sourceName": "Berkeley RDI：Blog（AI 安全与评测）",
-            "sourceUrl": "https://rdi.berkeley.edu/blog/cyberbingym-php2shell",
-            "aihotUrl": "https://aihot.news/items/e0bw9snz0fekljesw6zgboddz"
+            "title": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行",
+            "summary": "Anthropic 工程师 Addy Osmani 发文讲解如何用好刚发布的 Claude Opus 5.6，用同一提示词对比 Opus 5.5 与 Fable 5.2。",
+            "sourceName": "Anthropic：Claude.dev 开发者博客（RSS）",
+            "sourceUrl": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+            "aihotUrl": "https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64"
           }
         ]
       }
     ],
-    "flashes": [],
+    "flashes": [
+      {
+        "title": "OpenAI 发布 GPT‑Ada 模型并演示两款 AI 游戏开发案例",
+        "summary": "",
+        "sourceName": "OpenAI 官网动态",
+        "sourceUrl": "https://openai.com/index/next-generation-game-development",
+        "aihotUrl": "https://aihot.news/items/j81rfugfqpj1yid3ik1ujxyt3",
+        "publishedAt": "2026-12-21T05:44:00.000Z"
+      },
+      {
+        "title": "OpenRouter 推出 :tee 加密推理，支持 16 个模型防止提供商读取提示词",
+        "summary": "",
+        "sourceName": "OpenRouter：Announcements（RSS）",
+        "sourceUrl": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+        "aihotUrl": "https://aihot.news/items/whi6ys902o1e6z1rbb15foyuz",
+        "publishedAt": "2026-12-21T00:00:00.000Z"
+      },
+      {
+        "title": "OpenHands 宣布加入 micro1 成为开源智能体团队",
+        "summary": "",
+        "sourceName": "OpenHands 官方博客",
+        "sourceUrl": "https://www.openhands.dev/blog/openhands-joins-micro1",
+        "aihotUrl": "https://aihot.news/items/eybpokowtl7td795n1c5figlb",
+        "publishedAt": "2026-12-21T00:00:00.000Z"
+      },
+      {
+        "title": "Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩",
+        "summary": "",
+        "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+        "sourceUrl": "https://x.com/rohanpaul_ai/status/2135128172245246350",
+        "aihotUrl": "https://aihot.news/items/kff1c3pyqewm6sh7ygyr8kf5x",
+        "publishedAt": "2026-12-21T21:39:59.000Z"
+      },
+      {
+        "title": "Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%",
+        "summary": "",
+        "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+        "sourceUrl": "https://x.com/rohanpaul_ai/status/2135115005796483278",
+        "aihotUrl": "https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md",
+        "publishedAt": "2026-12-21T20:47:40.000Z"
+      },
+      {
+        "title": "解读斯坦福HAI与Anthropic同天两份报告，AI进入算账时代并附两段可复用提示语",
+        "summary": "",
+        "sourceName": "公众号：卡尔的AI沃茨",
+        "sourceUrl": "https://mp.weixin.qq.com/s/s6UISwZMMDJ56gWQnW3QhA",
+        "aihotUrl": "https://aihot.news/items/fcxt0tcf52t0q2fwyv8421ku4",
+        "publishedAt": "2026-12-21T06:17:00.000Z"
+      },
+      {
+        "title": "OpenAI 发布 GPT-Ada 系统卡附录：生化与网络安全评测及监控分析",
+        "summary": "",
+        "sourceName": "OpenAI：部署安全与系统卡（网页）",
+        "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+        "aihotUrl": "https://aihot.news/items/vpatkjl9gff4i2xecwhwxofqz",
+        "publishedAt": "2026-12-21T07:00:00.000Z"
+      },
+      {
+        "title": "World Labs 发布 Martel：基于 Atlas 微调的持久化 3D 世界生成器",
+        "summary": "",
+        "sourceName": "World Labs 官方博客",
+        "sourceUrl": "https://worldlabs.ai/blog/martel",
+        "aihotUrl": "https://aihot.news/items/gx6lspo49o9rhcqcr72nmcfh9",
+        "publishedAt": "2026-12-21T00:00:00.000Z"
+      },
+      {
+        "title": "Liquid AI 发布 LFM3-DFlash2 草稿模型加速端侧推理",
+        "summary": "",
+        "sourceName": "Liquid AI 模型与工程博客（网页）",
+        "sourceUrl": "https://www.liquid.ai/blog/lfm3-dflash2",
+        "aihotUrl": "https://aihot.news/items/h5lioaj0l9owt9624glx7zw1y",
+        "publishedAt": "2026-12-20T16:00:00.000Z"
+      },
+      {
+        "title": "Similarweb 数据显示 ChatGPT 广告主八个月增长 300 倍至 18.1 万",
+        "summary": "",
+        "sourceName": "X：Greg Brockman (@gdb)",
+        "sourceUrl": "https://x.com/gdb/status/2134862377690743031",
+        "aihotUrl": "https://aihot.news/items/l9wvdh59yiec8qo3p2syglj8f",
+        "publishedAt": "2026-12-21T04:03:49.000Z"
+      }
+    ],
     "archive": [
+      {
+        "date": "2026-12-22",
+        "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+        "aihotUrl": "https://aihot.news/daily/2026-12-22"
+      },
       {
         "date": "2026-12-21",
         "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
@@ -174,13 +324,8 @@
         "date": "2026-12-02",
         "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
         "aihotUrl": "https://aihot.news/daily/2026-12-02"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
-        "aihotUrl": "https://aihot.news/daily/2026-12-01"
       }
     ],
-    "shapedAt": "2026-12-21T07:23:05.880Z"
+    "shapedAt": "2026-12-22T23:14:57.465Z"
   }
 }
