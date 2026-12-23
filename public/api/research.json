@@ -2,9 +2,9 @@
   "accounts": [
     {
       "id": "ph",
-      "checkedAt": "2026-12-22T23:14:40.611Z",
-      "lastSuccessAt": "2026-12-22T23:14:40.611Z",
-      "nextCheckAt": 1797984880611,
+      "checkedAt": "2026-12-23T03:22:23.543Z",
+      "lastSuccessAt": "2026-12-23T03:22:23.543Z",
+      "nextCheckAt": 1797999743543,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -24,9 +24,9 @@
     },
     {
       "id": "woshipm",
-      "checkedAt": "2026-12-22T23:14:40.612Z",
-      "lastSuccessAt": "2026-12-22T23:14:40.612Z",
-      "nextCheckAt": 1797984880612,
+      "checkedAt": "2026-12-23T03:22:23.544Z",
+      "lastSuccessAt": "2026-12-23T03:22:23.544Z",
+      "nextCheckAt": 1797999743544,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -46,9 +46,9 @@
     },
     {
       "id": "sspai",
-      "checkedAt": "2026-12-22T23:14:40.613Z",
-      "lastSuccessAt": "2026-12-22T23:14:40.613Z",
-      "nextCheckAt": 1797984880613,
+      "checkedAt": "2026-12-23T03:22:23.545Z",
+      "lastSuccessAt": "2026-12-23T03:22:23.545Z",
+      "nextCheckAt": 1797999743545,
       "status": "ok",
       "failures": 0,
       "avatar": {
@@ -68,10 +68,10 @@
     },
     {
       "id": "n8n",
-      "checkedAt": "2026-12-22T23:14:40.762Z",
-      "lastSuccessAt": "2026-12-22T23:14:40.762Z",
-      "nextCheckAt": 1797984880762,
       "status": "ok",
+      "nextCheckAt": 1797999743683,
+      "checkedAt": "2026-12-23T03:22:23.683Z",
+      "lastSuccessAt": "2026-12-23T03:22:23.683Z",
       "failures": 0,
       "avatar": {
         "name": "n8n Blog",
@@ -90,9 +90,129 @@
     }
   ],
   "intervalSeconds": 3600,
-  "nextCheckAt": 1797984880611,
+  "nextCheckAt": 1797999743543,
   "refreshing": false,
   "items": [
+    {
+      "id": "woshipm:https://www.woshipm.com/pd/6506448.html",
+      "title": "从零手搓 Career Agent：8年AI PM重新理解了AI 产品设计",
+      "summary": "8年AI产品经理手搓Agent后，对AGI时代的产品设计有了全新认知：人机如何分工？记忆与交互怎么设计？任务执行如何追溯？本文以求职Agent Pinco为例，拆解从产品形态选择、记忆分层到人机协同的完整思考，为AI产品设计提供可复用的方法论。 我做AI产品经理的工作将近8年，在GPT将AI卷成全民焦点之前，就完整的经历了AI 1.0时代的智能对话、知识图谱、图像识别、大数据决策与调度，GPT出来后也继续从事AI助手、Agent产品的设",
+      "publishedAt": "2026-12-23T02:24:46.000Z",
+      "url": "https://www.woshipm.com/pd/6506448.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
+        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/pd/6506448.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "8年AI产品经理手搓Agent后，对AGI时代的产品设计有了全新认知：人机如何分工？记忆与交互怎么设计？任务执行如何追溯？本文以求职Agent Pinco为例，拆解从产品形态选择、记忆分层到人机协同的完整思考，为AI产品设计提供可复用的方法论。 我做AI产品经理的工作将近8年，在GPT将AI卷成全民焦点之前，就完整的经历了AI 1.0时代的智能对话、知识图谱、图像识别、大数据决策与调度，GPT出来后也继续从事AI助手、Agent产品的设",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "lead"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6511598.html",
+      "title": "拿出Seedance 2.6迎战新对手，字节为何主动摊开视频模型“算力账”？",
+      "summary": "字节跳动年末连发Seedance 2.6与Seed-World 1.0 Preview，一边捍卫视频生成SOTA，一边探索空间交互。CEO梁汝波更现场算账：视频生成仅占推理Token的1.4%，旧芯片即可运转。本文拆解字节AI战略的双线布局，看视频模型如何从娱乐走向工业，世界模型又如何卡位下一代交互入口。 2026年岁末，AI视频生成赛道显得格外拥挤。一方面，Magi-2、HappyWan等新锐模型接连登场；另一方面，GPT-6.3 A",
+      "publishedAt": "2026-12-23T02:12:26.000Z",
+      "url": "https://www.woshipm.com/ai/6511598.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
+        "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6511598.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "字节跳动年末连发Seedance 2.6与Seed-World 1.0 Preview，一边捍卫视频生成SOTA，一边探索空间交互。CEO梁汝波更现场算账：视频生成仅占推理Token的1.4%，旧芯片即可运转。本文拆解字节AI战略的双线布局，看视频模型如何从娱乐走向工业，世界模型又如何卡位下一代交互入口。 2026年岁末，AI视频生成赛道显得格外拥挤。一方面，Magi-2、HappyWan等新锐模型接连登场；另一方面，GPT-6.3 A",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "important"
+    },
+    {
+      "id": "woshipm:https://www.woshipm.com/ai/6514981.html",
+      "title": "AI时代，许愿式开发更好还是规划式开发更好？",
+      "summary": "和 AI 协作开发，是先写清需求文档、严格按规划施工，还是边看成品边许愿迭代？作者用 AI 从零上线并跑通商业化多个微信小程序后，给出自己的取舍：规划式守住下限，许愿式放大上限，并把两者嵌进一套双轨开发节奏。 最近这段时间，只要你在用 AI 写代码、做产品，大概率都会遇到一个绕不开的分歧： 和 AI 协作开发，到底是「规划式开发」更好，还是「许愿式开发」更好？ 一派人坚持规划式开发（Plan-driven / Spec-driven）：",
+      "publishedAt": "2026-12-23T01:57:06.000Z",
+      "url": "https://www.woshipm.com/ai/6514981.html",
+      "linkKind": "original",
+      "opportunity": {
+        "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
+        "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
+        "basis": "基于标题与摘要的选题建议 · 待实测"
+      },
+      "visual": {
+        "entities": [
+          {
+            "name": "人人都是产品经理",
+            "asset": "/assets/identities/woshipm.png",
+            "tone": "#e1eaf0"
+          }
+        ],
+        "caption": "产品拆解",
+        "author": {
+          "name": "人人都是产品经理",
+          "asset": "/assets/identities/woshipm.png",
+          "tone": "#e1eaf0"
+        }
+      },
+      "researchId": "woshipm",
+      "sourceName": "人人都是产品经理",
+      "sourceUrl": "https://www.woshipm.com/ai/6514981.html",
+      "sourceGroup": "产品拆解",
+      "category": "产品拆解",
+      "platform": "中文产品社区",
+      "brief": "和 AI 协作开发，是先写清需求文档、严格按规划施工，还是边看成品边许愿迭代？作者用 AI 从零上线并跑通商业化多个微信小程序后，给出自己的取舍：规划式守住下限，许愿式放大上限，并把两者嵌进一套双轨开发节奏。 最近这段时间，只要你在用 AI 写代码、做产品，大概率都会遇到一个绕不开的分歧： 和 AI 协作开发，到底是「规划式开发」更好，还是「许愿式开发」更好？ 一派人坚持规划式开发（Plan-driven / Spec-driven）：",
+      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
+      "isArchive": false,
+      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
+      "aggregateUrl": "https://www.woshipm.com/feed",
+      "priority": "important"
+    },
     {
       "id": "n8n:https://blog.n8n.io/intelligence-is-not-judgment/",
       "title": "Intelligence is not judgment",
@@ -131,127 +251,6 @@
       "isArchive": false,
       "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
       "aggregateUrl": "https://blog.n8n.io/rss/",
-      "priority": "lead"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6514666.html",
-      "title": "小红书设计师，手搓AI互动硬件“Oii盘盘”",
-      "summary": "在小红书做设计的年轻人，用业余时间手搓出一款叫「Oii盘盘」的 AI 互动硬件：蓝牙连上 iPhone，拨动滚珠、短按切换手感模式，盘玩进度会同步成可视化记录。文章介绍产品玩法，也提到公司 EXTRA MILE 项目对员工自下而上创新的支持。 小红书表示：小红书内部一直很鼓励这种自下而上的创新。除了Buildathon这样鼓励大家跳出日常工作、自由组队、动手创造的活动，小红书内部还有一个叫EXTRA MILE的项目，专门去发现和鼓励那些",
-      "publishedAt": "2026-12-22T08:30:06.000Z",
-      "url": "https://www.woshipm.com/ai/6514666.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "生成结果离可以交付的设计，还差哪些人工修改？",
-        "method": "给新旧工具同一份设计需求，对比约束遵守、风格一致性和最终修改时间。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6514666.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "在小红书做设计的年轻人，用业余时间手搓出一款叫「Oii盘盘」的 AI 互动硬件：蓝牙连上 iPhone，拨动滚珠、短按切换手感模式，盘玩进度会同步成可视化记录。文章介绍产品玩法，也提到公司 EXTRA MILE 项目对员工自下而上创新的支持。 小红书表示：小红书内部一直很鼓励这种自下而上的创新。除了Buildathon这样鼓励大家跳出日常工作、自由组队、动手创造的活动，小红书内部还有一个叫EXTRA MILE的项目，专门去发现和鼓励那些",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6514662.html",
-      "title": "顶级大模型让时间不再人人平等：OpenAI 启动Voyager计划，把提速5倍、省7成算力的GPT-Ada留给少数企业",
-      "summary": "从零设计能在仿真中跑起 Linux 的 64 位核心、两天写出 37.5 万行代码的新 JS 引擎，GPT-Ada 交出了一组工程成绩。OpenAI 通过 Voyager 计划把它先给少数企业与科研机构，文章整理了这份能力清单与提速、省算力的数据。 “分析机编织代数图案，正如提花织机织出花朵和叶子。”—— 埃达·洛夫莱斯，《分析机概论》 从零设计一颗能在仿真中启动 Linux 的 64 位处理器核心，合格方案的平均估算吞吐量达到参考核心",
-      "publishedAt": "2026-12-22T07:55:02.000Z",
-      "url": "https://www.woshipm.com/ai/6514662.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "这项编程能力在真实需求中，能独立完成到哪一步？",
-        "method": "用一个含验收条件的小需求对比现有工具，记录完成率、人工介入次数和回归错误。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "OpenAI",
-            "asset": "/assets/identities/openai.jpg",
-            "assetSource": "https://x.com/OpenAI",
-            "tone": "#e6eeea"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6514662.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "从零设计能在仿真中跑起 Linux 的 64 位核心、两天写出 37.5 万行代码的新 JS 引擎，GPT-Ada 交出了一组工程成绩。OpenAI 通过 Voyager 计划把它先给少数企业与科研机构，文章整理了这份能力清单与提速、省算力的数据。 “分析机编织代数图案，正如提花织机织出花朵和叶子。”—— 埃达·洛夫莱斯，《分析机概论》 从零设计一颗能在仿真中启动 Linux 的 64 位处理器核心，合格方案的平均估算吞吐量达到参考核心",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
-      "priority": "important"
-    },
-    {
-      "id": "woshipm:https://www.woshipm.com/ai/6514646.html",
-      "title": "AI分享：skydive的拆解思路分享",
-      "summary": "OpenAI Skydive 把屏幕输入从一帧帧截图变成持续的视频流和语音流，边听边做、随时可插话。作者翻完 Freefall 代码自己搭了 demo，拆解它省掉的往返延迟，并判断：壳子好抄，真正难的是云上那条管道。 最近天天都在整理学习课程资料和内容，说实话头都有点懵了。前段看到了skydive发布的视频，觉得换换脑子尝试推理下如何还原skydive的工程能力。 看完 Skydive 的演示视频，我去 GitHub 上翻了 Freef",
-      "publishedAt": "2026-12-22T07:45:39.000Z",
-      "url": "https://www.woshipm.com/ai/6514646.html",
-      "linkKind": "original",
-      "opportunity": {
-        "question": "把文中的视频方法用于同一段 30 秒脚本，能减少多少次重做？",
-        "method": "用原有流程和文中方法各做 3 次，记录耗时、生成次数与可用镜头比例。",
-        "basis": "基于标题与摘要的选题建议 · 待实测"
-      },
-      "visual": {
-        "entities": [
-          {
-            "name": "人人都是产品经理",
-            "asset": "/assets/identities/woshipm.png",
-            "tone": "#e1eaf0"
-          }
-        ],
-        "caption": "产品拆解",
-        "author": {
-          "name": "人人都是产品经理",
-          "asset": "/assets/identities/woshipm.png",
-          "tone": "#e1eaf0"
-        }
-      },
-      "researchId": "woshipm",
-      "sourceName": "人人都是产品经理",
-      "sourceUrl": "https://www.woshipm.com/ai/6514646.html",
-      "sourceGroup": "产品拆解",
-      "category": "产品拆解",
-      "platform": "中文产品社区",
-      "brief": "OpenAI Skydive 把屏幕输入从一帧帧截图变成持续的视频流和语音流，边听边做、随时可插话。作者翻完 Freefall 代码自己搭了 demo，拆解它省掉的往返延迟，并判断：壳子好抄，真正难的是云上那条管道。 最近天天都在整理学习课程资料和内容，说实话头都有点懵了。前段看到了skydive发布的视频，觉得换换脑子尝试推理下如何还原skydive的工程能力。 看完 Skydive 的演示视频，我去 GitHub 上翻了 Freef",
-      "question": "产品判断：区分作者观点与案例证据，提取需求、交互和衡量成效的方法。",
-      "isArchive": false,
-      "verification": "来源摘要 · 按关键词筛选，未逐条独立核验",
-      "aggregateUrl": "https://www.woshipm.com/feed",
       "priority": "normal"
     },
     {
